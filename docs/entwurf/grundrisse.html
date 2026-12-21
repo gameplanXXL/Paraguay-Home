@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grundrisse Nr. 21 und 10</title>
+<meta name="claude:search" content="Grundrisse eines ersten Hausentwurfs: Haupthaus mit Erd- und Obergeschoss, Quincho, Gästehaus, Fitnessraum mit Carport und ein Miethaus. Jeder Plan zeigt Wände, Türen, Fenster, Möbel und Raumflächen, dazu eine Raumliste. Wirkt wie ein Architekten-Planheft auf weißem Papier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111513);--ink:light-dark(#141a17,#e8ece9);--mute:light-dark(#5a655f,#9aa8a0);--line:light-dark(#e3e7e4,#28302c);--acc:#c8562b;--paper:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header.top{background:#1d2b24;color:#eef3ef;padding:34px 0 26px}
+header.top h1{font:700 clamp(30px,5vw,48px)/1.05 'Space Grotesk',sans-serif;margin:0 0 12px}
+header.top p{margin:0 0 6px;max-width:760px;color:#c9d6ce}
+.kpis{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:20px}
+.kpis div{font-size:14px;color:#c9d6ce}
+.kpis b{display:block;font:700 30px/1.1 'Space Grotesk',sans-serif;color:#fff}
+.kpis b em{font-style:normal;color:#f0a37f}
+nav{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;max-width:1240px;margin:0 auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font:600 14px Inter,sans-serif;padding:8px 12px;border-radius:8px;border:1px solid var(--line)}
+nav a:hover,nav a:focus-visible{border-color:var(--acc);outline:none}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+h2{font:700 clamp(24px,3.4vw,34px)/1.08 'Space Grotesk',sans-serif;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px}
+.plan svg{display:block;width:100%;height:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
+th{font-weight:600;color:var(--mute);font-size:13.5px}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.sum td{font-weight:600;border-bottom:0}
+ul.pts{padding-left:18px;margin:14px 0 0}
+ul.pts li{margin-bottom:6px}
+.sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px;vertical-align:-1px;border:1px solid rgba(0,0,0,.15)}
+.bar{margin:6px 0 2px;height:12px;background:var(--line);border-radius:6px;overflow:hidden;position:relative}
+.bar i{display:block;height:100%;background:var(--acc)}
+.bar s{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+footer{padding:26px 0 40px;color:var(--mute);font-size:14px}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <h1>Grundrisse Nr. 21 und Nr. 10</h1>
+ <p>Das sind die ersten Innenpläne zum 3D-Entwurf. Norden ist bei jedem Plan oben, alle Maße sind in Metern. Die Flächen sind über die Wandachsen gemessen, die echte Wohnfläche liegt rund 8 % darunter.</p>
+ <p>Das Haupthaus ist gegenüber dem 3D-Entwurf schon kleiner geworden: EG 14 × 8,5 m und OG 10 × 8,5 m. So rückt die Wohnfläche nah an das Ziel von 160 m².</p>
+ <div class="kpis" id="kpis"></div>
+</div></header>
+<nav><div class="scroll" id="nav"></div></nav>
+<main class="wrap" id="main"></main>
+<footer class="wrap"><a href="https://claude.ai/artifact/WjWz1wHRKncB7SMKRzzQFT" target="_blank" rel="noopener">Zum 3D-Modell</a> (lokal: index.html) · Stand 21.12.2026 · erster Entwurf, noch nicht mit Architekt oder Statik abgestimmt. Wandstärken: außen 30 cm, innen 12 cm. Die Raumbezeichnungen verweisen auf die Nummern in der Anforderungsliste.</footer>
+
+<script>
+{
+const TYP={wohnen:'#f6dcb8',schlafen:'#cfdcf1',bad:'#c4e8e1',technik:'#e1ddd6',flur:'#f1eee8',aussen:'#efe9d6',sport:'#efd2e5',park:'#e7e4dd'};
+// Raum: [Name, x, z, b, t, Typ, zählt zur Wohnfläche?]
+// Tür: [x1,z1,x2,z2, Seite] Seite +1/-1 = schwenkt in +z/+x bzw. -z/-x, 0 = Schiebetür
+// Möbel: [Art, x, z, b, t, Text?, Richtung?]
+const PLANS=[
+{id:'eg',title:'Haupthaus – Erdgeschoss',sub:'14 × 8,5 m · offener Wohn-Koch-Bereich mit Glasfront nach Norden, davor 3,5 m Veranda',
+ outer:[[0,0,14,8.5]],ext:[[0,-3.5,14,3.5,'Veranda']],
+ rooms:[['Wohnen',0,0,7.5,5,'wohnen',1,[3.6,1.2]],['Küche + Essen',7.5,0,6.5,5,'wohnen',1,[11.9,1.3]],['Schlafzimmer 2',0,5,4.2,3.5,'schlafen',1],['Gästebad',4.2,5,2.4,3.5,'bad',1],['Diele + Treppe',6.6,5,3.2,3.5,'flur',1],['HWR · Technik',9.8,5,4.2,3.5,'technik',0]],
+ walls:[[0,5,6.6,5],[9.8,5,14,5],[4.2,5,4.2,8.5],[6.6,5,6.6,8.5],[9.8,5,9.8,8.5]],
+ doors:[[3.0,5,3.9,5,1],[6.6,7.3,6.6,8.1,-1],[6.65,8.5,7.6,8.5,-1],[11.0,5,11.9,5,1],[12.6,8.5,13.5,8.5,-1]],
+ windows:[[0.4,0,7.2,0],[7.8,0,13.6,0],[0,1,0,4],[14,1,14,3.6],[0,6,0,7.6],[1,8.5,3,8.5],[5,8.5,5.8,8.5],[14,6,14,7.2]],
+ open:[[7.5,0,7.5,5]],
+ furn:[['sofa',1.0,3.6,3.4,0.9,'','s'],['sofa',1.0,2.0,0.9,1.6,'','w'],['rect',2.4,2.4,1.4,0.8,'Couchtisch'],['chair',5.2,1.0,0.8,0.8],['chair',6.2,1.0,0.8,0.8],['rect',0.15,0.6,0.45,1.2,'Regal'],
+  ['table',8.1,0.9,2.2,1.0,'Esstisch 8',3],['counter',13.35,0.5,0.6,4.3,'Küchenzeile + Kühlschrank'],['counter',10.7,2.8,2.3,1.0,'Insel'],
+  ['bed',0.15,5.9,2.0,1.6,'','w'],['rect',3.55,6.1,0.6,2.2,'Schrank'],
+  ['shower',4.3,5.1,1.2,1.2],['wc',4.2,6.75,0,0,'','w'],['sink',4.25,7.5,0.5,0.7],
+  ['stair',7.6,5.1,2.2,3.3,'U'],
+  ['rect',9.95,5.15,0.6,2.0,'USV · Batterien'],['rect',9.95,7.75,1.9,0.6,'Wasch · Trockner'],['rect',13.35,6.0,0.55,1.5,'Speise'],
+  ['table',9.3,-2.5,2.4,1.0,'',3],['chair',2,-2.4,0.8,0.8],['chair',3.1,-2.4,0.8,0.8],['rect',4.4,-2.6,1.6,0.8,'Hängematte']],
+ dims:[[0,0,14,0,'14,00'],[0,0,0,8.5,'8,50']],
+ notes:['Wohnen, Küche und Essen bilden einen offenen Raum mit fast durchgehender Glasfront nach Norden (C2, C4). Die Veranda hält die hohe Sommersonne ab (G10, G36).','Der Eingang liegt im Süden: Dort kommt der überdachte Weg vom Carport an (C10a). Von der Diele aus erreicht man Gästebad und Treppe, ohne durchs Wohnzimmer zu gehen.','Das Gästebad ist zugleich das Gäste-WC. Es hat ein wandhängendes WC (C5a) und eine bodengleiche Dusche (G16).','Im Hauswirtschafts- und Technikraum stehen USV und Batterien (R1), Waschmaschine, Trockner und die Speisekammer. Die Hintertür führt nach draußen zu Generator und Wassertank.','Schlafzimmer 2 liegt ebenerdig. Es eignet sich für Gäste oder später als eigenes Schlafzimmer im Alter (G16).']},
+{id:'og',title:'Haupthaus – Obergeschoss',sub:'10 × 8,5 m · Schlafzimmer mit Nordblick, Bad und Ankleide als Suite, Galerie mit Arbeitsnische',
+ outer:[[0,0,10,8.5]],ext:[[0,-3.5,10,3.5,'Balkon (auf der Veranda)'],[10,0,4,8.5,'Dach EG']],
+ rooms:[['Hauptschlafzimmer',0,0,5.5,4.2,'schlafen',1,[2.5,1.0]],['Galerie + Arbeitsnische',5.5,0,4.5,2.8,'wohnen',1,[7.4,2.3]],['Hauptbad',0,4.2,4.2,4.3,'bad',1],['Ankleide',4.2,4.2,2.4,4.3,'flur',1],['Flur + Treppe',6.6,2.8,3.4,5.7,'flur',1,[8.3,4.0]]],
+ walls:[[0,4.2,6.6,4.2],[5.5,0,5.5,4.2],[4.2,4.2,4.2,8.5],[6.6,4.2,6.6,8.5]],
+ doors:[[5.5,3.15,5.5,4.05,-1],[4.95,4.2,5.85,4.2,0],[4.2,7.2,4.2,8.0,-1],[1.0,0,2.0,0,0]],
+ windows:[[0.4,0,1.0,0],[2.0,0,5.1,0],[5.9,0,9.6,0],[0,1,0,3],[1,8.5,3,8.5],[10,6,10,7.6]],
+ open:[[5.5,2.8,10,2.8]],
+ furn:[['bed',1.85,2.05,1.8,2.0,'','s'],['rect',1.2,3.55,0.55,0.5,''],['rect',3.75,3.55,0.55,0.5,''],['chair',4.3,0.5,0.8,0.8],
+  ['rect',6.0,0.2,2.6,0.7,'Schreibtisch am Fenster'],['chair',7.0,1.0,0.6,0.6],['chair',9.0,1.4,0.8,0.8],
+  ['shower',0.15,4.35,1.5,1.5],['wc',0,6.4,0,0,'','w'],['tub',0.3,7.5,1.8,0.85],['sink',3.6,4.5,0.5,1.8,'Doppel-WT'],
+  ['rect',4.35,5.0,0.55,3.3,'Schrank'],['rect',5.9,5.0,0.55,3.3,'Schrank'],
+  ['stair',7.6,5.1,2.2,3.3,'U'],['rect',6.7,7.3,0.8,1.1,'Wäsche'],
+  ['rect',1.5,-2.4,2.2,0.8,'Liegen'],['chair',6.0,-2.4,0.8,0.8],['chair',7.2,-2.4,0.8,0.8]],
+ dims:[[0,0,10,0,'10,00'],[0,0,0,8.5,'8,50']],
+ notes:['Aus dem Hauptschlafzimmer und von der Galerie blickt man über die Fenster und den Balkon nach Norden. Oben ist die Aussicht am besten (C2, C3).','Die Arbeitsnische liegt an der Galerie, ohne eigenen Raum und mit Fensterblick (C6).','Das große Hauptbad erreicht man nur über die Ankleide. Es hat eine Walk-in-Dusche, eine Wanne, einen Doppelwaschtisch und ein wandhängendes WC, bei Bedarf als Dusch-WC (C5a, C5b).','Die U-Treppe kommt an der Galerie an. Ein Treppenlift wäre später nachrüstbar (G16).']},
+{id:'quincho',title:'Quincho',sub:'Raum 8 × 6 m, klimatisiert · überdachte Terrasse 12 × 6,5 m',
+ outer:[[0,0,8,6]],ext:[[-3,-6.5,12,6.5,'Terrasse 20–30 Personen'],[8,2,2.4,2,'Weg zum Haus →']],
+ rooms:[['Quincho-Raum',0,0,8,4.2,'wohnen',0,[5.4,3.3]],['Küchenzeile',0,4.2,5,1.8,'technik',0,[2.5,4.7]],['Gäste-WC',5,4.2,3,1.8,'bad',0]],
+ walls:[[5,4.2,8,4.2],[5,4.2,5,6]],
+ doors:[[6.0,4.2,6.8,4.2,1],[8,2.3,8,3.3,-1]],
+ windows:[[0,1,0,3],[6.6,6,7.4,6]],fold:[[0.25,0,7.75,0]],open:[[0,4.2,5,4.2]],
+ furn:[['sofa',0.3,0.9,0.9,2.9,'','w'],['sofa',0.3,3.0,2.7,0.9,'','s'],['rect',1.5,1.6,1.1,0.9,'Tisch'],
+  ['table',4.2,1.1,2.4,1.0,'',3],['rect',7.45,0.4,0.45,1.9,'Sideboard'],
+  ['counter',0.2,5.35,4.6,0.55,'Spüle · Kühlschrank · Bar'],['wc',8,5.1,0,0,'','e'],['sink',5.15,5.1,0.7,0.5],
+  ['table',1.0,-4.2,6.2,1.1,'Großer Tisch 14 Pers.',6],['counter',-2.8,-6.2,1.5,2.6,'Grill + Abzug'],['counter',-2.8,-3.4,1.5,1.4,'Arbeitsfläche'],
+  ['chair',7.6,-5.6,0.9,0.9],['chair',7.6,-4.4,0.9,0.9],['chair',7.6,-3.2,0.9,0.9]],
+ dims:[[-3,-6.5,9,-6.5,'12,00'],[0,0,0,6,'6,00'],[0,0,8,0,'']],
+ notes:['Die Nordwand ist eine Falt-Glaswand und lässt sich ganz öffnen. Dann bilden Raum und Terrasse eine Fläche, geschlossen ist der Raum klimatisiert (C20–C22).','Im Raum ist Platz für 10 Personen: Sofa-Ecke und Tisch für 6 (C23). Dazu kommen ein Sideboard, eine Küchenzeile mit Spüle (C24) und ein eigenes Gäste-WC (C25).','Auf der Terrasse steht ein großer Tisch für 14 Personen. Stehend passen 20–30 Gäste darauf. Der Grill mit Rauchabzug steht an der Westseite, damit der Rauch nicht zum Haus zieht (C26).']},
+{id:'gast',title:'Gästehaus',sub:'7 × 6 m · für ein Paar, eigenes Bad, keine Küche',
+ outer:[[0,0,7,6]],ext:[[0,-2.1,7,2.1,'überdachter Weg']],
+ rooms:[['Schlafen + Sitzen',0,0,4.5,6,'schlafen',0,[2.7,2.5]],['Bad',4.5,0,2.5,3.5,'bad',0],['Schrank',4.5,3.5,2.5,2.5,'flur',0,[6.2,4.7]]],
+ walls:[[4.5,0,4.5,6],[4.5,3.5,7,3.5]],
+ doors:[[0.9,0,1.9,0,1],[4.5,2.4,4.5,3.2,1],[4.5,4.2,4.5,5.6,0]],
+ windows:[[2.4,0,4.1,0],[1,6,3.5,6],[0,1,0,2.6],[5.6,0,6.4,0]],
+ furn:[['bed',1.35,3.85,1.8,2.0,'','s'],['rect',0.7,5.4,0.55,0.45,''],['rect',3.25,5.4,0.55,0.45,''],
+  ['chair',0.3,1.5,0.8,0.8],['chair',0.3,2.5,0.8,0.8],['rect',3.4,0.2,0.9,0.5,'Kaffee · Kühlschrank'],
+  ['shower',5.75,0.15,1.1,1.2],['wc',7,1.95,0,0,'','e'],['sink',6.4,2.6,0.5,0.7],['rect',4.65,3.65,0.55,2.2,'Schrank']],
+ dims:[[0,0,7,0,'7,00'],[0,0,0,6,'6,00']],
+ notes:['Das Gästehaus ist für ein Paar gedacht: Doppelbett 1,80 m, Sitzecke und ein eigenes Bad mit Dusche und wandhängendem WC. Eine Kochnische gibt es nicht, nur eine Kaffee- und Kühlschrank-Ecke (C9).','Der Eingang liegt im Norden direkt am überdachten Weg (C10a).','Innen hängen keine Kameras (G22g).']},
+{id:'gym',title:'Fitnessraum, Carport und Lager',sub:'Fitnessraum 6 × 5 m · Carport 6 × 9 m für 3 Autos · Lager und Technik 6 × 4 m',
+ outer:[[0,3.5,6,5],[11,9,6,4]],ext:[[0,1.4,11,2.1,'überdachter Weg'],[11,0,6,9,'Carport (offen nach Osten)']],
+ rooms:[['Fitnessraum',0,3.5,6,5,'sport',0,[2.3,5.0]],['Lager',11,9,3,4,'technik',0],['Technik · Generator',14,9,3,4,'technik',0,[15.5,10.6]]],
+ walls:[[14,9,14,13]],
+ doors:[[0.6,3.5,1.6,3.5,1],[11.5,9,12.4,9,1],[15.0,9,16.0,9,1]],
+ windows:[[2.2,3.5,5.6,3.5],[6,4.5,6,7.5],[17,10,17,12]],
+ furn:[['rect',0.3,6.2,0.85,2.0,'Laufband'],['rect',2.1,6.7,1.5,1.5,'Rack'],['rect',3.9,6.25,1.3,0.45,'Bank'],['rect',4.6,7.0,0.6,1.2,'Rad'],['rect',4.0,4.0,1.7,1.9,'Matten'],
+  ['car',12.3,0.6,4.5,1.85],['car',12.3,3.55,4.5,1.85],['car',12.3,6.5,4.5,1.85],
+  ['rect',11.15,9.8,0.5,3.0,'Regal'],['rect',12.0,12.3,1.8,0.55,'Werkbank'],['rect',14.6,11.6,1.8,1.1,'Generator'],['tank',8.6,11.6,1.25,0,'Wassertank']],
+ dims:[[0,3.5,6,3.5,'6,00'],[11,0,17,0,'6,00'],[17,0,17,13,'13,00']],
+ notes:['Der Fitnessraum liegt direkt am Weg von der Einfahrt. Familie und Freunde öffnen ihn mit Code und kommen nicht durchs Haus (C11–C14). Er hat eine Klimaanlage und eine Spiegelwand an der Südseite.','Der Carport für 3 Autos ist mit einem hagelfesten Dach und Photovoltaik geplant (C10, R11).','Lager und Technik sind getrennt. Der Generator steht schallgedämmt mit Lüftungsgitter, daneben der Wassertank als Reserve (G35, R1, R2).']},
+{id:'miet',title:'Miethaus Nr. 10 (Variante A)',sub:'11 × 9 m · 2 Schlafzimmer, voll möbliert · Vorlage auch für Nr. 4 und Nr. 6',
+ outer:[[0,0,11,9]],ext:[[0,-3,11,3,'Veranda']],
+ rooms:[['Wohnen + Küche',0,0,6.5,5.5,'wohnen',1,[4.6,1.0]],['Schlafzimmer 1',6.5,0,4.5,4.5,'schlafen',1,[8.8,1.3]],['Schlafzimmer 2',6.5,4.5,4.5,4.5,'schlafen',1,[8.8,7.4]],['Bad',2.5,5.5,3,3.5,'bad',1,[3.6,6.7]],['HWR',0,5.5,2.5,3.5,'technik',1],['Flur',5.5,5.5,1,3.5,'flur',1]],
+ walls:[[6.5,0,6.5,9],[6.5,4.5,11,4.5],[0,5.5,5.5,5.5],[2.5,5.5,2.5,9],[5.5,5.5,5.5,9]],
+ doors:[[2.4,0,3.4,0,1],[6.5,3.4,6.5,4.3,1],[6.5,6.2,6.5,7.1,1],[5.5,6.8,5.5,7.6,-1],[0.8,5.5,1.6,5.5,1]],
+ windows:[[0.4,0,2.0,0],[3.8,0,6.1,0],[7.3,0,10.2,0],[11,1,11,3],[11,5.5,11,7.5],[7.5,9,10,9],[3.3,9,4.4,9],[0,6.5,0,7.5],[0,1.5,0,4]],
+ furn:[['counter',0.15,0.7,0.6,3.6,'Küche'],['table',1.3,2.0,1.6,0.9,'',2],['sofa',3.3,3.9,2.5,0.85,'','s'],['rect',3.9,2.7,1.2,0.6,''],['rect',6.0,0.4,0.4,1.6,'TV'],
+  ['bed',8.0,2.35,1.6,2.0,'','s'],['rect',10.35,0.3,0.6,1.7,'Schrank'],['rect',6.7,0.15,1.2,0.55,'Schreibtisch'],
+  ['bed',8.0,4.65,1.6,2.0,'','n'],['rect',7.0,8.3,2.0,0.6,'Schrank'],
+  ['shower',2.65,7.6,1.25,1.25],['wc',5.5,6.2,0,0,'','e'],['sink',2.65,5.65,1.0,0.5],
+  ['rect',0.15,8.25,1.3,0.6,'Wasch · Trock.'],['rect',1.6,5.65,0.75,0.5,'Zähler'],
+  ['table',1.2,-2.0,1.6,0.9,'',2],['counter',9.2,-2.4,1.4,0.8,'Grill']],
+ dims:[[0,0,11,0,'11,00'],[0,0,0,9,'9,00']],
+ notes:['Etwa 99 m² brutto mit zwei Schlafzimmern (M4). Wohnen, Essen und Küche sind ein Raum mit Fenstern nach Norden auf die Veranda.','In jedem Schlafzimmer ist Platz für Klimaanlage und Schrank, in einem steht ein Schreibtisch (M23, M26).','Im HWR stehen Waschmaschine und Trockner (M21). Dort hängen auch die eigenen Zähler für Strom und Wasser (M12).','Den Typ kann man für Nr. 4 und Nr. 6 wiederverwenden (M10). Gespiegelt passen auf Nr. 6 zwei Einheiten.']}
+];
+
+// ---------- Zeichnen ----------
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f2=n=>n.toFixed(1).replace('.',',');
+const T=(x,y,s,sz=0.3,w=400,anc='middle',col='#222')=>`<text x="${x}" y="${y}" font-size="${sz}" font-weight="${w}" text-anchor="${anc}" fill="${col}" font-family="Inter,sans-serif">${esc(s)}</text>`;
+function furn([k,x,z,w,d,t,o]){
+ const R=(x,z,w,d,f='#fff',sw=0.025,r=0)=>`<rect x="${x}" y="${z}" width="${w}" height="${d}" rx="${r}" fill="${f}" stroke="#555" stroke-width="${sw}"/>`;
+ let s='';
+ if(k==='rect')s=R(x,z,w,d)+(t?T(x+w/2,z+d/2+0.07,t,Math.min(0.2,w/t.length*1.6,d*0.5),400,'middle','#555'):'');
+ if(k==='counter')s=R(x,z,w,d,'#e9e6e0')+(t?(w>=d?T(x+w/2,z+d/2+0.07,t,0.2,400,'middle','#555'):`<g transform="rotate(-90 ${x+w/2} ${z+d/2})">${T(x+w/2,z+d/2+0.07,t,0.2,400,'middle','#555')}</g>`):'');
+ if(k==='chair')s=R(x,z,w,d,'#fff',0.025,0.12);
+ if(k==='sofa'){s=R(x,z,w,d,'#f3efe8',0.025,0.1);const b=0.22;
+  s+=o==='s'?R(x,z+d-b,w,b,'#ddd6ca'):o==='n'?R(x,z,w,b,'#ddd6ca'):o==='w'?R(x,z,b,d,'#ddd6ca'):R(x+w-b,z,b,d,'#ddd6ca');}
+ if(k==='table'){const n=o||2,cs=0.45;s='';
+  for(let i=0;i<n;i++){const cx=x+(i+0.5)*w/n-cs/2;s+=R(cx,z-cs-0.05,cs,cs,'#fff',0.02,0.08)+R(cx,z+d+0.05,cs,cs,'#fff',0.02,0.08);}
+  if(n<=3){s+=R(x-cs-0.05,z+d/2-cs/2,cs,cs,'#fff',0.02,0.08)+R(x+w+0.05,z+d/2-cs/2,cs,cs,'#fff',0.02,0.08);}
+  s+=R(x,z,w,d,'#f7f3ec')+(t?T(x+w/2,z+d/2+0.07,t,0.2,400,'middle','#555'):'');}
+ if(k==='bed'){s=R(x,z,w,d,'#fff');const p=0.45;
+  if(o==='s'){s+=R(x+0.1,z+d-p-0.05,w/2-0.15,p,'#eee',0.02,0.08)+R(x+w/2+0.05,z+d-p-0.05,w/2-0.15,p,'#eee',0.02,0.08)+`<line x1="${x}" y1="${z+d*0.35}" x2="${x+w}" y2="${z+d*0.35}" stroke="#999" stroke-width="0.02"/>`;}
+  if(o==='n'){s+=R(x+0.1,z+0.05,w/2-0.15,p,'#eee',0.02,0.08)+R(x+w/2+0.05,z+0.05,w/2-0.15,p,'#eee',0.02,0.08)+`<line x1="${x}" y1="${z+d*0.65}" x2="${x+w}" y2="${z+d*0.65}" stroke="#999" stroke-width="0.02"/>`;}
+  if(o==='w'){s+=R(x+0.05,z+0.1,p,d/2-0.15,'#eee',0.02,0.08)+R(x+0.05,z+d/2+0.05,p,d/2-0.15,'#eee',0.02,0.08)+`<line x1="${x+w*0.65}" y1="${z}" x2="${x+w*0.65}" y2="${z+d}" stroke="#999" stroke-width="0.02"/>`;}}
+ if(k==='shower')s=R(x,z,w,d,'#eef6f8')+`<path d="M${x} ${z}L${x+w} ${z+d}M${x+w} ${z}L${x} ${z+d}" stroke="#9ab" stroke-width="0.02"/>`+T(x+w/2,z+d/2-0.05,'Dusche',0.17,400,'middle','#577');
+ if(k==='tub')s=R(x,z,w,d,'#fff',0.025,0.15)+R(x+0.08,z+0.08,w-0.16,d-0.16,'#eef6f8',0.02,0.3);
+ if(k==='sink')s=R(x,z,w,d,'#fff')+(w>d?`<ellipse cx="${x+w/2}" cy="${z+d/2}" rx="${Math.min(0.2,w/4)}" ry="${d*0.3}" fill="none" stroke="#777" stroke-width="0.02"/>`:`<ellipse cx="${x+w/2}" cy="${z+d/2}" rx="${w*0.3}" ry="${Math.min(0.2,d/4)}" fill="none" stroke="#777" stroke-width="0.02"/>`)+(t?T(x+w/2,z-0.08,t,0.16,400,'middle','#555'):'');
+ if(k==='wc'){const dirs={w:[1,0],e:[-1,0],n:[0,1],s:[0,-1]},[ax,az]=dirs[o];const L=0.6,W=0.38;
+  const cx=x+ax*(0.15+L/2),cz=z+az*(0.15+L/2);
+  s=ax?R(ax>0?x:x-0.15,z-W/2,0.15,W,'#ddd')+`<ellipse cx="${cx}" cy="${z}" rx="${L/2-0.05}" ry="${W/2}" fill="#fff" stroke="#555" stroke-width="0.025"/>`
+      :R(x-W/2,az>0?z:z-0.15,W,0.15,'#ddd')+`<ellipse cx="${x}" cy="${cz}" rx="${W/2}" ry="${L/2-0.05}" fill="#fff" stroke="#555" stroke-width="0.025"/>`;}
+ if(k==='stair'){const h=w/2,n=9,st=(d-1.0)/n;s=R(x,z,w,d,'#fff');
+  for(let i=1;i<n;i++){s+=`<line x1="${x}" y1="${z+i*st}" x2="${x+h}" y2="${z+i*st}" stroke="#777" stroke-width="0.02"/><line x1="${x+h}" y1="${z+i*st}" x2="${x+w}" y2="${z+i*st}" stroke="#777" stroke-width="0.02"/>`;}
+  s+=`<line x1="${x+h}" y1="${z}" x2="${x+h}" y2="${z+d-1}" stroke="#555" stroke-width="0.03"/><line x1="${x}" y1="${z+d-1}" x2="${x+w}" y2="${z+d-1}" stroke="#777" stroke-width="0.02"/>`;
+  s+=`<path d="M${x+h/2} ${z+0.2}V${z+d-0.5}H${x+h*1.5}V${z+0.35}" fill="none" stroke="#c8562b" stroke-width="0.04"/><path d="M${x+h*1.5-0.12} ${z+0.5}L${x+h*1.5} ${z+0.3}L${x+h*1.5+0.12} ${z+0.5}" fill="none" stroke="#c8562b" stroke-width="0.04"/>`;}
+ if(k==='car')s=R(x,z,w,d,'#f3f3f3',0.03,0.35)+R(x+1.2,z+0.2,2.0,d-0.4,'#e2e6ea',0.02,0.2);
+ if(k==='tank')s=`<circle cx="${x}" cy="${z}" r="${w}" fill="#e7eef2" stroke="#555" stroke-width="0.03"/>`+T(x,z+0.07,t,0.2,400,'middle','#555');
+ return s;
+}
+function plan(p){
+ const xs=[],zs=[];for(const r of[...p.outer,...p.ext])xs.push(r[0],r[0]+r[2]),zs.push(r[1],r[1]+r[3]);
+ const x0=Math.min(...xs)-1.6,z0=Math.min(...zs)-1.6,x1=Math.max(...xs)+1.1,z1=Math.max(...zs)+1.1;
+ let s=`<svg viewBox="${x0} ${z0} ${x1-x0} ${z1-z0}" style="width:${((x1-x0)*44).toFixed(0)}px;max-width:100%;margin:auto" role="img" aria-label="${esc(p.title)}">`;
+ // Außenflächen
+ for(const[x,z,w,d,t]of p.ext)s+=`<rect x="${x}" y="${z}" width="${w}" height="${d}" fill="${TYP.aussen}" stroke="#a99f86" stroke-width="0.04" stroke-dasharray="0.25 0.15"/>`+T(x+w/2,z+0.45,t,0.26,600,'middle','#7a705a');
+ // Räume
+ for(const[n,x,z,w,d,t]of p.rooms)s+=`<rect x="${x}" y="${z}" width="${w}" height="${d}" fill="${TYP[t]}"/>`;
+ for(const f of p.furn||[])s+=furn(f);
+ // Wände
+ for(const[x,z,w,d]of p.outer)s+=`<rect x="${x}" y="${z}" width="${w}" height="${d}" fill="none" stroke="#1b1b1b" stroke-width="0.3"/>`;
+ for(const[a,b,c,e]of p.walls)s+=`<line x1="${a}" y1="${b}" x2="${c}" y2="${e}" stroke="#1b1b1b" stroke-width="0.12" stroke-linecap="square"/>`;
+ for(const[a,b,c,e]of p.open||[])s+=`<line x1="${a}" y1="${b}" x2="${c}" y2="${e}" stroke="#999" stroke-width="0.025" stroke-dasharray="0.15 0.12"/>`;
+ // Fenster
+ const gap=(a,b,c,e,wd)=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${e}" stroke="#fff" stroke-width="${wd}"/>`;
+ for(const[a,b,c,e]of p.windows)s+=gap(a,b,c,e,0.32)+(b===e?`<line x1="${a}" y1="${b-0.07}" x2="${c}" y2="${e-0.07}" stroke="#4a86a8" stroke-width="0.035"/><line x1="${a}" y1="${b+0.07}" x2="${c}" y2="${e+0.07}" stroke="#4a86a8" stroke-width="0.035"/>`:`<line x1="${a-0.07}" y1="${b}" x2="${c-0.07}" y2="${e}" stroke="#4a86a8" stroke-width="0.035"/><line x1="${a+0.07}" y1="${b}" x2="${c+0.07}" y2="${e}" stroke="#4a86a8" stroke-width="0.035"/>`);
+ for(const[a,b,c,e]of p.fold||[]){s+=gap(a,b,c,e,0.32);let d='';const n=Math.round((c-a)/0.9);for(let i=0;i<n;i++){const xa=a+i*(c-a)/n,xb=a+(i+1)*(c-a)/n;d+=`${i?'L':'M'}${xa} ${b}L${(xa+xb)/2} ${b-0.3}`;}d+=`L${c} ${b}`;s+=`<path d="${d}" fill="none" stroke="#4a86a8" stroke-width="0.04"/>`+T((a+c)/2,b-0.45,'Falt-Glaswand, ganz zu öffnen',0.22,600,'middle','#4a86a8');}
+ // Türen
+ for(const[a,b,c,e,sd]of p.doors){const w=Math.hypot(c-a,e-b);s+=gap(a,b,c,e,0.34);
+  if(!sd){s+=b===e?`<line x1="${a}" y1="${b-0.05}" x2="${a+w*0.55}" y2="${b-0.05}" stroke="#333" stroke-width="0.04"/><line x1="${c-w*0.55}" y1="${b+0.05}" x2="${c}" y2="${b+0.05}" stroke="#333" stroke-width="0.04"/>`:`<line x1="${a-0.05}" y1="${b}" x2="${a-0.05}" y2="${b+w*0.55}" stroke="#333" stroke-width="0.04"/><line x1="${a+0.05}" y1="${e-w*0.55}" x2="${a+0.05}" y2="${e}" stroke="#333" stroke-width="0.04"/>`;continue;}
+  if(b===e){const ez=b+sd*w;s+=`<line x1="${a}" y1="${b}" x2="${a}" y2="${ez}" stroke="#333" stroke-width="0.04"/><path d="M${c} ${b}A${w} ${w} 0 0 ${sd>0?1:0} ${a} ${ez}" fill="none" stroke="#888" stroke-width="0.02"/>`;}
+  else{const ex=a+sd*w;s+=`<line x1="${a}" y1="${b}" x2="${ex}" y2="${b}" stroke="#333" stroke-width="0.04"/><path d="M${a} ${e}A${w} ${w} 0 0 ${sd>0?0:1} ${ex} ${b}" fill="none" stroke="#888" stroke-width="0.02"/>`;}}
+ // Raumnamen
+ for(const[n,x,z,w,d,,,L]of p.rooms){const a=w*d,sz=Math.min(0.32,w/n.length*1.75),cx=L?L[0]:x+w/2,cz=L?L[1]:z+d/2;
+  s+=`<g>${T(cx,cz-0.02,n,sz,600,'middle','#1b1b1b')}${T(cx,cz+sz+0.08,f2(a)+' m²',sz*0.85,400,'middle','#555')}</g>`;}
+ // Maße
+ for(const[a,b,c,e,t]of p.dims||[]){if(!t)continue;if(b===e){const y=Math.min(...zs)-0.9;s+=`<path d="M${a} ${y}H${c}M${a} ${y-0.15}V${y+0.15}M${c} ${y-0.15}V${y+0.15}" stroke="#555" stroke-width="0.025"/>`+T((a+c)/2,y-0.15,t+' m',0.28,400,'middle','#555');}
+  else{const x=Math.min(...xs)-0.9;s+=`<path d="M${x} ${b}V${e}M${x-0.15} ${b}H${x+0.15}M${x-0.15} ${e}H${x+0.15}" stroke="#555" stroke-width="0.025"/><g transform="rotate(-90 ${x-0.15} ${(b+e)/2})">${T(x-0.15,(b+e)/2,t+' m',0.28,400,'middle','#555')}</g>`;}}
+ // Nordpfeil
+ const nx=x1-0.7,nz=z0+0.9;s+=`<path d="M${nx} ${nz-0.5}L${nx+0.25} ${nz+0.3}L${nx} ${nz+0.15}L${nx-0.25} ${nz+0.3}Z" fill="#c8562b"/>`+T(nx,nz+0.7,'N',0.3,700,'middle','#c8562b');
+ return s+'</svg>';
+}
+const area=p=>p.rooms.reduce((s,r)=>s+r[3]*r[4],0);
+const wohn=PLANS.filter(p=>p.id==='eg'||p.id==='og').reduce((s,p)=>s+p.rooms.filter(r=>r[6]).reduce((t,r)=>t+r[3]*r[4],0),0)-2.2*3.3; // Treppenloch im OG abziehen
+const netto=wohn*0.92;
+const $=id=>document.getElementById(id);
+$('kpis').innerHTML=`<div><b><em>≈ ${Math.round(netto)} m²</em></b>Wohnfläche Haupthaus (Ziel 160 m²)</div><div><b>2 + 2</b>Schlafzimmer und Bäder</div><div><b>${PLANS.length}</b>Pläne</div>`;
+$('nav').innerHTML=PLANS.map(p=>`<a href="#${p.id}">${esc(p.title.replace('Haupthaus – ','Haus '))}</a>`).join('');
+$('main').innerHTML=PLANS.map(p=>{
+ const rows=p.rooms.map(r=>`<tr><td><span class="sw" style="background:${TYP[r[5]]}"></span>${esc(r[0])}</td><td class="n">${f2(r[3]*r[4])} m²</td></tr>`).join('');
+ const ext=p.ext.filter(e=>!/Dach|Weg/.test(e[4])).map(e=>`<tr><td><span class="sw" style="background:${TYP.aussen}"></span>${esc(e[4])}</td><td class="n">${f2(e[2]*e[3])} m²</td></tr>`).join('');
+ const extra=p.id==='eg'||p.id==='og'?'':'';
+ return `<section id="${p.id}"><h2>${esc(p.title)}</h2><p class="sub">${esc(p.sub)}</p><div class="grid"><div class="plan">${plan(p)}</div><div>
+ <table><thead><tr><th>Raum</th><th class="n">Fläche</th></tr></thead><tbody>${rows}<tr class="sum"><td>Summe innen</td><td class="n">${f2(area(p))} m²</td></tr>${ext}</tbody></table>
+ <ul class="pts">${p.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div></div></section>`;}).join('');
+// Flächenbalken im Kopf
+{const k=$('kpis'),d=document.createElement('div');d.style.minWidth='240px';d.style.flex='1';
+ d.innerHTML=`<span>Wohnfläche gegenüber Ziel</span><div class="bar"><i style="width:${Math.min(100,netto/200*100)}%"></i><s style="left:${160/200*100}%"></s></div><span>Strich = 160 m²</span>`;k.appendChild(d);}
+function hash(){const el=location.hash&&document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView();}
+addEventListener('hashchange',hash);hash();
+}
+</script>
+</body>
+</html>
