@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 21.12.2026 · Version 0.3 (Entwurf zum Ausfüllen)
+Stand: 21.12.2026 · Version 0.4 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -110,7 +110,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G20 | Einfriedung (Mauer, Zaun, Hecke) | | gemeinsam oder pro Grundstück? |
 | G21 | Fenstergitter und Sicherheitstüren | | |
 | G22 | Alarmanlage oder Kameras | | |
-| G23 | Gesichert, wenn niemand da ist (Abwesenheit über Monate?) | | |
+| G23 | Gesichert, wenn niemand da ist (Abwesenheit über Monate) | M | Christian ist anfangs nur einige Monate im Jahr vor Ort |
 
 ### 2.4 Außenbereich
 
@@ -118,7 +118,8 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 |---|---|---|---|
 | G30 | *Quincho* (überdachter Grillplatz) | | |
 | G31 | Pool | | |
-| G32 | Carport oder Garage (Anzahl Autos?) | | |
+| G32 | **Carport auf jedem Grundstück für mindestens 2 Autos** (Nr. 21: 3 Autos) | M | gilt auch für die Mietobjekte |
+| G35 | **Lagerraum auf jedem Grundstück** | M | gilt auch für die Mietobjekte |
 | G33 | Vorhandene Bäume möglichst erhalten | | Grundstücke sind bewaldet |
 | G34 | Nutzgarten oder Obstbäume | | |
 
@@ -139,16 +140,16 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 
 | # | Anforderung | Prio | Bemerkung |
 |---|---|---|---|
-| C1 | Nutzung: Hauptwohnsitz, Zweitwohnsitz oder Feriendomizil? | | ❓ |
+| C1 | Nutzung: **langfristig Hauptwohnsitz**, anfangs Ferienwohnsitz mit einigen Monaten Aufenthalt pro Jahr | M | Das Haus muss lange Abwesenheit gut überstehen: Sicherheit (G23), wartungsarm, Schutz vor Feuchtigkeit und Schimmel, Fernüberwachung |
 | C2 | **Wohnbereich mit Aussicht nach Norden** | M | Die Karte ist genordet (siehe Abschnitt 1). Nach Norden liegt die freie Fläche (Fracción B), 21 hat dorthin freien Blick. Auf der Südhalbkugel ist Norden die Sonnenseite: viel Licht, aber auch viel Wärme. Große Fenster nach Norden brauchen deshalb Dachüberstand oder Beschattung und Sonnenschutzglas |
-| C3 | Wohnbereich eventuell **im Obergeschoss**, weil die Aussicht dort besser ist | S | ❓ noch offen. Folge: Treppe, Statik, Kosten, Barrierefreiheit im Alter |
+| C3 | Wohnbereich **im Obergeschoss** möglich, weil die Aussicht dort besser ist | S | Zwei Geschosse sind auf Nr. 21 geklärt und erlaubt. Nr. 10 dahinter gehört ebenfalls Christian, es wird also niemandem die Sicht genommen. Ob oben oder unten, entscheidet der Entwurf. Treppe und Barrierefreiheit im Alter mitbedenken |
 | C4 | **Wohnzimmer und Küche offen verbunden** | M | |
 | C5 | **Küche einfach, aber hochwertig** (wenige, gute Geräte, robuste Arbeitsplatte) | M | |
-| C6 | **Kleiner Arbeitsplatz mit Blick nach draußen**, im Wohnbereich oder direkt daneben | M | ❓ Reicht eine Nische, oder braucht es einen eigenen Raum (Videocalls, Ruhe)? |
-| C7 | Wohnfläche (m²) | | ❓ |
-| C8 | Anzahl Schlafzimmer / Bäder | | ❓ |
-| C9 | Gästezimmer oder separates Gästehaus | | ❓ |
-| C10 | Lagerraum / Werkstatt | | ❓ |
+| C6 | **Arbeitsnische im Wohnbereich** mit Blick nach draußen | M | Eine Nische reicht, kein eigener Raum |
+| C7 | **Wohnfläche ca. 160 m²** | M | ohne Gästehaus, Fitnessraum, Quincho, Carport und Lagerraum |
+| C8 | **2 Schlafzimmer, 2 Bäder**: ein großes Hauptbad und ein Gästebad | M | Bei 160 m² bleibt viel Platz für Wohnen, Küche und großzügige Räume |
+| C9 | **Separates Gästehaus** | M | ❓ Größe, Schlafplätze, eigenes Bad, Kochnische? Lage: auf Nr. 21 oder zusammen mit Fitnessraum und Quincho auf Nr. 10 |
+| C10 | **Carport für 3 Autos** und **Lagerraum** | M | siehe G32/G35. ❓ Zusätzlich eine Werkstatt? |
 
 ### 3.2 Fitnessraum
 
@@ -236,7 +237,7 @@ Hinweis: Grundstück 5 ist das kleinste und liegt am Wendehammer. Die nutzbare F
 ## 7. Offene Fragen (Sammlung)
 
 1. Grundstück 10: als eigenes Mietobjekt nutzen oder mit 21 zusammenlegen?
-1a. Soll das Wohnzimmer ins Obergeschoss?
+1a. Gästehaus (C9): Größe, Ausstattung und Lage auf Nr. 21 oder Nr. 10?
 2. Wie ist das Gelände geneigt? Welche Auflagen bringt die Reserva del Lago Ypacaraí mit sich?
 3. Welche Erschließung gibt es schon (Wasser, Strom, Straße)?
 4. Welche Bauvorschriften gelten in der Gemeinde?
