@@ -210,6 +210,8 @@ Hinweis: Fitnessraum und Treffpunkt könnten ein gemeinsames Gebäude mit gemein
 
 ## 4. Andrea – Grundstück 5 (1.180 m²)
 
+Wird über den [Fragebogen](fragebogen-andrea-johann.md) erfasst.
+
 | # | Anforderung | Prio | Bemerkung |
 |---|---|---|---|
 | A1 | Nutzung: Hauptwohnsitz, Zweitwohnsitz oder Feriendomizil? | | |
@@ -222,6 +224,8 @@ Hinweis: Fitnessraum und Treffpunkt könnten ein gemeinsames Gebäude mit gemein
 Hinweis: Grundstück 5 ist das kleinste und liegt am Wendehammer. Die nutzbare Fläche hängt stark von den Grenzabständen ab.
 
 ## 5. Johann – Grundstück 11 (1.785 m²)
+
+Wird über den [Fragebogen](fragebogen-andrea-johann.md) erfasst.
 
 | # | Anforderung | Prio | Bemerkung |
 |---|---|---|---|
