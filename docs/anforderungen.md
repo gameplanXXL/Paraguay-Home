@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 21.12.2026 · Version 0.6 (Entwurf zum Ausfüllen)
+Stand: 21.12.2026 · Version 0.7 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -240,26 +240,43 @@ Hinweis: Grundstück 5 ist das kleinste und liegt am Wendehammer. Die nutzbare F
 
 | # | Anforderung | Prio | Bemerkung |
 |---|---|---|---|
-| M1 | Zielgruppe: Einheimische, Auswanderer, Feriengäste? | | bestimmt fast alles andere |
-| M2 | Mietform: langfristig oder Ferienvermietung (z. B. Airbnb) | | |
-| M3 | Anzahl Einheiten pro Grundstück (Einfamilienhaus, Doppelhaus, kleine Wohnanlage) | | Nr. 6 ist groß genug für mehrere Einheiten |
-| M4 | Größe pro Einheit (m², Zimmer) | | |
-| M5 | Möbliert oder unmöbliert | | |
+| M1 | **Zielgruppe: neue Auswanderer** (Ankommen, solange sie selbst bauen oder suchen) **und Langzeitmieter (Expats)** | M | vor allem deutschsprachig |
+| M2 | **Mietdauer flexibel: ab 1 Monat bis mehrere Jahre** | M | Unter 7 Tagen ist laut Gemeinschaftsordnung verboten. Ferienvermietung ist nicht das Ziel |
+| M3 | **Nr. 4: 1 Einheit · Nr. 6: 2 Einheiten** | M | Auf Nr. 6 als Doppelhaus oder zwei kleine Häuser. ❓ Mit TEKOA klären, ob 2 Einheiten auf einem Grundstück erlaubt sind (Verbot gewerblicher Nutzung) |
+| M4 | **Mittlere Größe: 80–110 m², 2 Schlafzimmer**, für Paare oder kleine Familien | M | Zweites Schlafzimmer auch als Arbeitszimmer oder Gästezimmer nutzbar |
+| M5 | **Voll möbliert**: Einzug nur mit Koffer | M | siehe M20–M27 |
 | M6 | Ziel-Miete bzw. Mindestrendite | | ❓ |
-| M7 | Ortsübliche Miete am Standort recherchieren | | ❓ |
+| M7 | Ortsübliche Miete für möblierte Häuser im Raum Emboscada, San Bernardino und Altos recherchieren | | ❓ |
+| M8 | Nr. 10 als dritter Mietstandort mit demselben Haustyp, falls es eigenständig bleibt (siehe Abschnitt 1) | K | |
 
 ### 6.2 Bau und Betrieb
 
 | # | Anforderung | Prio | Bemerkung |
 |---|---|---|---|
-| M10 | Einheitliches Typenhaus für beide Grundstücke (günstiger) | | |
-| M11 | Robuste, wartungsarme Ausstattung | | |
-| M12 | Getrennte Zähler für Strom und Wasser pro Einheit | | |
-| M13 | Eigener Eingang und Stellplatz pro Einheit | | |
-| M14 | Privatsphäre gegenüber den Eigentümerhäusern | | |
-| M15 | Verwaltung vor Ort: Hausverwalter, Reinigung, Schlüsselübergabe | | ❓ Wer übernimmt das? |
-| M16 | Gemeinsame Einrichtungen für die Mieter (Pool, *Quincho*)? | | |
-| M17 | Später auch Verkauf möglich (Aufteilung, Grundbuch) | | |
+| M10 | **Ein Haustyp für alle Mieteinheiten** (Nr. 4, beide auf Nr. 6, eventuell Nr. 10) | S | günstiger in Bau, Einrichtung und Ersatzteilen |
+| M11 | Robuste, wartungsarme Ausstattung (Fliesen statt Parkett, Edelstahl, robuste Armaturen) | M | |
+| M12 | **Eigene Zähler** für Strom und Wasser pro Einheit | M | Die TEKOA-Wasseruhr und die 15.000 l pro Monat gelten **pro Grundstück**. Auf Nr. 6 teilen sich zwei Haushalte das Kontingent, deshalb Unterzähler. 15.000 l reichen grob für 2–3 Personen |
+| M13 | **Eigener Eingang, eigener Garten und eigener Carport für 2 Autos pro Einheit** | S | ❓ Auf Nr. 6 also 2 × 2 Stellplätze, oder reichen insgesamt 2? |
+| M14 | Privatsphäre zwischen den beiden Einheiten auf Nr. 6 und gegenüber den Nachbarn | M | Hecke oder Zaun bis 1,80 m |
+| M15 | Verwaltung vor Ort: Hausverwalter, Reinigung, Schlüsselübergabe, Notfälle | M | ❓ Wer übernimmt das, wenn Christian nicht da ist? |
+| M16 | Gemeinsame Einrichtungen für die Mieter (Pool, *Quincho*)? | | ❓ |
+| M17 | Jede Einheit später einzeln verkaufbar | K | |
+| M18 | Gleicher Grundschutz wie die Eigentümerhäuser: Notstrom, Wasservorrat, Reserve-Internet, Dach, Termiten (Abschnitt 2) | M | Gerade Neuankömmlinge sind auf funktionierende Technik angewiesen |
+| M19 | **Smartlock mit Code** für Ein- und Auszug ohne Schlüsselübergabe | S | passt zu wechselnden Mietern und zu Christians Abwesenheit |
+
+### 6.3 Ausstattung „voll möbliert“
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| M20 | Komplett eingerichtete Küche: Herd (Gas, siehe R4), Backofen, Kühlschrank mit Gefrierfach, Mikrowelle, Geschirr, Töpfe | M | |
+| M21 | Waschmaschine und Wäscheleine bzw. überdachter Trockenplatz | M | |
+| M22 | Betten, Bettwäsche, Handtücher, Schränke | M | |
+| M23 | **Klimaanlage in allen Schlafräumen und im Wohnraum**, Deckenventilatoren | M | |
+| M24 | **WLAN im Mietpreis inklusive** | M | Neuankömmlinge brauchen ab dem ersten Tag Internet |
+| M25 | Arbeitsplatz (Schreibtisch) für Homeoffice | S | viele Auswanderer arbeiten online |
+| M26 | Möblierte Terrasse mit Grill | S | |
+| M27 | Inventarliste und Fotodokumentation für die Übergabe | M | |
+| M28 | Nebenkosten: pauschal oder nach Zähler? | | ❓ Bei kurzen Mietzeiten ist eine Pauschale einfacher |
 
 ---
 
