@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 21.12.2026 · Version 0.5 (Entwurf zum Ausfüllen)
+Stand: 21.12.2026 · Version 0.6 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -77,6 +77,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | # | Anforderung | Prio | Bemerkung |
 |---|---|---|---|
 | R1 | **Strom:** USV (Batteriepuffer, überbrückt Unterbrechungen sofort) und Generator für längere Ausfälle | M | Was muss mindestens laufen? Kühlschrank, Pumpe, Licht, Internet, eine Klimaanlage? Zusätzlich Solaranlage? |
+| R1a | Notstrom für **mehrere Tage** auslegen: Generator startet automatisch (Umschalter), Treibstoffvorrat, Überspannungsschutz | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md). Im Dezember 2026 gab es in Asunción bis zu 6 Tage ohne Strom |
 | R2 | **Wasser:** Vorrat für mehrere Tage (Tank bzw. Zisterne) | M | Pumpe hängt an USV/Generator. Eigener Brunnen? Vorrat in Tagen festlegen |
 | R3 | **Internet:** zweiter Anschluss als Reserve (z. B. Starlink oder Mobilfunk), Router an der USV | M | |
 | R4 | **Kochen:** auch ohne Strom möglich (Gasherd oder zumindest Gaskocher) | M | |
@@ -85,6 +86,9 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | R7 | **Sturmfest:** Dach gut verankert, keine großen Bäume direkt am Haus, Fensterläden | S | ergänzt; Johann hat nur „starker Wind“ genannt |
 | R8 | **Starkregen:** Dachentwässerung ausreichend groß, Gefälle weg vom Haus, erhöhter Sockel | M | ergänzt |
 | R9 | Gemeinsame Lösung für alle drei Grundstücke prüfen (z. B. ein großer Generator, gemeinsamer Brunnen) | K | Kosten gegen Abhängigkeit abwägen |
+| R10 | Große Bäume mit Abstand zu Haus, Carport und Stromzuleitung. **Zuleitung möglichst unterirdisch** | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md). Umstürzende Bäume waren die Hauptursache der Ausfälle |
+| R11 | **Carport hagelfest** | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| R12 | Hagelfeste Ausführung auch an **First, Graten und Anschlüssen** des Dachs | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
 
 ### 2.1 Erschließung und Versorgung
 
@@ -109,6 +113,11 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G14 | Bauweise: Ziegel (landesüblich) oder andere | | |
 | G15 | Pflegeleichte, langlebige Materialien | M | |
 | G16 | Barrierearm bzw. ebenerdig, auch für später | | |
+| G17 | **Termitenschutz**: chemische Sperre unter der Bodenplatte, kein unbehandeltes Holz im Dachstuhl, jährliche Kontrolle | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md). Termiten befallen auch Neubauten |
+| G18 | **Schutz vor aufsteigender Feuchtigkeit**: Horizontalsperre, Drainage ums Haus | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G19 | **Hitzeschutz am Dach**: hinterlüftetes Dach (~40 cm Luftspalt) oder thermoakustische Paneele | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G19a | Spätere **Erweiterung** des Hauses von Anfang an mitplanen | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G19b | Pläne der **tatsächlich verlegten Leitungen** (Wasser, Abwasser, Strom) vom Bauunternehmer verlangen | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
 
 ### 2.3 Sicherheit
 
@@ -116,7 +125,17 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 |---|---|---|---|
 | G20 | Einfriedung (Mauer, Zaun, Hecke) | | gemeinsam oder pro Grundstück? |
 | G21 | Fenstergitter und Sicherheitstüren | | |
-| G22 | Alarmanlage oder Kameras | | |
+| G22 | **Alarmanlage mit Videoüberwachung, die die Privatsphäre wahrt** | M (C) | Wunsch von Christian. Bei Andrea und Johann noch offen |
+| G22a | Alarm über Sensoren an Türen und Fenstern sowie Bewegungsmelder. Kameras liefern **nur im Alarmfall** kurze Clips (Bildprüfung) | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G22b | **Kameras nur außen** (Einfahrt, Türen, Carport, Grundstücksrand). Innen keine oder nur mit mechanischer Abdeckung | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G22c | **Privatzonen schwärzen**: Nachbargrundstücke, Straße und eigene Sitzbereiche werden nicht gefilmt | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md). Wichtig für das Verhältnis zu den Nachbarn |
+| G22d | **Aufnahmen lokal speichern** (Rekorder im Haus, verschlossen), keine Cloud als Pflicht. Fernzugriff über VPN | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G22e | Alarmanlage, Kameras und Router laufen über **Akku/USV** und melden sich notfalls über **Mobilfunk** | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md). Strom- und Internetausfälle sind häufig |
+| G22f | Optional mit Sicherheitsdienst verbinden (z. B. Prosegur). Der Dienst sieht Bilder nur im Alarmfall | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G22g | Kameras des Eigentümers filmen keine Mietobjekte, nicht das Gästehaus von innen und keine Außenbereiche der Mieter | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G24 | **Fernüberwachung bei Abwesenheit**: Sensoren für Wasserleck, Luftfeuchte, Temperatur und Stromausfall, mit Meldung aufs Handy | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G25 | Lüftung oder Entfeuchtung bei Abwesenheit, gegen Schimmel | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G26 | ❓ Plant TEKOA einen Wachdienst oder ein Kamerasystem für die ganze Siedlung? | | mit TEKOA klären |
 | G23 | Gesichert, wenn niemand da ist (Abwesenheit über Monate) | M | Christian ist anfangs nur einige Monate im Jahr vor Ort |
 
 ### 2.4 Außenbereich
