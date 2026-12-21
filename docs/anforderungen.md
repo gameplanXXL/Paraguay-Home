@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 21.12.2026 · Version 0.4 (Entwurf zum Ausfüllen)
+Stand: 21.12.2026 · Version 0.5 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -54,7 +54,13 @@ Koordinaten, Google-Maps-Links, Grenzdaten und Vertragskonditionen stehen in **[
 **Grundstück 10: noch nicht entschieden, zwei Möglichkeiten**
 
 - **Variante A – eigenes Mietobjekt:** Haus auf Nr. 10, wird vermietet und gehört dann zu Teil 6.
+- **Bevorzugt: Variante A**, falls alles darauf passt. Wird es zu eng, dann Variante B.
 - **Variante B – Zusammenlegung mit 21:** 21 und 10 haben eine gemeinsame Grenze von 40 m. Zusammen ergeben sie **3.783 m²** mit zwei Seiten an der Straße. Dann könnten Fitnessraum und Treffpunkt (siehe C10–C25) auf der Fläche von Nr. 10 stehen. Gäste und andere Nutzer hätten einen eigenen Zugang von der Straße und müssten nicht durch den privaten Bereich am Wohnhaus.
+- **Auch bei Variante B soll Nr. 10 später abtrennbar bleiben**, damit es bei einem Verkauf eine eigene Einheit werden kann. Dafür muss geplant werden:
+  - Gebäude auf Nr. 10 halten 3 m Abstand zur Grenze mit Nr. 21. Kein Gebäude steht über der Grenze.
+  - Nr. 10 hat eigene Anschlüsse: Wasserzähler, Stromzähler und eine eigene Klärgrube, oder diese lassen sich später leicht trennen.
+  - Nr. 10 hat eine eigene Zufahrt von der Straße.
+  - Was auf Nr. 10 steht, muss auch allein nutzbar sein, z. B. Gästehaus mit Bad als kleines Wohnhaus.
 
 ❓ Die Parzellierung in einzelne Grundstücke ist noch vorläufig. Nummern, Flächen und Grenzen können sich laut Reservierungsvertrag noch ändern. Gibt es Höhenangaben zum Gelände und ein Bodengutachten?
 ❓ Welche Bauregeln gelten zusätzlich bei der Gemeinde Emboscada und für die Reserva del Lago Ypacaraí (maximale bebaute Fläche, Genehmigungen)?
@@ -86,7 +92,8 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 |---|---|---|---|
 | G1 | Wasserversorgung: öffentliches Netz, Gemeinschaftsbrunnen oder eigener Brunnen | | ❓ Was ist vorhanden? |
 | G2 | Wassertank als Reserve (Hochtank oder Zisterne mit Pumpe) | | |
-| G3 | Abwasser über Klärgrube (*cámara séptica*) und Versickerung | | Abstand zum Brunnen beachten |
+| G3 | Abwasser über Klärgrube (*cámara séptica*) und Versickerung | M | Dreikammer-Klärgrube ist Pflicht (Gemeinschaftsordnung) |
+| G3a | **Toilettenpapier darf ins WC**: Abflussrohre der WCs und Hauptleitung bis zur Klärgrube mit **Durchmesser wie in Deutschland (DN 100 / 110 mm)**, ausreichend Gefälle, Klärgrube ausreichend groß | M | In vielen südlichen Ländern ist das zu knapp ausgelegt, und das Papier kommt in den Eimer. Gilt für alle Häuser, auch die Mietobjekte |
 | G4 | Stromanschluss über ANDE | | Notstrom siehe R1 |
 | G6 | Internet (Glasfaser oder Mobilfunk) | | Reserve siehe R3 |
 | G7 | Regenwasser sammeln für den Garten | | |
@@ -100,7 +107,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G11 | Klimaanlagen in den Schlafräumen | | |
 | G12 | Mückengitter an allen Fenstern und Türen | | Dengue |
 | G14 | Bauweise: Ziegel (landesüblich) oder andere | | |
-| G15 | Pflegeleichte, langlebige Materialien | | |
+| G15 | Pflegeleichte, langlebige Materialien | M | |
 | G16 | Barrierearm bzw. ebenerdig, auch für später | | |
 
 ### 2.3 Sicherheit
@@ -144,11 +151,14 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | C2 | **Wohnbereich mit Aussicht nach Norden** | M | Die Karte ist genordet (siehe Abschnitt 1). Nach Norden liegt die freie Fläche (Fracción B), 21 hat dorthin freien Blick. Auf der Südhalbkugel ist Norden die Sonnenseite: viel Licht, aber auch viel Wärme. Große Fenster nach Norden brauchen deshalb Dachüberstand oder Beschattung und Sonnenschutzglas |
 | C3 | Wohnbereich **im Obergeschoss** möglich, weil die Aussicht dort besser ist | S | Zwei Geschosse sind auf Nr. 21 geklärt und erlaubt. Nr. 10 dahinter gehört ebenfalls Christian, es wird also niemandem die Sicht genommen. Ob oben oder unten, entscheidet der Entwurf. Treppe und Barrierefreiheit im Alter mitbedenken |
 | C4 | **Wohnzimmer und Küche offen verbunden** | M | |
-| C5 | **Küche einfach, aber hochwertig** (wenige, gute Geräte, robuste Arbeitsplatte) | M | |
+| C0 | **Das ganze Haus soll hochwertig sein**: Materialien, Ausführung, Ausstattung | M | |
+| C5 | **Küche hochwertig**, schlicht gestaltet (wenige, sehr gute Geräte, robuste Arbeitsplatte) | M | |
+| C5a | **Wandhängende WCs** (Vorwandinstallation), damit man darunter gut wischen kann | M | |
+| C5b | **Dusch-WC** (z. B. Geberit AquaClean) | S | ❓ nur wenn es in Paraguay erhältlich und wartbar ist, sonst entfällt der Punkt. Steckdose am WC vorsehen |
 | C6 | **Arbeitsnische im Wohnbereich** mit Blick nach draußen | M | Eine Nische reicht, kein eigener Raum |
 | C7 | **Wohnfläche ca. 160 m²** | M | ohne Gästehaus, Fitnessraum, Quincho, Carport und Lagerraum |
 | C8 | **2 Schlafzimmer, 2 Bäder**: ein großes Hauptbad und ein Gästebad | M | Bei 160 m² bleibt viel Platz für Wohnen, Küche und großzügige Räume |
-| C9 | **Separates Gästehaus** | M | ❓ Größe, Schlafplätze, eigenes Bad, Kochnische? Lage: auf Nr. 21 oder zusammen mit Fitnessraum und Quincho auf Nr. 10 |
+| C9 | **Separates Gästehaus für ein Paar** mit eigenem Bad, **ohne Kochnische** | M | ❓ Lage auf Nr. 21 oder Nr. 10 ist noch offen (siehe Abschnitt 1, Grundstück 10) |
 | C10 | **Carport für 3 Autos** und **Lagerraum** | M | siehe G32/G35. ❓ Zusätzlich eine Werkstatt? |
 
 ### 3.2 Fitnessraum
@@ -237,7 +247,7 @@ Hinweis: Grundstück 5 ist das kleinste und liegt am Wendehammer. Die nutzbare F
 ## 7. Offene Fragen (Sammlung)
 
 1. Grundstück 10: als eigenes Mietobjekt nutzen oder mit 21 zusammenlegen?
-1a. Gästehaus (C9): Größe, Ausstattung und Lage auf Nr. 21 oder Nr. 10?
+1a. Wie werden Wohnhaus, Gästehaus, Fitnessraum und Quincho auf Nr. 21 und Nr. 10 verteilt? Bevorzugt wird Nr. 10 als eigenständiges Haus. Nr. 10 soll in jedem Fall abtrennbar bleiben.
 2. Wie ist das Gelände geneigt? Welche Auflagen bringt die Reserva del Lago Ypacaraí mit sich?
 3. Welche Erschließung gibt es schon (Wasser, Strom, Straße)?
 4. Welche Bauvorschriften gelten in der Gemeinde?
