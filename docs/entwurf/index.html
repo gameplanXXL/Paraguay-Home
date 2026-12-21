@@ -195,21 +195,21 @@ function building(def){
 }
 
 // Haupthaus + Quincho + Verbindungsweg (gemeinsam parallel zur Nordgrenze gedreht)
-building({id:'haus',name:'Haupthaus',color:C.r.wohnen,pos:HC,rot:TH,sub:'2 Geschosse · ca. 166 m² Wohnfläche',lbl:[-2,10.5,0],
- info:`<p>Wohnen, Küche und Essen offen im EG, mit großen Glasfronten nach Norden zur Aussicht (C2, C4). Davor eine 3,5 m tiefe Veranda als Sonnenschutz (G10, G36). Die Nordsonne steht im Sommer hoch, der Überstand hält sie draußen.</p><p>Im OG liegen das Hauptschlafzimmer mit großem Bad und Ankleide und die Arbeitsnische mit Nordblick (C6). Davor ist ein Balkon auf dem Verandadach (C3).</p><p>Im EG liegen das zweite Schlafzimmer mit Gästebad (C8) und der Hauswirtschafts- und Technikraum mit USV und Batterien (R1). Dazu kommen Walmdächer (R12) und Photovoltaik auf den Nordflächen.</p><p>Der Quincho liegt westlich, über einen überdachten Weg erreichbar.</p><p>EG 14 × 8,5 m, OG 10 × 8,5 m. Das ergibt ca. 166 m² Wohnfläche, gewünscht sind ca. 160 m². Die Grundrisse zeigen alle Räume mit Möbeln.</p>`,
- rooms:[['Wohnen',-7,-4.25,7.5,5,0,'wohnen'],['Küche + Essen',0.5,-4.25,6.5,5,0,'wohnen'],['Schlafzimmer 2',-7,0.75,4.2,3.5,0,'schlafen'],['Flur',-2.8,0.75,2.4,1,0,'flur'],['Gästebad',-2.8,1.75,2.4,2.5,0,'bad'],['Diele + Treppe',-0.4,0.75,3.2,3.5,0,'flur'],['HWR · Technik · USV',2.8,0.75,4.2,3.5,0,'technik'],['Veranda',-7,-7.75,14,3.5,0,'aussen'],['Hauptschlafzimmer',-7,-4.25,5.5,4.2,1,'schlafen'],['Galerie + Arbeitsnische',-1.5,-4.25,4.5,2.8,1,'wohnen'],['Hauptbad',-7,-0.05,4.2,4.3,1,'bad'],['Ankleide',-2.8,-0.05,2.4,4.3,1,'flur'],['Flur + Treppe',-0.4,-1.45,3.4,5.7,1,'flur'],['Balkon',-7,-7.75,10,3.5,1,'aussen']],
+building({id:'haus',name:'Haupthaus',color:C.r.wohnen,pos:HC,rot:TH,sub:'2 Geschosse · ca. 200 m² Wohnfläche',lbl:[-2,10.5,0],
+ info:`<p>Wohnen, Küche und Essen offen im EG, mit großen Glasfronten nach Norden zur Aussicht (C2, C4). Davor eine 3,5 m tiefe Veranda als Sonnenschutz (G10, G36). Die Nordsonne steht im Sommer hoch, der Überstand hält sie draußen.</p><p>Im OG liegen das Hauptschlafzimmer mit großem Bad und Ankleide und die Arbeitsnische mit Nordblick (C6). Davor ist ein Balkon auf dem Verandadach (C3).</p><p>Im EG liegen das zweite Schlafzimmer mit Gästebad (C8) und der Hauswirtschafts- und Technikraum mit USV und Batterien (R1). Dazu kommen Walmdächer (R12) und Photovoltaik auf den Nordflächen.</p><p>Der Quincho liegt westlich, über einen überdachten Weg erreichbar.</p><p>EG 15 × 9,5 m, OG 11 × 9,5 m. Das ergibt ca. 200 m² Wohnfläche, bewusst mehr als die ursprünglich gewünschten ca. 160 m². Die Grundrisse zeigen alle Räume mit Möbeln.</p>`,
+ rooms:[['Wohnen',-7,-4.25,7.5,5,0,'wohnen'],['Küche + Essen',0.5,-4.25,7.5,5,0,'wohnen'],['Schlafzimmer 2',-7,0.75,4.6,4.5,0,'schlafen'],['Flur',-2.4,0.75,2.4,1,0,'flur'],['Gästebad',-2.4,1.75,2.4,3.5,0,'bad'],['Diele + Treppe',0,0.75,3.2,4.5,0,'flur'],['HWR · Technik · USV',3.2,0.75,4.8,4.5,0,'technik'],['Veranda',-7,-7.75,15,3.5,0,'aussen'],['Hauptschlafzimmer',-7,-4.25,5.5,4.5,1,'schlafen'],['Galerie + Arbeitsnische',-1.5,-4.25,5.5,4,1,'wohnen'],['Hauptbad',-7,0.25,4.6,5,1,'bad'],['Ankleide',-2.4,0.25,2.4,5,1,'flur'],['Flur + Treppe',0,-0.25,4,5.5,1,'flur'],['Balkon',-7,-7.75,11,3.5,1,'aussen']],
  build(p){
-  box(p,-7,-4.25,14,8.5,0,3.1,C.wall);
-  box(p,-7,-4.25,10,8.5,3.1,2.9,C.wall);
-  box(p,-6.6,-4.37,13.2,0.1,0.25,2.5,C.glass);          // Glasfront EG Nord
-  box(p,-6.6,-4.37,9.2,0.1,3.4,2.2,C.glass);            // Fenster OG Nord
-  box(p,-7.12,-3.25,0.1,3,0.9,1.5,C.glass);box(p,7.02,-3.25,0.1,2.6,0.9,1.5,C.glass);
-  box(p,-7,-7.95,14,3.7,2.95,0.25,C.slab);posts(p,[-7,-7.95,14,3.7],2.95,3.5);   // Veranda
-  box(p,-7,-7.95,10,0.05,3.2,1.0,C.glass,{transparent:true,opacity:0.35});      // Balkongeländer
-  hip(p,[-7,-4.25,10,8.5],6.0,1.1,C.roof);
-  hip(p,[3,-4.25,4,8.5],3.1,1.0,C.roof);
+  box(p,-7,-4.25,15,9.5,0,3.1,C.wall);
+  box(p,-7,-4.25,11,9.5,3.1,2.9,C.wall);
+  box(p,-6.6,-4.37,14.2,0.1,0.25,2.5,C.glass);          // Glasfront EG Nord
+  box(p,-6.6,-4.37,10.2,0.1,3.4,2.2,C.glass);            // Fenster OG Nord
+  box(p,-7.12,-3.25,0.1,3,0.9,1.5,C.glass);box(p,8.02,-3.25,0.1,2.6,0.9,1.5,C.glass);
+  box(p,-7,-7.95,15,3.7,2.95,0.25,C.slab);posts(p,[-7,-7.95,15,3.7],2.95,3.5);   // Veranda
+  box(p,-7,-7.95,11,0.05,3.2,1.0,C.glass,{transparent:true,opacity:0.35});      // Balkongeländer
+  hip(p,[-7,-4.25,11,9.5],6.0,1.1,C.roof);
+  hip(p,[4,-4.25,4,9.5],3.1,1.0,C.roof);
   // PV auf der Nordseite des Hauptdachs
-  const pv=box(p,-5.5,-4.8,6,2.4,0,0.06,C.pv);pv.position.set(-2,7.15,-2.75);pv.rotation.x=-Math.atan(0.42);
+  const pv=box(p,-5.5,-4.8,6,2.4,0,0.06,C.pv);pv.position.set(-1.5,7.15,-2.75);pv.rotation.x=-Math.atan(0.42);
   }});
 building({id:'quincho',name:'Quincho',color:0xe39a5a,pos:HC,rot:TH,sub:'Raum 48 m² · Terrasse 78 m²',lbl:[-23,8,-3],
  info:`<p>Der Treffpunkt für Freunde (C20–C27). Der Raum hat 48 m², ist klimatisiert und bietet Platz für 10 Personen, mit Couch und Sideboard. Dazu kommen eine Küchenzeile mit Spüle und ein Gäste-WC. Die Nordfront ist eine Falt-Glaswand und lässt sich ganz öffnen oder schließen.</p><p>Davor liegt eine überdachte Terrasse mit 78 m² für 20–30 Personen, mit großem Tisch. Der Grill mit Rauchabzug steht an der Westseite. Ein vorhandener Baum im Norden spendet Schatten, zwei neue Bäume im Westen halten die Nachmittagssonne ab.</p><p>Der Quincho liegt am Westrand. Westlich grenzt kein Haus an, deshalb stört der Lärm dort kaum (C27).</p>`,

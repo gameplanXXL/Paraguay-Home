@@ -50,7 +50,7 @@ a{color:var(--acc)}
 <header class="top"><div class="wrap">
  <h1>Grundrisse Nr. 21 und Nr. 10</h1>
  <p>Das sind die ersten Innenpläne zum 3D-Entwurf. Norden ist bei jedem Plan oben, alle Maße sind in Metern. Die Flächen sind über die Wandachsen gemessen, die echte Wohnfläche liegt rund 8 % darunter.</p>
- <p>Das Haupthaus ist gegenüber dem 3D-Entwurf schon kleiner geworden: EG 14 × 8,5 m und OG 10 × 8,5 m. So rückt die Wohnfläche nah an das Ziel von 160 m².</p>
+ <p>Das Haupthaus misst jetzt EG 15 × 9,5 m und OG 11 × 9,5 m. Gegenüber dem Ziel von 160 m² Wohnfläche ist es damit bewusst größer geworden: Schlafzimmer 2, Gästebad, Hauswirtschaftsraum und Galerie haben mehr Platz bekommen.</p>
  <div class="kpis" id="kpis"></div>
 </div></header>
 <nav><div class="scroll" id="nav"></div></nav>
@@ -64,37 +64,38 @@ const TYP={wohnen:'#f6dcb8',schlafen:'#cfdcf1',bad:'#c4e8e1',technik:'#e1ddd6',f
 // Tür: [x1,z1,x2,z2, Seite] Seite +1/-1 = schwenkt in +z/+x bzw. -z/-x, 0 = Schiebetür
 // Möbel: [Art, x, z, b, t, Text?, Richtung?]
 const PLANS=[
-{id:'eg',title:'Haupthaus – Erdgeschoss',sub:'14 × 8,5 m · offener Wohn-Koch-Bereich mit Glasfront nach Norden, davor 3,5 m Veranda',
- outer:[[0,0,14,8.5]],ext:[[0,-3.5,14,3.5,'Veranda']],
- rooms:[['Wohnen',0,0,7.5,5,'wohnen',1,[3.6,1.2]],['Küche + Essen',7.5,0,6.5,5,'wohnen',1,[9.3,3.6]],['Schlafzimmer 2',0,5,4.2,3.5,'schlafen',1],['Flur',4.2,5,2.4,1,'flur',1,[5.4,5.45]],['Gästebad',4.2,6,2.4,2.5,'bad',1,[5.6,6.85]],['Diele + Treppe',6.6,5,3.2,3.5,'flur',1],['HWR · Technik',9.8,5,4.2,3.5,'technik',0]],
- walls:[[0,5,6.6,5],[9.8,5,14,5],[4.2,5,4.2,8.5],[4.2,6,6.6,6],[6.6,6,6.6,8.5],[9.8,5,9.8,8.5]],
- doors:[[4.2,5.05,4.2,5.95,-1],[5.65,6,6.45,6,1],[6.65,8.5,7.6,8.5,-1],[11.0,5,11.9,5,1],[12.6,8.5,13.5,8.5,-1]],
- windows:[[0.4,0,7.2,0],[7.8,0,13.6,0],[0,1,0,4],[14,1,14,3.6],[0,6,0,7.6],[1,8.5,3,8.5],[5,8.5,5.8,8.5],[14,6,14,7.2]],
+{id:'eg',title:'Haupthaus – Erdgeschoss',sub:'15 × 9,5 m · offener Wohn-Koch-Bereich mit Glasfront nach Norden, davor 3,5 m Veranda',
+ outer:[[0,0,15,9.5]],ext:[[0,-3.5,15,3.5,'Veranda']],
+ rooms:[['Wohnen',0,0,7.5,5,'wohnen',1,[3.6,1.2]],['Küche + Essen',7.5,0,7.5,5,'wohnen',1,[9.6,3.7]],['Schlafzimmer 2',0,5,4.6,4.5,'schlafen',1,[3.0,8.3]],['Flur',4.6,5,2.4,1,'flur',1,[5.8,5.45]],['Gästebad',4.6,6,2.4,3.5,'bad',1,[6.2,6.7]],['Diele + Treppe',7.0,5,3.2,4.5,'flur',1,[9.1,8.75]],['HWR · Technik',10.2,5,4.8,4.5,'technik',0,[12.6,7.0]]],
+ walls:[[0,5,7.0,5],[10.2,5,15,5],[4.6,5,4.6,9.5],[4.6,6,7.0,6],[7.0,6,7.0,9.5],[10.2,5,10.2,9.5]],
+ doors:[[4.6,5.05,4.6,5.95,-1],[6.05,6,6.85,6,1],[7.1,9.5,8.05,9.5,-1],[11.6,5,12.5,5,1],[13.6,9.5,14.5,9.5,-1],[10.2,8.4,10.2,9.3,1]],
+ windows:[[0.4,0,7.2,0],[7.8,0,14.6,0],[0,1,0,4],[15,1,15,3.6],[1,9.5,3.4,9.5],[5.0,9.5,6.0,9.5],[15,6,15,8]],
  open:[[7.5,0,7.5,5]],
  furn:[['sofa',1.0,3.6,3.4,0.9,'','s'],['sofa',1.0,2.0,0.9,1.6,'','w'],['rect',2.4,2.4,1.4,0.8,'Couchtisch'],['chair',5.2,1.0,0.8,0.8],['chair',6.2,1.0,0.8,0.8],['rect',0.15,0.6,0.45,1.2,'Regal'],
-  ['table',8.1,0.9,2.2,1.0,'Esstisch 8',3],['counter',13.35,0.5,0.6,4.3,'Küchenzeile + Kühlschrank'],['counter',11.25,1.9,1.0,2.4,'Kochinsel'],
-  ['bed',0.15,5.9,2.0,1.6,'','w'],['rect',3.55,6.1,0.6,2.2,'Schrank'],
-  ['shower',5.5,7.3,1.0,1.1],['wc',4.2,6.55,0,0,'','w'],['sink',4.25,7.3,0.5,0.8],
-  ['stair',7.6,5.1,2.2,3.3,'U'],
-  ['rect',9.95,5.15,0.6,2.0,'USV · Batterien'],['rect',9.95,7.75,1.9,0.6,'Wasch · Trockner'],['rect',13.35,6.0,0.55,1.5,'Speise'],
-  ['table',9.3,-2.5,2.4,1.0,'',3],['chair',2,-2.4,0.8,0.8],['chair',3.1,-2.4,0.8,0.8],['rect',4.4,-2.6,1.6,0.8,'Hängematte']],
- dims:[[0,0,14,0,'14,00'],[0,0,0,8.5,'8,50']],
- notes:['Wohnen, Küche und Essen bilden einen offenen Raum mit fast durchgehender Glasfront nach Norden (C2, C4). Die Veranda hält die hohe Sommersonne ab (G10, G36).','Die Kochinsel steht längs, von Norden nach Süden. Wer dort kocht, blickt seitlich in den Wohnraum. Zur Küchenzeile bleiben 1,10 m Gang.','Der Eingang liegt im Süden: Dort kommt der überdachte Weg vom Carport an (C10a). Von der Diele geht ein kurzer Flur zu Schlafzimmer 2 und Gästebad. Beide erreicht man, ohne durchs Wohnzimmer zu gehen. Die Wand zum Wohnzimmer bleibt geschlossen, so kann die Couch direkt davor stehen.','Das Gästebad ist zugleich das Gäste-WC. Es hat ein wandhängendes WC (C5a) und eine bodengleiche Dusche (G16).','Im Hauswirtschafts- und Technikraum stehen USV und Batterien (R1), Waschmaschine, Trockner und die Speisekammer. Die Hintertür führt nach draußen zu Generator und Wassertank.','Schlafzimmer 2 liegt ebenerdig. Es eignet sich für Gäste oder später als eigenes Schlafzimmer im Alter (G16).']},
-{id:'og',title:'Haupthaus – Obergeschoss',sub:'10 × 8,5 m · Schlafzimmer mit Nordblick, Bad und Ankleide als Suite, Galerie mit Arbeitsnische',
- outer:[[0,0,10,8.5]],ext:[[0,-3.5,10,3.5,'Balkon (auf der Veranda)'],[10,0,4,8.5,'Dach EG']],
- rooms:[['Hauptschlafzimmer',0,0,5.5,4.2,'schlafen',1,[2.5,1.0]],['Galerie + Arbeitsnische',5.5,0,4.5,2.8,'wohnen',1,[7.4,2.3]],['Hauptbad',0,4.2,4.2,4.3,'bad',1],['Ankleide',4.2,4.2,2.4,4.3,'flur',1],['Flur + Treppe',6.6,2.8,3.4,5.7,'flur',1,[8.3,4.0]]],
- walls:[[0,4.2,6.6,4.2],[5.5,0,5.5,4.2],[4.2,4.2,4.2,8.5],[6.6,4.2,6.6,8.5]],
- doors:[[5.5,3.15,5.5,4.05,-1],[4.95,4.2,5.85,4.2,0],[4.2,7.2,4.2,8.0,-1],[1.0,0,2.0,0,0],[8.5,0,9.7,0,0]],
- windows:[[0.4,0,1.0,0],[2.0,0,5.1,0],[5.9,0,8.4,0],[0,1,0,3],[1,8.5,3,8.5],[10,6,10,7.6]],
- open:[[5.5,2.8,10,2.8]],
- furn:[['bed',1.85,2.05,1.8,2.0,'','s'],['rect',1.2,3.55,0.55,0.5,''],['rect',3.75,3.55,0.55,0.5,''],['chair',4.3,0.5,0.8,0.8],
-  ['rect',6.0,0.2,2.6,0.7,'Schreibtisch am Fenster'],['chair',7.0,1.0,0.6,0.6],
-  ['shower',0.15,4.35,1.5,1.5],['wc',0,6.4,0,0,'','w'],['tub',0.3,7.5,1.8,0.85],['sink',3.6,4.5,0.5,1.8,'Doppel-WT'],
-  ['rect',4.35,5.0,0.55,3.3,'Schrank'],['rect',5.9,5.0,0.55,3.3,'Schrank'],
-  ['stair',7.6,5.1,2.2,3.3,'U'],['rect',6.7,7.3,0.8,1.1,'Wäsche'],
-  ['rect',1.5,-2.4,2.2,0.8,'Liegen'],['chair',6.0,-2.4,0.8,0.8],['chair',7.2,-2.4,0.8,0.8]],
- dims:[[0,0,10,0,'10,00'],[0,0,0,8.5,'8,50']],
- notes:['Aus dem Hauptschlafzimmer und von der Galerie blickt man über die Fenster und den Balkon nach Norden. Oben ist die Aussicht am besten (C2, C3).','Die Arbeitsnische liegt an der Galerie, ohne eigenen Raum und mit Fensterblick (C6). Von der Galerie führt eine eigene Schiebetür auf den Balkon über der Veranda. Man muss also nicht durchs Schlafzimmer.','Das große Hauptbad erreicht man nur über die Ankleide. Es hat eine Walk-in-Dusche, eine Wanne, einen Doppelwaschtisch und ein wandhängendes WC, bei Bedarf als Dusch-WC (C5a, C5b).','Die U-Treppe kommt an der Galerie an. Ein Treppenlift wäre später nachrüstbar (G16).']},
+  ['table',8.3,0.9,2.6,1.0,'Esstisch 8',3],['counter',14.35,0.5,0.6,4.3,'Küchenzeile + Kühlschrank'],['counter',12.25,1.9,1.0,2.4,'Kochinsel'],
+  ['bed',0.15,6.4,2.0,1.6,'','w'],['rect',0.4,8.85,1.0,0.5,'Kommode'],['rect',3.95,6.1,0.55,2.8,'Schrank'],['chair',3.0,5.3,0.7,0.7],
+  ['shower',5.75,8.25,1.1,1.1],['wc',4.6,6.7,0,0,'','w'],['sink',4.65,7.5,0.5,0.9],['rect',4.65,8.7,0.5,0.65,'Regal'],
+  ['stair',8.0,5.1,2.2,3.3,'U'],
+  ['rect',10.35,5.15,0.6,2.2,'USV · Batterien'],['rect',11.3,8.75,2.0,0.6,'Wasch · Trockner'],['rect',14.35,5.4,0.55,2.4,'Speise'],['rect',13.4,8.75,0.9,0.6,'Becken'],['rect',10.35,7.5,0.6,0.8,'Server'],
+  ['table',9.6,-2.5,2.4,1.0,'',3],['chair',2,-2.4,0.8,0.8],['chair',3.1,-2.4,0.8,0.8],['rect',4.4,-2.6,1.6,0.8,'Hängematte']],
+ dims:[[0,0,15,0,'15,00'],[0,0,0,9.5,'9,50']],
+ notes:['Wohnen, Küche und Essen bilden einen offenen Raum mit fast durchgehender Glasfront nach Norden (C2, C4). Die Veranda hält die hohe Sommersonne ab (G10, G36).','Die Kochinsel steht längs, von Norden nach Süden. Wer dort kocht, blickt seitlich in den Wohnraum. Zur Küchenzeile bleiben 1,10 m Gang.','Der Eingang liegt im Süden: Dort kommt der überdachte Weg vom Carport an (C10a). Von der Diele geht ein kurzer Flur zu Schlafzimmer 2 und Gästebad. Beide erreicht man, ohne durchs Wohnzimmer zu gehen. Die Wand zum Wohnzimmer bleibt geschlossen, so kann die Couch direkt davor stehen.','Schlafzimmer 2 hat jetzt 20,7 m², mit Platz für Bett, Schrank, Kommode und einen Sessel. Das Gästebad hat 8,4 m² und ist zugleich das Gäste-WC: wandhängendes WC (C5a), bodengleiche Dusche (G16).','Der Hauswirtschafts- und Technikraum hat 21,6 m². Dort stehen USV und Batterien (R1), Netzwerkschrank, Waschmaschine, Trockner, ein Ausgussbecken und die Speisekammer. Eine Tür führt in die Diele, die Hintertür nach draußen zu Generator und Wassertank.','Schlafzimmer 2 liegt ebenerdig. Es eignet sich für Gäste oder später als eigenes Schlafzimmer im Alter (G16).']},
+{id:'og',title:'Haupthaus – Obergeschoss',sub:'11 × 9,5 m · Schlafzimmer mit Nordblick, Bad und Ankleide als Suite, große Galerie mit Arbeitsplatz und Sofa',
+ outer:[[0,0,11,9.5]],ext:[[0,-3.5,11,3.5,'Balkon (auf der Veranda)'],[11,0,4,9.5,'Dach EG']],
+ rooms:[['Hauptschlafzimmer',0,0,5.5,4.5,'schlafen',1,[2.5,1.0]],['Galerie + Arbeitsnische',5.5,0,5.5,4,'wohnen',1,[8.0,3.3]],['Hauptbad',0,4.5,4.6,5,'bad',1,[2.4,6.4]],['Ankleide',4.6,4.5,2.4,5,'flur',1,[5.8,4.85]],['Flur + Treppe',7.0,4,4,5.5,'flur',1,[9.1,8.75]]],
+ walls:[[0,4.5,7.0,4.5],[5.5,0,5.5,4.5],[4.6,4.5,4.6,9.5],[7.0,4.5,7.0,9.5]],
+ doors:[[5.5,3.45,5.5,4.35,-1],[4.65,4.5,5.45,4.5,0],[4.6,8.4,4.6,9.2,-1],[3.5,4.5,4.3,4.5,-1],[1.0,0,2.0,0,0],[7.8,0,9.0,0,0]],
+ windows:[[0.4,0,1.0,0],[2.0,0,5.1,0],[5.9,0,7.6,0],[9.2,0,10.6,0],[0,1,0,3.4],[1,9.5,3.4,9.5],[11,6,11,8]],
+ open:[[5.5,4,11,4]],
+ furn:[['bed',0.85,2.35,1.8,2.0,'','s'],['rect',0.2,3.85,0.55,0.5,''],['rect',2.75,3.85,0.55,0.5,''],['chair',4.3,0.5,0.8,0.8],
+  ['sofa',5.6,0.6,0.9,2.4,'','w'],['rect',6.75,1.2,0.6,1.2,'Tisch'],
+  ['rect',9.9,0.25,0.75,1.8,'Schreibtisch'],['chair',9.15,0.85,0.6,0.6],['rect',10.4,2.2,0.55,1.65,'Aktenschrank'],
+  ['shower',0.15,4.65,1.5,1.5],['wc',0,7.0,0,0,'','w'],['tub',0.3,8.5,1.8,0.85],['sink',3.95,6.0,0.5,1.8,'Doppel-WT'],
+  ['rect',4.75,5.5,0.55,2.7,'Schrank'],['rect',6.3,5.5,0.55,3.8,'Schrank'],
+  ['stair',8.0,5.1,2.2,3.3,'U'],['rect',7.1,8.3,0.8,1.1,'Wäsche'],
+  ['rect',1.5,-2.4,2.2,0.8,'Liegen'],['chair',6.3,-2.4,0.8,0.8],['chair',7.5,-2.4,0.8,0.8]],
+ dims:[[0,0,11,0,'11,00'],[0,0,0,9.5,'9,50']],
+ notes:['Aus dem Hauptschlafzimmer und von der Galerie blickt man über die Fenster und den Balkon nach Norden. Oben ist die Aussicht am besten (C2, C3).','Die Galerie ist auf 22 m² gewachsen (vorher 12,6 m²). Der Schreibtisch steht quer zum Nordfenster, mit der Schmalseite am Glas: Das Licht kommt von der Seite, der Bildschirm spiegelt nicht, und der Blick geht seitlich nach Norden (C6).','An der Ostwand steht neben dem Schreibtisch ein großer Aktenschrank (1,65 m breit). Gegenüber, an der Wand zum Schlafzimmer, steht ein Sofa mit kleinem Tisch und Blick zum Fenster. Dazwischen führt eine Schiebetür auf den Balkon, man muss also nicht durchs Schlafzimmer.','Das große Hauptbad erreicht man direkt aus dem Schlafzimmer und zusätzlich über die Ankleide. Es hat eine Walk-in-Dusche, eine Wanne, einen Doppelwaschtisch und ein wandhängendes WC, bei Bedarf als Dusch-WC (C5a, C5b).','Die U-Treppe kommt an der Galerie an. Ein Treppenlift wäre später nachrüstbar (G16).']},
 {id:'quincho',title:'Quincho',sub:'Raum 8 × 6 m, klimatisiert · überdachte Terrasse 12 × 6,5 m',
  outer:[[0,0,8,6]],ext:[[-3,-6.5,12,6.5,'Terrasse 20–30 Personen'],[8,2,2.4,2,'Weg zum Haus →']],
  rooms:[['Quincho-Raum',0,0,8,4.2,'wohnen',0,[5.4,3.3]],['Küchenzeile',0,4.2,5,1.8,'technik',0,[2.5,4.7]],['Gäste-WC',5,4.2,3,1.8,'bad',0]],
@@ -228,7 +229,7 @@ $('main').innerHTML=PLANS.map(p=>{
  <ul class="pts">${p.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div></div></section>`;}).join('');
 // Flächenbalken im Kopf
 {const k=$('kpis'),d=document.createElement('div');d.style.minWidth='240px';d.style.flex='1';
- d.innerHTML=`<span>Wohnfläche gegenüber Ziel</span><div class="bar"><i style="width:${Math.min(100,netto/200*100)}%"></i><s style="left:${160/200*100}%"></s></div><span>Strich = 160 m²</span>`;k.appendChild(d);}
+ d.innerHTML=`<span>Wohnfläche gegenüber Ziel</span><div class="bar"><i style="width:${Math.min(100,netto/240*100)}%"></i><s style="left:${160/240*100}%"></s></div><span>Strich = 160 m²</span>`;k.appendChild(d);}
 function hash(){const el=location.hash&&document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView();}
 addEventListener('hashchange',hash);hash();
 }

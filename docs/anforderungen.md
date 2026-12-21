@@ -176,7 +176,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | C5a | **Wandhängende WCs** (Vorwandinstallation), damit man darunter gut wischen kann | M | |
 | C5b | **Dusch-WC** (z. B. Geberit AquaClean) | S | ❓ nur wenn es in Paraguay erhältlich und wartbar ist, sonst entfällt der Punkt. Steckdose am WC vorsehen |
 | C6 | **Arbeitsnische im Wohnbereich** mit Blick nach draußen | M | Eine Nische reicht, kein eigener Raum |
-| C7 | **Wohnfläche ca. 160 m²** | M | ohne Gästehaus, Fitnessraum, Quincho, Carport und Lagerraum |
+| C7 | **Wohnfläche ca. 160 m²** | M | ohne Gästehaus, Fitnessraum, Quincho, Carport und Lagerraum. Stand Entwurf 21.12.2026: auf Wunsch vergrößert auf ca. 200 m² (EG 15 × 9,5 m, OG 11 × 9,5 m) |
 | C8 | **2 Schlafzimmer, 2 Bäder**: ein großes Hauptbad und ein Gästebad | M | Bei 160 m² bleibt viel Platz für Wohnen, Küche und großzügige Räume |
 | C9 | **Separates Gästehaus für ein Paar** mit eigenem Bad, **ohne Kochnische** | M | ❓ Lage auf Nr. 21 oder Nr. 10 ist noch offen (siehe Abschnitt 1, Grundstück 10) |
 | C10 | **Carport für 3 Autos** und **Lagerraum** | M | siehe G32/G35. ❓ Zusätzlich eine Werkstatt? |
