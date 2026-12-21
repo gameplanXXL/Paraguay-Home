@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entwurf Grundstück 21 und 10</title>
+<meta name="claude:search" content="Interaktives 3D-Modell eines ersten Architekturentwurfs für zwei Grundstücke: Haupthaus mit Veranda, Quincho, Gästehaus, Fitnessraum, Carport, überdachte Wege und ein Miethaus. Man dreht, zoomt und verschiebt die Szene, blendet Grundrisse ein und stellt den Sonnenstand ein, um Schatten zu prüfen. Wirkt wie ein einfacher Lageplan-Viewer über einer Luftbildkarte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1412);--ink:light-dark(#14201a,#e9efe9);--mute:light-dark(#55645b,#9fb0a5);--line:light-dark(#dfe6e1,#25302a);--acc:#c8562b;--panel:light-dark(rgba(255,255,255,.94),rgba(15,20,18,.93))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#cfd8d0;color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
+#c{position:fixed;inset:0;display:block;width:100%;height:100%;touch-action:none}
+aside{position:fixed;top:12px;left:12px;bottom:12px;width:340px;background:var(--panel);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.18);display:flex;flex-direction:column;overflow:hidden;z-index:2}
+header{padding:16px 18px 10px}
+h1{font:700 24px/1.08 'Space Grotesk',sans-serif;margin:0 0 6px}
+header p{margin:0;color:var(--mute);font-size:13.5px}
+.body{overflow:auto;padding:4px 18px 18px;flex:1}
+h2{font:600 13.5px/1.3 Inter,sans-serif;margin:16px 0 8px;color:var(--mute)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+button{font:600 13.5px Inter,sans-serif;min-height:38px;padding:0 12px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+label.row{display:flex;align-items:center;gap:10px;min-height:34px;cursor:pointer}
+input[type=checkbox]{width:18px;height:18px;accent-color:var(--acc)}
+input[type=range]{width:100%;accent-color:var(--acc)}
+select{font:15px Inter,sans-serif;min-height:38px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--ink);padding:0 8px;width:100%}
+#sunTxt{font-size:13px;color:var(--mute)}
+ul.leg{list-style:none;margin:0;padding:0}
+ul.leg li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line);cursor:pointer}
+ul.leg li:first-child{border-top:0}
+ul.leg i{flex:none;width:14px;height:14px;border-radius:4px;margin-top:3px}
+ul.leg b{font-weight:600}
+ul.leg span{display:block;color:var(--mute);font-size:13px}
+#info{position:fixed;right:12px;top:12px;width:300px;background:var(--panel);border-radius:14px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.18);z-index:2;display:none}
+#info h3{font:700 18px/1.15 'Space Grotesk',sans-serif;margin:0 0 6px;padding-right:30px}
+#info p{margin:0 0 6px;font-size:13.5px}
+#info .x{position:absolute;right:8px;top:8px;min-height:32px;padding:0 10px}
+.note{font-size:12.5px;color:var(--mute);margin-top:14px}
+#hint{position:fixed;right:12px;bottom:12px;background:var(--panel);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--mute);z-index:1}
+#tog{display:none}
+@media(max-width:760px){
+ aside{top:auto;left:8px;right:8px;bottom:8px;width:auto;max-height:46vh}
+ aside.min .body{display:none}
+ #tog{display:inline-flex;position:absolute;right:10px;top:10px}
+ #info{left:8px;right:8px;width:auto;top:8px}
+ #hint{display:none}
+}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="3D-Modell des Entwurfs"></canvas>
+<aside id="side">
+ <header>
+  <button id="tog" aria-expanded="true">Menü</button>
+  <h1>Entwurf Nr. 21 + Nr. 10</h1>
+  <p>Erster Massenentwurf, Stand 21.12.2026. Maße aus der Grundstückskarte, also ±2–3 m genau.</p>
+ </header>
+ <div class="body">
+  <h2>Ansicht</h2>
+  <div class="seg" id="views">
+   <button data-v="uebersicht" aria-pressed="true">Übersicht</button>
+   <button data-v="oben">Lageplan</button>
+   <button data-v="blick">Blick nach Norden</button>
+   <button data-v="quincho">Quincho</button>
+   <button data-v="einfahrt">Einfahrt</button>
+   <button data-v="sued">Von Süden</button>
+  </div>
+  <h2>Darstellung</h2>
+  <div class="seg" id="modes">
+   <button data-m="aussen" aria-pressed="true">Außen</button>
+   <button data-m="eg">Grundriss EG</button>
+   <button data-m="og">Grundriss OG</button>
+  </div>
+  <label class="row"><input type="checkbox" id="labels" checked> Beschriftungen</label>
+  <label class="row"><input type="checkbox" id="abstand" checked> 3 m Grenzabstand</label>
+  <label class="row"><input type="checkbox" id="nr10" checked> Miethaus auf Nr. 10 (Variante A)</label>
+  <h2>Sonne und Schatten</h2>
+  <select id="season" aria-label="Jahreszeit">
+   <option value="355">21. Dezember (Sommer)</option>
+   <option value="80">21. März</option>
+   <option value="172">21. Juni (Winter)</option>
+  </select>
+  <input type="range" id="hour" min="6" max="20" step="0.25" value="15" aria-label="Uhrzeit">
+  <div id="sunTxt"></div>
+  <h2>Gebäude</h2>
+  <ul class="leg" id="leg"></ul>
+  <p class="note">Dunkelgrüne Bäume stehen schon, laut Luftbild. Hellgrüne Bäume sind neu gepflanzte Schattenbäume. Alle Flächen sind Bruttoflächen und noch grob.</p>
+ </div>
+</aside>
+<div id="info" role="dialog" aria-live="polite"><button class="x" id="infoX" aria-label="Schließen">✕</button><h3 id="infoH"></h3><div id="infoB"></div></div>
+<div id="hint">Ziehen: drehen · Rechts ziehen oder Shift: verschieben · Mausrad: zoomen · Klick auf ein Gebäude: Details</div>
+
+<script src="karte.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+THREE.ColorManagement.legacyMode=false;
+// ---------- Koordinaten: x = Osten, z = Süden (Meter), Nullpunkt = NW-Ecke von Nr. 21 ----------
+const S=0.42338, O=[402.5,163.75];               // Meter je Kartenpixel, Ursprung in Kartenpixeln
+const P21=[[0,0],[62.9,-10.5],[72.6,23.4],[75.1,33.3],[32.3,40.2]];
+const P10=[[32.3,40.2],[75.1,33.3],[82.6,69.3],[52.3,72.9],[48.7,60.2],[38.7,60.6]];
+const TH=Math.atan2(10.5,62.9);                  // Drehung parallel zur Nordgrenze
+const HC=[42,8.5];                               // Mitte Haupthaus
+
+const C={wall:0xf1ece3,wall2:0xe4ddd0,roof:0x9c4a32,roof2:0x6f6a63,wood:0x8a6a4a,glass:0x86aebf,slab:0xd8d2c6,pv:0x1f3550,
+ pave:0xb9b2a5,car:[0x8a9aa6,0x3d4a55,0xb0453a],trunk:0x5b4632,old:0x2f5a2c,neu:0x8cc46b,
+ r:{wohnen:0xf2c38a,schlafen:0x9db8e0,bad:0x7fcac0,technik:0xbdb7ad,aussen:0xe9e1c8,sport:0xd9a0c8,flur:0xe8e4dc,park:0xc8c3b8}};
+
+// ---------- Renderer ----------
+const cv=$('c');
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+R.outputEncoding=THREE.sRGBEncoding;
+const sc=new THREE.Scene();sc.background=new THREE.Color(0xcfdde3);sc.fog=new THREE.Fog(0xcfdde3,260,520);
+const cam=new THREE.PerspectiveCamera(45,1,0.5,2000);
+const ctl=new THREE.OrbitControls(cam,cv);
+ctl.enableDamping=true;ctl.maxPolarAngle=Math.PI/2-0.03;ctl.minDistance=4;ctl.maxDistance=400;ctl.screenSpacePanning=false;
+ctl.listenToKeyEvents(window);ctl.keyPanSpeed=20;
+
+const hemi=new THREE.HemisphereLight(0xffffff,0x6b7a5a,0.55);sc.add(hemi);
+const sun=new THREE.DirectionalLight(0xfff4e0,1.0);sun.castShadow=true;
+sun.shadow.mapSize.set(4096,4096);Object.assign(sun.shadow.camera,{left:-75,right:75,top:75,bottom:-75,near:1,far:400});
+sun.shadow.bias=-0.0004;sun.shadow.normalBias=0.03;
+const TGT=new THREE.Vector3(48,0,32);sun.target.position.copy(TGT);sc.add(sun,sun.target);
+
+// ---------- Boden mit Karte ----------
+{const img=new Image();img.onload=()=>{const t=new THREE.Texture(img);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;t.needsUpdate=true;ground.material.map=t;ground.material.color.set(0xffffff);ground.material.needsUpdate=true};img.src=window.KARTE||'';}
+const W=1156*S,H=540*S;
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(W,H),new THREE.MeshLambertMaterial({color:0x8fa57a}));
+ground.rotation.x=-Math.PI/2;ground.position.set((578-O[0])*S,0,(270-O[1])*S);ground.receiveShadow=true;sc.add(ground);
+const far=new THREE.Mesh(new THREE.PlaneGeometry(3000,3000),new THREE.MeshLambertMaterial({color:0x6f8a5c}));
+far.rotation.x=-Math.PI/2;far.position.y=-0.05;sc.add(far);
+
+const M=(c,o={})=>new THREE.MeshLambertMaterial(Object.assign({color:c},o));
+const add=(p,m)=>{m.castShadow=true;m.receiveShadow=true;p.add(m);return m};
+const box=(p,x,z,w,d,y0,h,c,o)=>{const m=add(p,new THREE.Mesh(new THREE.BoxGeometry(w,h,d),typeof c==='number'?M(c,o):c));m.position.set(x+w/2,y0+h/2,z+d/2);return m};
+
+// Walmdach über Rechteck [x,z,w,d]
+function hip(p,[x,z,w,d],y,ov,col,pitch=0.42){
+ let W2=w+2*ov,D2=d+2*ov,swap=D2>W2;if(swap)[W2,D2]=[D2,W2];
+ const h=D2/2*pitch,a=W2/2,b=D2/2,r=a-b;
+ const v=[ -a,0,-b, a,0,-b, r,h,0,  -a,0,-b, r,h,0, -r,h,0,
+            a,0,b, -a,0,b, -r,h,0,   a,0,b, -r,h,0, r,h,0,
+           -a,0,b, -a,0,-b, -r,h,0,   a,0,-b, a,0,b, r,h,0];
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.computeVertexNormals();
+ const m=add(p,new THREE.Mesh(g,M(col,{side:THREE.DoubleSide})));
+ m.position.set(x+w/2,y,z+d/2);if(swap)m.rotation.y=Math.PI/2;m.userData.roof=1;return m;
+}
+const posts=(p,[x,z,w,d],h,step=3.5,col=C.wood)=>{
+ const nx=Math.max(1,Math.round(w/step)),nz=Math.max(1,Math.round(d/step));
+ const pts=new Set();for(let i=0;i<=nx;i++)for(const zz of[z+0.15,z+d-0.15])pts.add([x+0.15+i*(w-0.3)/nx,zz]+'');
+ for(let j=0;j<=nz;j++)for(const xx of[x+0.15,x+w-0.15])pts.add([xx,z+0.15+j*(d-0.3)/nz]+'');
+ for(const s of pts){const[a,b]=s.split(',').map(Number);const m=add(p,new THREE.Mesh(new THREE.BoxGeometry(0.2,h,0.2),M(col)));m.position.set(a,h/2,b);}
+};
+
+// ---------- Beschriftungen ----------
+const labels=[];
+function label(p,text,x,y,z,size=1,sub,att=false){
+ const c=document.createElement('canvas'),g=c.getContext('2d'),f=44;
+ g.font=`700 ${f}px "Space Grotesk",Inter,sans-serif`;
+ const w1=g.measureText(text).width;g.font=`400 ${f*0.66}px Inter,sans-serif`;const w2=sub?g.measureText(sub).width:0;
+ c.width=Math.ceil(Math.max(w1,w2)+36);c.height=sub?f*2.05:f*1.4;
+ g.fillStyle='rgba(255,255,255,.92)';g.beginPath();g.roundRect?g.roundRect(0,0,c.width,c.height,16):g.rect(0,0,c.width,c.height);g.fill();
+ g.fillStyle='#14201a';g.font=`700 ${f}px "Space Grotesk",Inter,sans-serif`;g.textBaseline='middle';g.fillText(text,18,sub?f*0.68:c.height/2);
+ if(sub){g.fillStyle='#55645b';g.font=`400 ${f*0.66}px Inter,sans-serif`;g.fillText(sub,18,f*1.5);}
+ const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;
+ const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,depthTest:false,transparent:true,sizeAttenuation:att}));
+ const k=att?size*0.034:size*0.00042;s.scale.set(c.width*k,c.height*k,1);s.position.set(x,y,z);s.renderOrder=10;p.add(s);labels.push(s);return s;
+}
+
+// ---------- Gebäudedaten ----------
+// rooms: [name, x, z, w, d, Ebene 0/1, Typ]
+const BLD=[];
+function building(def){
+ const g=new THREE.Group();g.position.set(def.pos[0],0,def.pos[1]);g.rotation.y=def.rot||0;sc.add(g);
+ const ext=new THREE.Group(),eg=new THREE.Group(),og=new THREE.Group();g.add(ext,eg,og);
+ def.build(ext);
+ for(const[n,x,z,w,d,lv,typ]of def.rooms||[]){
+  const tg=lv?og:eg,y=lv?3.1:0;
+  const m=box(tg,x+0.06,z+0.06,w-0.12,d-0.12,y,0.18,C.r[typ]);m.userData.b=def;
+  const a=w*d;label(tg,n,x+w/2,y+1.2,z+d/2,0.55,a>=6?`${Math.round(a)} m²`:'',true);
+ }
+ eg.visible=og.visible=false;
+ ext.traverse(o=>{if(o.isMesh)o.userData.b=def});
+ if(def.lbl)label(g,def.name,def.lbl[0],def.lbl[1],def.lbl[2],1,def.sub);
+ Object.assign(def,{g,ext,eg,og});BLD.push(def);return def;
+}
+
+// Haupthaus + Quincho + Verbindungsweg (gemeinsam parallel zur Nordgrenze gedreht)
+building({id:'haus',name:'Haupthaus',color:C.r.wohnen,pos:HC,rot:TH,sub:'2 Geschosse · ca. 225 m² brutto',lbl:[-2,10.5,0],
+ info:`<p>Wohnen, Küche und Essen offen im EG, mit großen Glasfronten nach Norden zur Aussicht (C2, C4). Davor eine 3,5 m tiefe Veranda als Sonnenschutz (G10, G36). Die Nordsonne steht im Sommer hoch, der Überstand hält sie draußen.</p><p>Im OG liegen das Hauptschlafzimmer mit großem Bad und Ankleide und die Arbeitsnische mit Nordblick (C6). Davor ist ein Balkon auf dem Verandadach (C3).</p><p>Im EG liegen das zweite Schlafzimmer mit Gästebad (C8) und der Hauswirtschafts- und Technikraum mit USV und Batterien (R1). Dazu kommen Walmdächer (R12) und Photovoltaik auf den Nordflächen.</p><p>Der Quincho liegt westlich, über einen überdachten Weg erreichbar.</p><p>EG 15 × 9 m, OG 10 × 9 m. Brutto sind das ca. 225 m², also noch etwas über den gewünschten 160 m² Wohnfläche.</p>`,
+ rooms:[['Wohnen',-7.5,-4.5,8,5.5,0,'wohnen'],['Küche + Essen',0.5,-4.5,7,5.5,0,'wohnen'],['Schlafzimmer 2',-7.5,1,4.5,3.5,0,'schlafen'],['Gästebad',-3,1,2.5,3.5,0,'bad'],['Flur/Treppe',-0.5,1,3,3.5,0,'flur'],['HWR · Technik · USV',2.5,1,5,3.5,0,'technik'],['Veranda',-7.5,-8,15,3.5,0,'aussen'],
+  ['Hauptschlafzimmer',-7.5,-4.5,6,4.5,1,'schlafen'],['Arbeitsnische',-1.5,-4.5,4,3,1,'wohnen'],['Hauptbad',-7.5,0,4.5,4.5,1,'bad'],['Ankleide',-3,0,2.5,4.5,1,'flur'],['Flur',-0.5,-1.5,3,6,1,'flur'],['Balkon',-7.5,-8,10,3.5,1,'aussen']],
+ build(p){
+  box(p,-7.5,-4.5,15,9,0,3.1,C.wall);
+  box(p,-7.5,-4.5,10,9,3.1,2.9,C.wall);
+  box(p,-7.2,-4.62,14.4,0.1,0.25,2.5,C.glass);          // Glasfront EG Nord
+  box(p,-7.2,-4.62,9.4,0.1,3.4,2.2,C.glass);            // Glasfront OG Nord
+  box(p,-7.62,-3.5,0.1,3,0.9,1.5,C.glass);box(p,7.52,-3.5,0.1,3,0.9,1.5,C.glass);
+  box(p,-7.5,-8.2,15,3.7,2.95,0.25,C.slab);posts(p,[-7.5,-8.2,15,3.7],2.95,3.75);   // Veranda
+  box(p,-7.5,-8.2,10,0.05,3.2,1.0,C.glass,{transparent:true,opacity:0.35});        // Balkongeländer
+  hip(p,[-7.5,-4.5,10,9],6.0,1.1,C.roof);
+  hip(p,[2.5,-4.5,5,9],3.1,1.0,C.roof);
+  // PV auf der Nordseite des Hauptdachs
+  const pv=box(p,-5.5,-4.8,6,2.6,0,0.06,C.pv);pv.position.set(-2.5,7.22,-2.9);pv.rotation.x=-Math.atan(0.42);
+  }});
+building({id:'quincho',name:'Quincho',color:0xe39a5a,pos:HC,rot:TH,sub:'Raum 48 m² · Terrasse 78 m²',lbl:[-23,8,-3],
+ info:`<p>Der Treffpunkt für Freunde (C20–C27). Der Raum hat 48 m², ist klimatisiert und bietet Platz für 10 Personen, mit Couch und Sideboard. Dazu kommen eine Küchenzeile mit Spüle und ein Gäste-WC. Die Nordfront ist eine Falt-Glaswand und lässt sich ganz öffnen oder schließen.</p><p>Davor liegt eine überdachte Terrasse mit 78 m² für 20–30 Personen, mit großem Tisch. Der Grill mit Rauchabzug steht an der Westseite. Ein vorhandener Baum im Norden spendet Schatten, zwei neue Bäume im Westen halten die Nachmittagssonne ab.</p><p>Der Quincho liegt am Westrand. Westlich grenzt kein Haus an, deshalb stört der Lärm dort kaum (C27).</p>`,
+ rooms:[['Quincho-Raum, klimatisiert',-26,-3,8,4.2,0,'wohnen'],['Küchenzeile',-26,1.2,5,1.8,0,'technik'],['Gäste-WC',-21,1.2,3,1.8,0,'bad'],['Terrasse 20–30 Pers.',-29,-9.5,12,6.5,0,'aussen'],['Überdachter Weg',-18,-1,10.5,2,0,'flur']],
+ build(p){
+  box(p,-26,-3,8,6,0,3.0,C.wall);
+  box(p,-25.8,-3.12,7.6,0.1,0.1,2.6,C.glass,{transparent:true,opacity:0.6}); // Falt-Glasfront
+  posts(p,[-29,-9.5,12,12.5],3.0,4);hip(p,[-29,-9.5,12,12.5],3.0,1.0,C.roof);
+  box(p,-28.6,-6.5,1.4,1.0,0,1.0,0x6d6259);box(p,-28.3,-6.4,0.8,0.8,1.0,5.2,0x6d6259); // Grill + Abzug
+  box(p,-25,-7.2,6,1.1,0.72,0.08,C.wood);box(p,-24.8,-7.1,0.15,1,0,0.72,C.wood);box(p,-19.2,-7.1,0.15,1,0,0.72,C.wood); // großer Tisch
+  // überdachter Weg Quincho - Haus
+  box(p,-18,-1.1,10.5,2.2,2.6,0.15,C.wood);posts(p,[-18,-1.1,10.5,2.2],2.6,3.5);
+ }});
+
+// weitere Gebäude auf Nr. 21 (achsparallel, Weltkoordinaten)
+building({id:'gast',name:'Gästehaus',color:C.r.schlafen,pos:[0,0],lbl:[32.5,5.5,25.5],sub:'für ein Paar · 42 m²',
+ info:`<p>Gästehaus für ein Paar mit eigenem Bad und ohne Küche (C9). Ein Baum aus dem Bestand beschattet die Westseite, ein neu gepflanzter die Südwestecke.</p><p>Bei Variante A steht es auf Nr. 21. Wird Nr. 10 mit 21 zusammengelegt, könnte es auch dorthin wandern.</p>`,
+ rooms:[['Schlafen + Sitzen',29,22.5,4.5,6,0,'schlafen'],['Bad',33.5,22.5,2.5,3.5,0,'bad'],['Schrank',33.5,26,2.5,2.5,0,'flur']],
+ build(p){box(p,29,22.5,7,6,0,3.0,C.wall);box(p,29.5,22.38,3.5,0.1,0.3,2.2,C.glass);hip(p,[29,22.5,7,6],3.0,1.0,C.roof);}});
+building({id:'gym',name:'Fitnessraum',color:C.r.sport,pos:[0,0],lbl:[48,5.5,25],sub:'30 m² · Codeschloss',
+ info:`<p>30 m² (C11). Er liegt direkt am Weg von der Einfahrt. Familie und Freunde kommen per Code hinein, ohne durchs Haus zu gehen (C12, C14).</p>`,
+ rooms:[['Fitnessraum',45,22.5,6,5,0,'sport']],
+ build(p){box(p,45,22.5,6,5,0,3.0,C.wall);box(p,45.5,22.38,5,0.1,0.3,2.2,C.glass);hip(p,[45,22.5,6,5],3.0,0.9,C.roof);}});
+building({id:'carport',name:'Carport + Lager',color:C.r.park,pos:[0,0],lbl:[59,6,24],sub:'3 Autos · Lager · Generator',
+ info:`<p>Der Carport hat Platz für 3 Autos (C10, G32). Das Dach ist hagelfest und trägt Photovoltaik (R11).</p><p>Dahinter liegen der Lagerraum (G35) und der Generator (R1), dazu ein Wassertank als Reserve (R2). Zufahrt über die abgeschrägte Ecke an der inneren Straße. Die Baumgruppe dort bleibt stehen und beschattet den Vorplatz.</p>`,
+ rooms:[['Carport 3 Autos',56,19,6,9,0,'park'],['Lager + Generator',56,28,6,4,0,'technik']],
+ build(p){box(p,56,19,6,9,2.6,0.2,C.slab);posts(p,[56,19,6,9],2.6,3);
+  const pv=box(p,56.3,19.3,5.4,8.4,2.82,0.06,C.pv);
+  box(p,56,28,6,4,0,2.8,C.wall2);box(p,55.8,18.8,6.4,13.4,2.8,0.15,C.roof2);
+  C.car.forEach((c,i)=>{box(p,57.2,19.6+i*3,4.4,1.8,0.3,0.8,c);box(p,57.9,19.75+i*3,2.6,1.5,1.1,0.6,c);});
+  const t=add(p,new THREE.Mesh(new THREE.CylinderGeometry(1.25,1.25,2.2,20),M(0x2e3a3f)));t.position.set(53.6,1.1,30.6);}});
+// überdachte Wege auf Nr. 21
+building({id:'wege',name:'Überdachte Wege',color:C.r.flur,pos:[0,0],lbl:[44,4.2,17],sub:'trocken von Haus zu Haus',
+ info:`<p>Alle Gebäude auf Nr. 21 sind über überdachte Wege verbunden: Carport, Fitnessraum, Gästehaus, Haupthaus und Quincho (C10a). Man kommt bei Regen trockenen Fußes überall hin.</p><p>Die Dächer sind 2,2 m breit und geben tagsüber zusätzlich Schatten (G36).</p>`,
+ rooms:[['Weg',42.7,12.6,2,8,0,'flur'],['Weg',29,20.5,27,2,0,'flur']],
+ build(p){for(const r of[[42.7,12.6,2,7.9],[29,20.4,27,2.1]]){box(p,r[0],r[1],r[2],r[3],2.6,0.15,C.wood);posts(p,r,2.6,3.5);}}});
+// Miethaus auf Nr. 10
+building({id:'miet',name:'Miethaus Nr. 10',color:C.r.schlafen,pos:[0,0],lbl:[57.5,6,55.5],sub:'Variante A · ca. 99 m²',
+ info:`<p>Variante A: ein eigenständiges Haus auf Nr. 10 (M8), Typ wie die Mietobjekte mit 2 Schlafzimmern auf etwa 99 m² (M4). Es hat einen eigenen Carport für 2 Autos (G32), eigene Zufahrt von der Ostseite, eigene Zähler und eine eigene Klärgrube.</p><p>Nr. 10 bleibt so jederzeit abtrennbar und einzeln verkäuflich. Die Bäume an der Grenze zu 21 bleiben stehen und sichern die Privatsphäre zwischen beiden Häusern (M14).</p>`,
+ rooms:[['Wohnen + Küche',52,51,6.5,5,0,'wohnen'],['Schlafen 1',58.5,51,4.5,4.5,0,'schlafen'],['Schlafen 2',58.5,55.5,4.5,4.5,0,'schlafen'],['Bad',55,56,3.5,4,0,'bad'],['HWR',52,56,3,4,0,'technik'],['Veranda',52,48,11,3,0,'aussen'],['Carport 2 Autos',67,52,6,6,0,'park'],['Lager',67,58,6,2.5,0,'technik']],
+ build(p){box(p,52,51,11,9,0,3.0,C.wall);box(p,52.5,50.88,7,0.1,0.3,2.3,C.glass);
+  box(p,52,48,11,3.1,2.85,0.2,C.slab);posts(p,[52,48,11,3.1],2.85,3.7);hip(p,[52,51,11,9],3.0,1.1,C.roof);
+  box(p,67,52,6,6,2.6,0.2,C.slab);posts(p,[67,52,6,6],2.6,3);box(p,67,58,6,2.5,0,2.6,C.wall2);
+  box(p,68,52.6,4.4,1.8,0.3,0.8,C.car[0]);box(p,68.7,52.75,2.6,1.5,1.1,0.6,C.car[0]);}});
+
+// Wege und Zufahrten (Belag)
+for(const r of[[62,20.5,12.5,6.2],[73,53,7.5,4.5]]){const m=box(sc,r[0],r[1],r[2],r[3],0,0.05,C.pave);m.castShadow=false;}
+
+// ---------- Bäume ----------
+const TREES=[ // x, z, Kronenradius, Höhe, Bestand?
+ [68,30.6,4.5,9,1],[25.6,19.2,2.8,7,1],[21,-1.6,2.6,7,1],[51.9,17.5,3,8,1],[40,26.4,3,8,1],
+ [56.1,41.6,3.6,9,1],[68.8,41.6,3.2,8,1],[65,36.5,3,8,1],[60.3,44.1,3,8,1],
+ [12.5,13,3,7,0],[14.5,19,3,7,0],[30,33,3,7,0],[44,33.5,3,7,0],[64,12,3,7,0],[66,17.5,2.6,6.5,0],[38,15.5,2.6,6.5,0],[46,64,3,7,0],[77,47,2.6,6.5,0]
+].filter(t=>t[2]);
+const tg=new THREE.Group();sc.add(tg);
+for(const[x,z,r,h,old]of TREES){
+ const tr=add(tg,new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.32,h*0.55,8),M(C.trunk)));tr.position.set(x,h*0.275,z);
+ const cr=add(tg,new THREE.Mesh(new THREE.IcosahedronGeometry(r,1),M(old?C.old:C.neu,{flatShading:true})));
+ cr.scale.y=0.62;cr.position.set(x,h*0.55+r*0.45,z);
+}
+
+// ---------- Grenzen und 3 m Abstand ----------
+const lineMat=new THREE.LineBasicMaterial({color:0xffffff});
+const dashMat=new THREE.LineDashedMaterial({color:0xc8562b,dashSize:1,gapSize:0.7});
+const linePts=P=>P.concat([P[0]]).map(([x,z])=>new THREE.Vector3(x,0.12,z));
+function offset(P,d){ // Polygon nach innen versetzen (Gehrung)
+ let s=0;for(let i=0;i<P.length;i++){const a=P[i],b=P[(i+1)%P.length];s+=a[0]*b[1]-b[0]*a[1];}
+ const sg=s>0?1:-1,L=P.map((a,i)=>{const b=P[(i+1)%P.length],dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz),nx=-dz/l*sg,nz=dx/l*sg;return[[a[0]+nx*d,a[1]+nz*d],[dx,dz]]});
+ return L.map((l,i)=>{const k=L[(i+L.length-1)%L.length],[p,r]=k,[q,s2]=l,den=r[0]*s2[1]-r[1]*s2[0],t=((q[0]-p[0])*s2[1]-(q[1]-p[1])*s2[0])/den;return[p[0]+t*r[0],p[1]+t*r[1]]});
+}
+const abst=new THREE.Group();sc.add(abst);
+for(const P of[P21,P10]){
+ sc.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(linePts(P)),lineMat));
+ const l=new THREE.Line(new THREE.BufferGeometry().setFromPoints(linePts(offset(P,3))),dashMat);l.computeLineDistances();abst.add(l);
+}
+label(sc,'Nr. 21',20,1.5,33,0.8,'2.446 m² · Christian');
+label(sc,'Nr. 10',44,1.5,66,0.8,'1.337 m² · Christian');
+label(sc,'Blick nach Norden',72,1.5,-30,0.8,'freie Fläche, Fracción B');
+// Nordpfeil
+{const g=new THREE.Group();const a=add(g,new THREE.Mesh(new THREE.ConeGeometry(1.6,4,3),M(0xc8562b)));a.rotation.x=-Math.PI/2;a.position.y=0.3;
+ g.position.set(-8,0.3,-14);sc.add(g);label(sc,'N',-8,3,-17.5,0.8);}
+
+// ---------- Sonne ----------
+const LAT=-25.19*Math.PI/180;
+function updSun(){
+ const N=+$('season').value,t=+$('hour').value;
+ const dec=-23.44*Math.PI/180*Math.cos(2*Math.PI/365*(N+10)),Hh=(t-12.6)*15*Math.PI/180; // 12.6 h ≈ Sonnenmittag (UTC-3, 57,3° W)
+ const E=-Math.cos(dec)*Math.sin(Hh),No=Math.sin(dec)*Math.cos(LAT)-Math.cos(dec)*Math.cos(Hh)*Math.sin(LAT),U=Math.sin(dec)*Math.sin(LAT)+Math.cos(dec)*Math.cos(Hh)*Math.cos(LAT);
+ const el=Math.asin(U)*180/Math.PI;let az=Math.atan2(E,No)*180/Math.PI;if(az<0)az+=360;
+ sun.position.set(TGT.x+E*200,TGT.y+Math.max(U,0.02)*200,TGT.z-No*200);
+ const day=Math.max(0,Math.min(1,el/12));sun.intensity=1.05*day;hemi.intensity=0.25+0.35*day;
+ const dirs=['N','NO','O','SO','S','SW','W','NW'],hh=Math.floor(t),mm=String(Math.round((t-hh)*60)).padStart(2,'0');
+ $('sunTxt').textContent=el>0?`${hh}:${mm} Uhr · Sonne aus ${dirs[Math.round(az/45)%8]}, ${Math.round(el)}° hoch`:`${hh}:${mm} Uhr · Sonne unter dem Horizont`;
+}
+$('season').onchange=$('hour').oninput=updSun;updSun();
+
+// ---------- Ansichten ----------
+const L3=(x,z,y)=>[HC[0]+x*Math.cos(TH)+z*Math.sin(TH),y,HC[1]-x*Math.sin(TH)+z*Math.cos(TH)];
+const VIEWS={uebersicht:[[10,62,-62],[47,0,28]],sued:[[105,70,105],[47,0,30]],oben:[[47,150,32.05],[47,0,32]],
+ blick:[L3(-3,-6.5,4.9),L3(-3,-60,3)],
+ quincho:[L3(-10,-26,7),L3(-22,-4,1.5)],
+ einfahrt:[[86,6,22],[56,2,24]]};
+let anim=null;
+function go(v,now){const[p,t]=VIEWS[v];if(now){cam.position.set(...p);ctl.target.set(...t);anim=null;}else anim={p0:cam.position.clone(),t0:ctl.target.clone(),p1:new THREE.Vector3(...p),t1:new THREE.Vector3(...t),s:performance.now()};
+ document.querySelectorAll('#views button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));}
+$('views').onclick=e=>{const v=e.target.dataset?.v;if(v)go(v)};
+cam.position.set(...VIEWS.uebersicht[0]);ctl.target.set(...VIEWS.uebersicht[1]);
+function fromHash(e){const h=location.hash.slice(1),now=!e;if(VIEWS[h])go(h,now);const m={'grundriss-eg':'eg','grundriss-og':'og'}[h];if(m){mode=m;apply();go('oben',now);}}
+
+// ---------- Darstellung ----------
+let mode='aussen';
+function apply(){
+ const n10=$('nr10').checked;
+ for(const b of BLD){const on=b.id!=='miet'||n10;b.g.visible=on;b.ext.visible=mode==='aussen';b.eg.visible=mode==='eg';b.og.visible=mode==='og';}
+ tg.visible=mode==='aussen';
+ for(const l of labels){const inPlan=BLD.some(b=>(l.parent===b.eg||l.parent===b.og));const isBld=BLD.some(b=>l.parent===b.g);
+  l.visible=$('labels').checked&&(inPlan||mode==='aussen'||!isBld);}
+ abst.visible=$('abstand').checked;
+ document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));
+}
+$('modes').onclick=e=>{const m=e.target.dataset?.m;if(m){mode=m;apply();if(m!=='aussen'&&cam.position.y<40)go('oben');}};
+for(const id of['labels','abstand','nr10'])$(id).onchange=apply;
+apply();
+addEventListener('hashchange',fromHash);fromHash();
+
+// ---------- Legende + Info ----------
+$('leg').innerHTML=BLD.map((b,i)=>`<li data-i="${i}"><i style="background:#${b.color.toString(16).padStart(6,'0')}"></i><div><b>${b.name}</b><span>${b.sub}</span></div></li>`).join('');
+const showInfo=b=>{$('infoH').textContent=b.name;$('infoB').innerHTML=b.info;$('info').style.display='block';};
+$('leg').onclick=e=>{const li=e.target.closest('li');if(li)showInfo(BLD[+li.dataset.i])};
+$('infoX').onclick=()=>$('info').style.display='none';
+const vis=o=>{for(;o;o=o.parent)if(!o.visible)return false;return true};
+const ray=new THREE.Raycaster(),mv=new THREE.Vector2();let down=null;
+cv.addEventListener('pointerdown',e=>down=[e.clientX,e.clientY]);
+cv.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return;
+ const r=cv.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mv,cam);
+ const hit=ray.intersectObjects(BLD.filter(b=>b.g.visible).map(b=>b.g),true).find(h=>h.object.userData.b&&!h.object.isSprite&&vis(h.object));
+ if(hit)showInfo(hit.object.userData.b);});
+$('tog').onclick=()=>{const s=$('side');s.classList.toggle('min');$('tog').setAttribute('aria-expanded',!s.classList.contains('min'));};
+
+// ---------- Schleife ----------
+function size(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
+addEventListener('resize',size);size();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+R.setAnimationLoop(now=>{
+ if(anim){let k=reduce?1:Math.min(1,(now-anim.s)/1100);k=k<.5?2*k*k:1-(-2*k+2)**2/2;
+  cam.position.lerpVectors(anim.p0,anim.p1,k);ctl.target.lerpVectors(anim.t0,anim.t1,k);if(k>=1)anim=null;}
+ ctl.update();R.render(sc,cam);
+});
+}
+</script>
+</body>
+</html>

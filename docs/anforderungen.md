@@ -1,10 +1,10 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 21.12.2026 · Version 0.9 (Entwurf zum Ausfüllen)
+Stand: 21.12.2026 · Version 0.10 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
-Karte: [Grundstuecke.jpg](Grundstuecke.jpg)
+Karte: [Grundstuecke.jpg](Grundstuecke.jpg) · Erster 3D-Entwurf für Nr. 21 und 10: [entwurf/index.html](entwurf/index.html)
 
 ---
 
@@ -146,7 +146,8 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G31 | Pool | | |
 | G32 | **Carport auf jedem Grundstück für mindestens 2 Autos** (Nr. 21: 3 Autos) | M | gilt auch für die Mietobjekte. Nr. 6: ein gemeinsamer Carport für 3 Autos (M13a) |
 | G35 | **Lagerraum auf jedem Grundstück** | M | gilt auch für die Mietobjekte |
-| G33 | Vorhandene Bäume möglichst erhalten | | Grundstücke sind bewaldet |
+| G33 | **Vorhandene Bäume nutzen**: Gebäude so stellen, dass bestehende Bäume Schatten spenden. Fällen ist erlaubt, wenn es der Planung deutlich hilft | M | Fällen ab 15 cm Stammdurchmesser braucht die Zustimmung von TEKOA. Laut Karte ist Nr. 21 überwiegend offen; Baumgruppen stehen an der Einfahrt (Südost), vereinzelt im Grundstück und an der Grenze zu Nr. 10 |
+| G36 | **Viel Schatten** auf dem ganzen Grundstück: tiefe Dachüberstände, Veranden, Pergolen, Schattenbäume neu pflanzen (schnell wachsende, heimische Arten) | M | Sonne steht in Paraguay im **Norden**. Nordseiten brauchen tiefe Überstände, Westseiten Schutz vor der Nachmittagssonne. Den Blick nach Norden dabei frei halten |
 | G34 | Nutzgarten oder Obstbäume | | |
 
 ### 2.5 Budget und Zeit
@@ -179,6 +180,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | C8 | **2 Schlafzimmer, 2 Bäder**: ein großes Hauptbad und ein Gästebad | M | Bei 160 m² bleibt viel Platz für Wohnen, Küche und großzügige Räume |
 | C9 | **Separates Gästehaus für ein Paar** mit eigenem Bad, **ohne Kochnische** | M | ❓ Lage auf Nr. 21 oder Nr. 10 ist noch offen (siehe Abschnitt 1, Grundstück 10) |
 | C10 | **Carport für 3 Autos** und **Lagerraum** | M | siehe G32/G35. ❓ Zusätzlich eine Werkstatt? |
+| C10a | **Überdachte Wege** zwischen allen Gebäuden auf Nr. 21 (Carport, Haupthaus, Gästehaus, Fitnessraum, Quincho): bei Regen trockenen Fußes von einem Gebäude zum anderen | M | Starkregen ist häufig. Überdachung kann zugleich Schatten geben (G36) |
 
 ### 3.2 Fitnessraum
 

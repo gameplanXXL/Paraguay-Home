@@ -6,6 +6,7 @@ Hausplanung für die Grundstücke von Christian, Andrea und Johann im Barrio Pri
 
 - [Anforderungsliste](docs/anforderungen.md): gemeinsame Anforderungen, Anforderungen pro Person, Mietobjekte
 - [Fragebogen für Andrea und Johann](docs/fragebogen-andrea-johann.md)
+- [3D-Entwurf Nr. 21 + Nr. 10](docs/entwurf/index.html): erster Massenentwurf. `index.html` im Browser öffnen, dann drehen, zoomen, Grundrisse und Sonnenstand einstellen
 - [Recherche: Erfahrungen beim Hausbau in Paraguay](docs/recherche-erfahrungen.md): Unwetter, Termiten, Feuchtigkeit, Dach, Alarmanlage mit Privatsphäre
 - [Lage, Grundstücke und Unterlagen](docs/lage-und-unterlagen.md): Koordinaten, Google-Maps-Links, Vermessung, Vertragskonditionen, Gemeinschaftsordnung
 - [Karte der Grundstücke](docs/Grundstuecke.jpg) (Norden ist oben)
