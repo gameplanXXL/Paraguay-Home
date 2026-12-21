@@ -1,0 +1,245 @@
+# Anforderungsliste – Häuser in Paraguay
+
+Stand: 21.12.2026 · Version 0.3 (Entwurf zum Ausfüllen)
+
+Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
+
+Karte: [Grundstuecke.jpg](Grundstuecke.jpg)
+
+---
+
+## 0. So wird die Liste benutzt
+
+- Jede Anforderung bekommt eine Priorität: **M** = Muss, **S** = Soll, **K** = Kann, **–** = nicht gewünscht.
+- Gemeinsame Punkte (Teil 2) gelten für alle Häuser. Wenn eine Person dort abweicht, wird das in ihrem eigenen Teil eingetragen.
+- Offene Fragen sind mit ❓ markiert.
+
+---
+
+## 1. Grundstücke
+
+| Nr. | Besitzer | Nutzung | Fläche | Kantenlängen in m (laut Karte, teils unsicher) |
+|---|---|---|---|---|
+| 21 | Christian | eigenes Haus | 2.446 m² | N 61 · W (schräg) 53 · S 40 · O ~38 · abgeschrägte Ecke 11 |
+| 4 | Christian | Vermietung | 1.385 m² | N 44 (Straße) · S 44 · W 31 · O 32 |
+| 6 | Christian | Vermietung | 2.626 m² | N 48 · SW (schräg) 72 · S 38 · O 24 · NO 30 (Zufahrt/Wendehammer) |
+| 10 | Christian | ❓ Vermietung **oder** Zusammenlegung mit 21 | 1.337 m² | N 40 · W 25 · S 28 (Straße) · O ~40 (Straße) · Aussparung 10 × 14 × 10 |
+| 5 | Andrea (Vertrag auf Christian) | eigenes Haus | 1.180 m² | W 24 · S 40 · O 31 · N ~33 (Straße/Wendehammer) |
+| 11 | Johann | eigenes Haus | 1.785 m² | W 43 · N 38 · O ~28 · S 35 (Straße) |
+
+Nr. 5 läuft vertraglich auf Christian. Christian verkauft es später an Andrea.
+
+### Lage
+
+TEKOA – Barrio Privado, Paso Pe, Emboscada (Cordillera), innerhalb der Reserva del Lago Ypacaraí. **Die Karte ist genordet**, die Himmelsrichtungen in der Tabelle oben stimmen also.
+Koordinaten, Google-Maps-Links, Grenzdaten und Vertragskonditionen stehen in **[lage-und-unterlagen.md](lage-und-unterlagen.md)**.
+
+### Gemeinschaftsordnung TEKOA – was die Planung betrifft
+
+| Regel | Folge für uns |
+|---|---|
+| Höchstens **2 Geschosse**. Auf 22–24 nur 1 Geschoss, damit die Grundstücke dahinter ihren Panoramablick behalten | Wohnzimmer im Obergeschoss auf 21 ist erlaubt (C3). Johann (11) behält den Blick über 22–24 |
+| **Mindestens 3 m Abstand** zur Grundstücksgrenze | Werden 10 und 21 zusammengelegt, fällt der Abstand an der gemeinsamen Grenze weg |
+| Äußere Gestaltung muss **vor Baubeginn mit TEKOA abgestimmt** werden | Den Entwurf früh vorlegen |
+| **Keine Mauern** auf 11, 12, 20, 22–24. In der ersten Reihe (also auch **21**) keine hohen oder blickdichten Mauern. Zäune höchstens **1,80 m** | Betrifft G20 (Einfriedung) und die Sicherheit, vor allem bei Johann |
+| Containerhäuser erlaubt, wenn sie verkleidet sind | Möglich für schnelle und günstige Mietobjekte |
+| **Keine gewerbliche Nutzung** | Fitnessraum nur privat (passt zu C12). Vermietung ist ausdrücklich erlaubt |
+| Vermietung erst ab **7 Tagen**. Kürzere Ferienvermietung ist verboten | Betrifft M2: kein Airbnb mit Nächten unter einer Woche |
+| **Bäume über 15 cm Stammdurchmesser** nur nach Abstimmung fällen. Kein Kahlschlag | Gebäude um die Bäume herum planen (G33) |
+| Jedes Haus braucht eine **Dreikammer-Klärgrube** (*cámara séptica de tres cámaras*) | Betrifft G3 |
+| Wasser kommt aus einem **gemeinsamen Tiefbrunnen** mit Zähler, 15.000 l pro Monat inklusive, darüber wird extra abgerechnet | Betrifft G1. Fällt der Strom aus, fällt wohl auch die Brunnenpumpe aus, deshalb ist ein eigener Tank (R2) umso wichtiger |
+| Keine Hähne, kein Müllverbrennen, Lärmschutz, Bauarbeiten nur Mo–Fr 7–18 Uhr und Sa 7–12 Uhr | Partys im Quincho (C20–C22) nicht unzumutbar laut |
+| Gemeinschaftsgebühr, jährlich im Voraus | In die Kalkulation der Mietobjekte aufnehmen |
+
+**Grundstück 10: noch nicht entschieden, zwei Möglichkeiten**
+
+- **Variante A – eigenes Mietobjekt:** Haus auf Nr. 10, wird vermietet und gehört dann zu Teil 6.
+- **Variante B – Zusammenlegung mit 21:** 21 und 10 haben eine gemeinsame Grenze von 40 m. Zusammen ergeben sie **3.783 m²** mit zwei Seiten an der Straße. Dann könnten Fitnessraum und Treffpunkt (siehe C10–C25) auf der Fläche von Nr. 10 stehen. Gäste und andere Nutzer hätten einen eigenen Zugang von der Straße und müssten nicht durch den privaten Bereich am Wohnhaus.
+
+❓ Die Parzellierung in einzelne Grundstücke ist noch vorläufig. Nummern, Flächen und Grenzen können sich laut Reservierungsvertrag noch ändern. Gibt es Höhenangaben zum Gelände und ein Bodengutachten?
+❓ Welche Bauregeln gelten zusätzlich bei der Gemeinde Emboscada und für die Reserva del Lago Ypacaraí (maximale bebaute Fläche, Genehmigungen)?
+❓ Wohnen Andrea und Johann selbst dort oder nur zeitweise? Wollen sie ebenfalls vermieten?
+
+---
+
+## 2. Gemeinsame Anforderungen (alle Häuser)
+
+### 2.0 Unwetter und Ausfallsicherheit (Vorschlag Johann)
+
+Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkregen, dazu Strom- und Wasserausfälle über mehrere Tage. Jedes Haus soll so gebaut sein, dass man solche Tage ohne größere Einschränkungen übersteht.
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| R1 | **Strom:** USV (Batteriepuffer, überbrückt Unterbrechungen sofort) und Generator für längere Ausfälle | M | Was muss mindestens laufen? Kühlschrank, Pumpe, Licht, Internet, eine Klimaanlage? Zusätzlich Solaranlage? |
+| R2 | **Wasser:** Vorrat für mehrere Tage (Tank bzw. Zisterne) | M | Pumpe hängt an USV/Generator. Eigener Brunnen? Vorrat in Tagen festlegen |
+| R3 | **Internet:** zweiter Anschluss als Reserve (z. B. Starlink oder Mobilfunk), Router an der USV | M | |
+| R4 | **Kochen:** auch ohne Strom möglich (Gasherd oder zumindest Gaskocher) | M | |
+| R5 | **Hagelsicheres Dach:** Dacheindeckung, Oberlichter und Solarmodule müssen Hagel aushalten | M | Hagelwiderstandsklasse mit dem Architekten festlegen |
+| R6 | **Blitzschutz:** äußerer Blitzschutz und Überspannungsschutz für die Elektrik | M | |
+| R7 | **Sturmfest:** Dach gut verankert, keine großen Bäume direkt am Haus, Fensterläden | S | ergänzt; Johann hat nur „starker Wind“ genannt |
+| R8 | **Starkregen:** Dachentwässerung ausreichend groß, Gefälle weg vom Haus, erhöhter Sockel | M | ergänzt |
+| R9 | Gemeinsame Lösung für alle drei Grundstücke prüfen (z. B. ein großer Generator, gemeinsamer Brunnen) | K | Kosten gegen Abhängigkeit abwägen |
+
+### 2.1 Erschließung und Versorgung
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| G1 | Wasserversorgung: öffentliches Netz, Gemeinschaftsbrunnen oder eigener Brunnen | | ❓ Was ist vorhanden? |
+| G2 | Wassertank als Reserve (Hochtank oder Zisterne mit Pumpe) | | |
+| G3 | Abwasser über Klärgrube (*cámara séptica*) und Versickerung | | Abstand zum Brunnen beachten |
+| G4 | Stromanschluss über ANDE | | Notstrom siehe R1 |
+| G6 | Internet (Glasfaser oder Mobilfunk) | | Reserve siehe R3 |
+| G7 | Regenwasser sammeln für den Garten | | |
+| G8 | Gemeinsame Infrastruktur für alle drei Parteien (Brunnen, Tor, Weg) | | ❓ Kosten aufteilen? |
+
+### 2.2 Klima und Bauweise
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| G10 | Hitzeschutz: Dachüberstände, Veranda, Dämmung, Querlüftung | | Sommer oft über 35 °C |
+| G11 | Klimaanlagen in den Schlafräumen | | |
+| G12 | Mückengitter an allen Fenstern und Türen | | Dengue |
+| G14 | Bauweise: Ziegel (landesüblich) oder andere | | |
+| G15 | Pflegeleichte, langlebige Materialien | | |
+| G16 | Barrierearm bzw. ebenerdig, auch für später | | |
+
+### 2.3 Sicherheit
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| G20 | Einfriedung (Mauer, Zaun, Hecke) | | gemeinsam oder pro Grundstück? |
+| G21 | Fenstergitter und Sicherheitstüren | | |
+| G22 | Alarmanlage oder Kameras | | |
+| G23 | Gesichert, wenn niemand da ist (Abwesenheit über Monate?) | | |
+
+### 2.4 Außenbereich
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| G30 | *Quincho* (überdachter Grillplatz) | | |
+| G31 | Pool | | |
+| G32 | Carport oder Garage (Anzahl Autos?) | | |
+| G33 | Vorhandene Bäume möglichst erhalten | | Grundstücke sind bewaldet |
+| G34 | Nutzgarten oder Obstbäume | | |
+
+### 2.5 Budget und Zeit
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| G40 | Budget pro Haus | | ❓ |
+| G41 | Gewünschter Fertigstellungstermin | | ❓ |
+| G42 | Bauleitung vor Ort (Architekt bzw. Bauunternehmer) | | ❓ Wer überwacht, wenn niemand vor Ort ist? |
+| G43 | Gemeinsamer Bauunternehmer für alle Häuser (spart Kosten) | | |
+
+---
+
+## 3. Christian – Grundstück 21 (2.446 m², eventuell zusammen mit 10: 3.783 m²)
+
+### 3.1 Wohnhaus
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| C1 | Nutzung: Hauptwohnsitz, Zweitwohnsitz oder Feriendomizil? | | ❓ |
+| C2 | **Wohnbereich mit Aussicht nach Norden** | M | Die Karte ist genordet (siehe Abschnitt 1). Nach Norden liegt die freie Fläche (Fracción B), 21 hat dorthin freien Blick. Auf der Südhalbkugel ist Norden die Sonnenseite: viel Licht, aber auch viel Wärme. Große Fenster nach Norden brauchen deshalb Dachüberstand oder Beschattung und Sonnenschutzglas |
+| C3 | Wohnbereich eventuell **im Obergeschoss**, weil die Aussicht dort besser ist | S | ❓ noch offen. Folge: Treppe, Statik, Kosten, Barrierefreiheit im Alter |
+| C4 | **Wohnzimmer und Küche offen verbunden** | M | |
+| C5 | **Küche einfach, aber hochwertig** (wenige, gute Geräte, robuste Arbeitsplatte) | M | |
+| C6 | **Kleiner Arbeitsplatz mit Blick nach draußen**, im Wohnbereich oder direkt daneben | M | ❓ Reicht eine Nische, oder braucht es einen eigenen Raum (Videocalls, Ruhe)? |
+| C7 | Wohnfläche (m²) | | ❓ |
+| C8 | Anzahl Schlafzimmer / Bäder | | ❓ |
+| C9 | Gästezimmer oder separates Gästehaus | | ❓ |
+| C10 | Lagerraum / Werkstatt | | ❓ |
+
+### 3.2 Fitnessraum
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| C11 | Raum mit **ca. 30 m²** für Fitnessgeräte | M | |
+| C12 | **Zugang für Familie und Freunde** (etwa 5 Personen) über Schlüssel oder Code | M | Bei so wenigen Personen reicht ein einfaches Codeschloss mit eigenem Code pro Person, ohne Buchungs- oder Mitgliedersystem |
+| C13 | Zugang möglichst von außen, ohne dass man durch den Privatbereich muss | K | abgeleitet aus C12; wegen des kleinen, vertrauten Personenkreises nur ein Kann-Punkt |
+| C14 | Klimaanlage und gute Lüftung | S | abgeleitet |
+| C15 | Fester Boden, der schwere Geräte trägt (z. B. Gummiboden) | S | abgeleitet |
+| C16 | WC und eventuell Dusche in der Nähe | K | ❓ abgeleitet. Mit dem Treffpunkt teilen? |
+
+### 3.3 Treffpunkt für Freunde (Quincho)
+
+Ziel: ein Ort, an dem man sich mit Freunden trifft, grillt und spielt.
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| C20 | Überdachter, **klimatisierter Raum für 10 Personen**, ohne dass es eng wird | M | grobe Schätzung: 40–50 m² |
+| C21 | **Vorderseite lässt sich weit öffnen** und bei großer Hitze ganz schließen (z. B. Glas-Falttüren oder Schiebetüren) | M | Für die Klimaanlage muss sie dicht schließen |
+| C22 | **Terrasse** davor: mit offenen Türen Platz für 20–30 Personen | M | grobe Schätzung: 50–80 m² zusätzlich, teilweise beschattet |
+| C23 | Ausstattung: **Grill**, **großer Tisch**, **Couchbereich** | M | Couchbereich „vielleicht“, also eher S |
+| C24 | **Anrichte und Küchenzeile mit Spüle** | M | |
+| C25 | WC für Gäste | S | ❓ abgeleitet. Bei 20–30 Gästen nötig |
+| C26 | Rauchabzug für den Grill, auch bei geschlossenen Türen | S | abgeleitet |
+| C27 | Lage nicht direkt neben dem Schlafbereich (Lärm) | S | abgeleitet |
+
+Hinweis: Fitnessraum und Treffpunkt könnten ein gemeinsames Gebäude mit gemeinsamem WC sein.
+
+## 4. Andrea – Grundstück 5 (1.180 m²)
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| A1 | Nutzung: Hauptwohnsitz, Zweitwohnsitz oder Feriendomizil? | | |
+| A2 | Wohnfläche (m²) | | |
+| A3 | Anzahl Schlafzimmer / Bäder | | |
+| A4 | Gästezimmer | | |
+| A5 | Ein- oder zweigeschossig | | |
+| A6 | Besondere Wünsche | | |
+
+Hinweis: Grundstück 5 ist das kleinste und liegt am Wendehammer. Die nutzbare Fläche hängt stark von den Grenzabständen ab.
+
+## 5. Johann – Grundstück 11 (1.785 m²)
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| J1 | Nutzung: Hauptwohnsitz, Zweitwohnsitz oder Feriendomizil? | | |
+| J2 | Wohnfläche (m²) | | |
+| J3 | Anzahl Schlafzimmer / Bäder | | |
+| J4 | Gästezimmer | | |
+| J5 | Ein- oder zweigeschossig | | |
+| J6 | Besondere Wünsche | | |
+
+---
+
+## 6. Mietobjekte – Grundstücke 4 (1.385 m²) und 6 (2.626 m²), eventuell auch 10 (1.337 m²)
+
+### 6.1 Konzept
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| M1 | Zielgruppe: Einheimische, Auswanderer, Feriengäste? | | bestimmt fast alles andere |
+| M2 | Mietform: langfristig oder Ferienvermietung (z. B. Airbnb) | | |
+| M3 | Anzahl Einheiten pro Grundstück (Einfamilienhaus, Doppelhaus, kleine Wohnanlage) | | Nr. 6 ist groß genug für mehrere Einheiten |
+| M4 | Größe pro Einheit (m², Zimmer) | | |
+| M5 | Möbliert oder unmöbliert | | |
+| M6 | Ziel-Miete bzw. Mindestrendite | | ❓ |
+| M7 | Ortsübliche Miete am Standort recherchieren | | ❓ |
+
+### 6.2 Bau und Betrieb
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| M10 | Einheitliches Typenhaus für beide Grundstücke (günstiger) | | |
+| M11 | Robuste, wartungsarme Ausstattung | | |
+| M12 | Getrennte Zähler für Strom und Wasser pro Einheit | | |
+| M13 | Eigener Eingang und Stellplatz pro Einheit | | |
+| M14 | Privatsphäre gegenüber den Eigentümerhäusern | | |
+| M15 | Verwaltung vor Ort: Hausverwalter, Reinigung, Schlüsselübergabe | | ❓ Wer übernimmt das? |
+| M16 | Gemeinsame Einrichtungen für die Mieter (Pool, *Quincho*)? | | |
+| M17 | Später auch Verkauf möglich (Aufteilung, Grundbuch) | | |
+
+---
+
+## 7. Offene Fragen (Sammlung)
+
+1. Grundstück 10: als eigenes Mietobjekt nutzen oder mit 21 zusammenlegen?
+1a. Soll das Wohnzimmer ins Obergeschoss?
+2. Wie ist das Gelände geneigt? Welche Auflagen bringt die Reserva del Lago Ypacaraí mit sich?
+3. Welche Erschließung gibt es schon (Wasser, Strom, Straße)?
+4. Welche Bauvorschriften gelten in der Gemeinde?
+5. Welches Budget und welchen Zeitplan haben die einzelnen Beteiligten?
+6. Wer betreut den Bau und später die Mietobjekte vor Ort?
+7. Welche Infrastruktur wird gemeinsam gebaut, und wie werden die Kosten aufgeteilt?
