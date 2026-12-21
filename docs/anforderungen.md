@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 21.12.2026 · Version 0.7 (Entwurf zum Ausfüllen)
+Stand: 21.12.2026 · Version 0.8 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -144,7 +144,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 |---|---|---|---|
 | G30 | *Quincho* (überdachter Grillplatz) | | |
 | G31 | Pool | | |
-| G32 | **Carport auf jedem Grundstück für mindestens 2 Autos** (Nr. 21: 3 Autos) | M | gilt auch für die Mietobjekte |
+| G32 | **Carport auf jedem Grundstück für mindestens 2 Autos** (Nr. 21: 3 Autos) | M | gilt auch für die Mietobjekte. Nr. 6: ein gemeinsamer Carport für 3 Autos (M13a) |
 | G35 | **Lagerraum auf jedem Grundstück** | M | gilt auch für die Mietobjekte |
 | G33 | Vorhandene Bäume möglichst erhalten | | Grundstücke sind bewaldet |
 | G34 | Nutzgarten oder Obstbäume | | |
@@ -256,7 +256,8 @@ Hinweis: Grundstück 5 ist das kleinste und liegt am Wendehammer. Die nutzbare F
 | M10 | **Ein Haustyp für alle Mieteinheiten** (Nr. 4, beide auf Nr. 6, eventuell Nr. 10) | S | günstiger in Bau, Einrichtung und Ersatzteilen |
 | M11 | Robuste, wartungsarme Ausstattung (Fliesen statt Parkett, Edelstahl, robuste Armaturen) | M | |
 | M12 | **Eigene Zähler** für Strom und Wasser pro Einheit | M | Die TEKOA-Wasseruhr und die 15.000 l pro Monat gelten **pro Grundstück**. Auf Nr. 6 teilen sich zwei Haushalte das Kontingent, deshalb Unterzähler. 15.000 l reichen grob für 2–3 Personen |
-| M13 | **Eigener Eingang, eigener Garten und eigener Carport für 2 Autos pro Einheit** | S | ❓ Auf Nr. 6 also 2 × 2 Stellplätze, oder reichen insgesamt 2? |
+| M13 | **Eigener Eingang und eigener Garten pro Einheit** | S | |
+| M13a | **Carport:** Nr. 4 für 2 Autos. **Nr. 6: ein gemeinsamer Carport für 3 Autos** für beide Einheiten | M | Abweichung von G32 bei Nr. 6. Hagelfest (R11). Die Zuordnung der Stellplätze im Mietvertrag regeln |
 | M14 | Privatsphäre zwischen den beiden Einheiten auf Nr. 6 und gegenüber den Nachbarn | M | Hecke oder Zaun bis 1,80 m |
 | M15 | Verwaltung vor Ort: Hausverwalter, Reinigung, Schlüsselübergabe, Notfälle | M | ❓ Wer übernimmt das, wenn Christian nicht da ist? |
 | M16 | Gemeinsame Einrichtungen für die Mieter (Pool, *Quincho*)? | | ❓ |
