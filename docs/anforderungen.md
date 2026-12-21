@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 21.12.2026 · Version 0.8 (Entwurf zum Ausfüllen)
+Stand: 21.12.2026 · Version 0.9 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -260,7 +260,7 @@ Hinweis: Grundstück 5 ist das kleinste und liegt am Wendehammer. Die nutzbare F
 | M13a | **Carport:** Nr. 4 für 2 Autos. **Nr. 6: ein gemeinsamer Carport für 3 Autos** für beide Einheiten | M | Abweichung von G32 bei Nr. 6. Hagelfest (R11). Die Zuordnung der Stellplätze im Mietvertrag regeln |
 | M14 | Privatsphäre zwischen den beiden Einheiten auf Nr. 6 und gegenüber den Nachbarn | M | Hecke oder Zaun bis 1,80 m |
 | M15 | Verwaltung vor Ort: Hausverwalter, Reinigung, Schlüsselübergabe, Notfälle | M | ❓ Wer übernimmt das, wenn Christian nicht da ist? |
-| M16 | Gemeinsame Einrichtungen für die Mieter (Pool, *Quincho*)? | | ❓ |
+| M16 | Gemeinsame Einrichtungen für die Mieter (Pool, *Quincho*) | – | **Kein gemeinsamer Pool.** Jede Einheit hat ihre eigene Terrasse mit Grill (M26) |
 | M17 | Jede Einheit später einzeln verkaufbar | K | |
 | M18 | Gleicher Grundschutz wie die Eigentümerhäuser: Notstrom, Wasservorrat, Reserve-Internet, Dach, Termiten (Abschnitt 2) | M | Gerade Neuankömmlinge sind auf funktionierende Technik angewiesen |
 | M19 | **Smartlock mit Code** für Ein- und Auszug ohne Schlüsselübergabe | S | passt zu wechselnden Mietern und zu Christians Abwesenheit |
@@ -277,7 +277,7 @@ Hinweis: Grundstück 5 ist das kleinste und liegt am Wendehammer. Die nutzbare F
 | M25 | Arbeitsplatz (Schreibtisch) für Homeoffice | S | viele Auswanderer arbeiten online |
 | M26 | Möblierte Terrasse mit Grill | S | |
 | M27 | Inventarliste und Fotodokumentation für die Übergabe | M | |
-| M28 | Nebenkosten: pauschal oder nach Zähler? | | ❓ Bei kurzen Mietzeiten ist eine Pauschale einfacher |
+| M28 | **Nebenkosten pauschal** in der Miete (Strom, Wasser, Internet, Gemeinschaftsgebühr) | M | Die Zähler pro Einheit (M12) bleiben trotzdem, um den Verbrauch zu kontrollieren. Hinweis: Klimaanlagen treiben die Stromkosten hoch. Eine Obergrenze im Mietvertrag („faire Nutzung“) und sparsame Inverter-Geräte schützen vor Ausreißern |
 
 ---
 
