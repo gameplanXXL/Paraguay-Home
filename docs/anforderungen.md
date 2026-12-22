@@ -4,7 +4,7 @@ Stand: 21.12.2026 · Version 0.10 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
-Karte: [Grundstuecke.jpg](Grundstuecke.jpg) · Erster 3D-Entwurf für Nr. 21 und 10: [entwurf/index.html](entwurf/index.html), Grundrisse: [entwurf/grundrisse.html](entwurf/grundrisse.html)
+Karte: [Grundstuecke.jpg](Grundstuecke.jpg) · Erster 3D-Entwurf für Nr. 21 und 10: [entwurf/index.html](entwurf/index.html), Grundrisse: [entwurf/grundrisse.html](entwurf/grundrisse.html), Planungsregeln: [planungsregeln.md](planungsregeln.md)
 
 ---
 

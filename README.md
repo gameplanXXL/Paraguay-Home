@@ -9,5 +9,6 @@ Hausplanung für die Grundstücke von Christian, Andrea und Johann im Barrio Pri
 - [3D-Entwurf Nr. 21 + Nr. 10](docs/entwurf/index.html): erster Massenentwurf. `index.html` im Browser öffnen, dann drehen, zoomen, Grundrisse und Sonnenstand einstellen
 - [Grundrisse Nr. 21 + Nr. 10](docs/entwurf/grundrisse.html): Innenpläne mit Möbeln für Haupthaus (EG/OG), Quincho, Gästehaus, Fitnessraum/Carport und Miethaus
 - [Recherche: Erfahrungen beim Hausbau in Paraguay](docs/recherche-erfahrungen.md): Unwetter, Termiten, Feuchtigkeit, Dach, Alarmanlage mit Privatsphäre
+- [Planungsregeln](docs/planungsregeln.md): Faustregeln für Grundrisse (Nassräume übereinander, Installationsschacht, Klima, Maße) und Prüfung des Entwurfs
 - [Lage, Grundstücke und Unterlagen](docs/lage-und-unterlagen.md): Koordinaten, Google-Maps-Links, Vermessung, Vertragskonditionen, Gemeinschaftsordnung
 - [Karte der Grundstücke](docs/Grundstuecke.jpg) (Norden ist oben)
