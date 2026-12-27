@@ -251,7 +251,7 @@ building({id:'wege',name:'Überdachte Wege',color:C.r.flur,pos:[0,0],lbl:[44,4.2
  rooms:[['Weg',41.8,12.6,2,8,0,'flur'],['Weg',29,20.5,27,2,0,'flur']],
  build(p){for(const r of[[41.8,12.6,2,7.9],[29,20.4,27,2.1]]){box(p,r[0],r[1],r[2],r[3],2.6,0.15,C.wood);posts(p,r,2.6,3.5);}}});
 // Miethaus auf Nr. 10, um 90° nach rechts gedreht und gespiegelt: Veranda nach Osten, Schlafzimmer im Norden. Lokaler Nullpunkt = Hausmitte
-building({id:'miet',name:'Miethaus Nr. 10',color:C.r.schlafen,pos:[49.5,51.7],rot:-Math.PI/2,lbl:[0,6,0],sub:'Variante A · ca. 99 m²',
+building({id:'miet',name:'Miethaus Nr. 10',color:C.r.schlafen,pos:[45,48.2],rot:-Math.PI/2,lbl:[0,6,0],sub:'Variante A · ca. 99 m²',
  info:`<p>Variante A: ein eigenständiges Haus auf Nr. 10 (M8), Typ mit 2 Schlafzimmern auf etwa 99 m² (M4).</p><p>Das Haus ist um 90° nach rechts gedreht und gespiegelt. Veranda und Glasfront zeigen nach Osten über den eigenen Garten zur inneren Straße und nicht direkt auf Nr. 21. Das Haus steht hinten im Westen des Grundstücks. Bad und Hauswirtschaftsraum liegen dadurch im Westen und halten die Nachmittagssonne ab (P9).</p><p>Die Schlafzimmer liegen im Norden bei den Bäumen, auf der Seite, die von Pumpe und Carport abgewandt ist. Der Wohnraum mit Küche liegt im Süden, nah am Carport.</p><p>Nr. 10 bleibt jederzeit abtrennbar, mit eigener Zufahrt, eigenen Zählern und eigener Klärgrube. Die Bäume an der Grenze zu 21 bleiben stehen (M14).</p>`,
  rooms:[['Wohnen + Küche',-1,-4.5,6.5,5.5,0,'wohnen'],['Schlafen 1',-5.5,-4.5,4.5,4.5,0,'schlafen'],['Schlafen 2',-5.5,0,4.5,4.5,0,'schlafen'],['Bad',0,1,3,3.5,0,'bad'],['HWR',3,1,2.5,3.5,0,'technik'],['Flur',-1,1,1,3.5,0,'flur'],['Veranda',-5.5,-7.5,11,3,0,'aussen']],
  build(p){box(p,-5.5,-4.5,11,9,0,3.0,C.wall);box(p,-0.6,-4.62,5.7,0.1,0.3,2.3,C.glass);box(p,-4.7,-4.62,2.9,0.1,0.9,1.4,C.glass); // Ostfront: Wohnen, Schlafen 1
@@ -293,7 +293,7 @@ strip([-109,101.3],[-104.4,112.6],1.4,0.05,C.pave);                             
 strip([-114.3,102.6],[-139.5,102.6],0.9,1.7,0x4f7a3a);                                    // Hecke zwischen den Gärten, unter 1,80 m
 
 strip([60.74,68.7],[61.2,72.6],5.8,0.05,C.pave);                                         // Nr. 10: Zufahrt von Süden
-strip([58.4,62.6],[55.8,57.6],1.4,0.05,C.pave); // Nr. 10: Weg zur Veranda
+strip([58.4,62.6],[51.4,54.1],1.4,0.05,C.pave); // Nr. 10: Weg zur Veranda
 
 // Wege und Zufahrten (Belag)
 for(const r of[[62,20.5,12.5,6.2]]){const m=box(sc,r[0],r[1],r[2],r[3],0,0.05,C.pave);m.castShadow=false;}
@@ -302,7 +302,7 @@ for(const r of[[62,20.5,12.5,6.2]]){const m=box(sc,r[0],r[1],r[2],r[3],0,0.05,C.
 const TREES=[ // x, z, Kronenradius, Höhe, Bestand?
  [68,30.6,4.5,9,1],[25.6,19.2,2.8,7,1],[21,-1.6,2.6,7,1],[51.9,17.5,3,8,1],[40,26.4,3,8,1],
  [56.1,41.6,3.6,9,1],[68.8,41.6,3.2,8,1],[65,36.5,3,8,1],[60.3,44.1,3,8,1],
- [12.5,13,3,7,0],[14.5,19,3,7,0],[30,33,3,7,0],[44,33.5,3,7,0],[64,12,3,7,0],[66,17.5,2.6,6.5,0],[38,15.5,2.6,6.5,0],[40.5,52,2.4,6.5,0],[73.5,43.5,2.4,6.5,0],
+ [12.5,13,3,7,0],[14.5,19,3,7,0],[30,33,3,7,0],[44,33.5,3,7,0],[64,12,3,7,0],[66,17.5,2.6,6.5,0],[38,15.5,2.6,6.5,0],[41.8,57.4,2.2,6,0],[73.5,43.5,2.4,6.5,0],
  [-138.5,86,3,7,0],[-137,93,2.8,7,0],[-122,113.5,2.6,6.5,0],[-112.5,119.5,2.8,7,0]
 ].filter(t=>t[2]);
 const tg=new THREE.Group();sc.add(tg);
