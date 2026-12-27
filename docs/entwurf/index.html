@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Entwurf Grundstück 21 und 10</title>
-<meta name="claude:search" content="Interaktives 3D-Modell eines ersten Architekturentwurfs für zwei Grundstücke: Haupthaus mit Veranda, Quincho, Gästehaus, Fitnessraum, Carport, überdachte Wege und ein Miethaus. Man dreht, zoomt und verschiebt die Szene, blendet Grundrisse ein und stellt den Sonnenstand ein, um Schatten zu prüfen. Wirkt wie ein einfacher Lageplan-Viewer über einer Luftbildkarte.">
+<title>Entwurf Nr. 21, 10 und 6</title>
+<meta name="claude:search" content="Interaktives 3D-Modell eines ersten Architekturentwurfs für drei Grundstücke: Haupthaus mit Veranda, Quincho, Gästehaus, Fitnessraum, Carport, überdachte Wege, drei Miethäuser und der Brunnen der Siedlung. Man dreht, zoomt und verschiebt die Szene, blendet Grundrisse ein und stellt den Sonnenstand ein, um Schatten zu prüfen. Wirkt wie ein einfacher Lageplan-Viewer über einer Luftbildkarte.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -56,8 +56,8 @@ ul.leg span{display:block;color:var(--mute);font-size:13px}
 <aside id="side">
  <header>
   <button id="tog" aria-expanded="true">Menü</button>
-  <h1>Entwurf Nr. 21 + Nr. 10</h1>
-  <p>Erster Massenentwurf, Stand 21.12.2026. Maße aus der Grundstückskarte, also ±2–3 m genau.</p>
+  <h1>Entwurf Nr. 21, 10 und 6</h1>
+  <p>Erster Massenentwurf, Stand 27.12.2026. Maße aus der Grundstückskarte, also ±2–3 m genau.</p>
  </header>
  <div class="body">
   <h2>Ansicht</h2>
@@ -68,6 +68,9 @@ ul.leg span{display:block;color:var(--mute);font-size:13px}
    <button data-v="quincho">Quincho</button>
    <button data-v="einfahrt">Einfahrt</button>
    <button data-v="sued">Von Süden</button>
+   <button data-v="platz10">Nr. 10</button>
+   <button data-v="nr6">Nr. 6</button>
+   <button data-v="nr6oben">Nr. 6 Lageplan</button>
   </div>
   <h2>Darstellung</h2>
   <div class="seg" id="modes">
@@ -88,7 +91,7 @@ ul.leg span{display:block;color:var(--mute);font-size:13px}
   <div id="sunTxt"></div>
   <h2>Gebäude</h2>
   <ul class="leg" id="leg"></ul>
-  <p class="note">Die Grundrisse mit Möbeln stehen auf einer eigenen Seite: <a href="https://claude.ai/artifact/Ene8aBWwwCrqUZNhZcWDt5" target="_blank" rel="noopener">Grundrisse öffnen</a>. Lokal liegen sie in grundrisse.html.</p>
+  <p class="note">Die Grundrisse mit Möbeln stehen auf einer eigenen Seite: <a href="grundrisse.html">Grundrisse öffnen</a>.</p>
   <p class="note">Dunkelgrüne Bäume stehen schon, laut Luftbild. Hellgrüne Bäume sind neu gepflanzte Schattenbäume. Alle Flächen sind Bruttoflächen und noch grob.</p>
  </div>
 </aside>
@@ -106,6 +109,7 @@ THREE.ColorManagement.legacyMode=false;
 const S=0.42338, O=[402.5,163.75];               // Meter je Kartenpixel, Ursprung in Kartenpixeln
 const P21=[[0,0],[62.9,-10.5],[72.6,23.4],[75.1,33.3],[32.3,40.2]];
 const P10=[[32.3,40.2],[75.1,33.3],[82.6,69.3],[52.3,72.9],[48.7,60.2],[38.7,60.6]];
+const P6=[[-163.6,75.7],[-116.1,67.1],[-103.5,89.3],[-102.1,94.8],[-102.4,98],[-101.8,101.2],[-100.2,104],[-97.8,106.1],[-94.8,107.4],[-91.6,107.8],[-88.5,107.1],[-81.3,125.8],[-118.3,129.3]]; // aus der Karte abgelesen, Bogen = Wendehammer
 const TH=Math.atan2(10.5,62.9);                  // Drehung parallel zur Nordgrenze
 const HC=[42,8.5];                               // Mitte Haupthaus
 
@@ -246,23 +250,60 @@ building({id:'wege',name:'Überdachte Wege',color:C.r.flur,pos:[0,0],lbl:[44,4.2
  info:`<p>Alle Gebäude auf Nr. 21 sind über überdachte Wege verbunden: Carport, Fitnessraum, Gästehaus, Haupthaus und Quincho (C10a). Man kommt bei Regen trockenen Fußes überall hin.</p><p>Die Dächer sind 2,2 m breit und geben tagsüber zusätzlich Schatten (G36).</p>`,
  rooms:[['Weg',41.8,12.6,2,8,0,'flur'],['Weg',29,20.5,27,2,0,'flur']],
  build(p){for(const r of[[41.8,12.6,2,7.9],[29,20.4,27,2.1]]){box(p,r[0],r[1],r[2],r[3],2.6,0.15,C.wood);posts(p,r,2.6,3.5);}}});
-// Miethaus auf Nr. 10
-building({id:'miet',name:'Miethaus Nr. 10',color:C.r.schlafen,pos:[0,0],lbl:[57.5,6,55.5],sub:'Variante A · ca. 99 m²',
- info:`<p>Variante A: ein eigenständiges Haus auf Nr. 10 (M8), Typ wie die Mietobjekte mit 2 Schlafzimmern auf etwa 99 m² (M4). Es hat einen eigenen Carport für 2 Autos (G32), eigene Zufahrt von der Ostseite, eigene Zähler und eine eigene Klärgrube.</p><p>Nr. 10 bleibt so jederzeit abtrennbar und einzeln verkäuflich. Die Bäume an der Grenze zu 21 bleiben stehen und sichern die Privatsphäre zwischen beiden Häusern (M14).</p>`,
- rooms:[['Wohnen + Küche',52,51,6.5,5.5,0,'wohnen'],['Schlafen 1',58.5,51,4.5,4.5,0,'schlafen'],['Schlafen 2',58.5,55.5,4.5,4.5,0,'schlafen'],['Bad',54.5,56.5,3,3.5,0,'bad'],['HWR',52,56.5,2.5,3.5,0,'technik'],['Flur',57.5,56.5,1,3.5,0,'flur'],['Veranda',52,48,11,3,0,'aussen'],['Carport 2 Autos',67,52,6,6,0,'park'],['Lager',67,58,6,2.5,0,'technik']],
- build(p){box(p,52,51,11,9,0,3.0,C.wall);box(p,52.5,50.88,7,0.1,0.3,2.3,C.glass);
-  box(p,52,48,11,3.1,2.85,0.2,C.slab);posts(p,[52,48,11,3.1],2.85,3.7);hip(p,[52,51,11,9],3.0,1.1,C.roof);
-  box(p,67,52,6,6,2.6,0.2,C.slab);posts(p,[67,52,6,6],2.6,3);box(p,67,58,6,2.5,0,2.6,C.wall2);
-  box(p,68,52.6,4.4,1.8,0.3,0.8,C.car[0]);box(p,68.7,52.75,2.6,1.5,1.1,0.6,C.car[0]);}});
+// Miethaus auf Nr. 10, um 90° nach rechts gedreht und gespiegelt: Veranda nach Osten, Schlafzimmer im Norden. Lokaler Nullpunkt = Hausmitte
+building({id:'miet',name:'Miethaus Nr. 10',color:C.r.schlafen,pos:[64.5,54],rot:-Math.PI/2,lbl:[0,6,0],sub:'Variante A · ca. 99 m²',
+ info:`<p>Variante A: ein eigenständiges Haus auf Nr. 10 (M8), Typ mit 2 Schlafzimmern auf etwa 99 m² (M4).</p><p>Das Haus ist um 90° nach rechts gedreht und gespiegelt. Veranda und Glasfront zeigen nach Osten zur inneren Straße und nicht mehr direkt auf Nr. 21. Bad und Hauswirtschaftsraum liegen dadurch im Westen und halten die Nachmittagssonne ab (P9).</p><p>Die Schlafzimmer liegen im Norden bei den Bäumen, auf der Seite, die von Pumpe und Carport abgewandt ist. Der Wohnraum mit Küche liegt im Süden, nah am Carport.</p><p>Nr. 10 bleibt jederzeit abtrennbar, mit eigener Zufahrt, eigenen Zählern und eigener Klärgrube. Die Bäume an der Grenze zu 21 bleiben stehen (M14).</p>`,
+ rooms:[['Wohnen + Küche',-1,-4.5,6.5,5.5,0,'wohnen'],['Schlafen 1',-5.5,-4.5,4.5,4.5,0,'schlafen'],['Schlafen 2',-5.5,0,4.5,4.5,0,'schlafen'],['Bad',0,1,3,3.5,0,'bad'],['HWR',3,1,2.5,3.5,0,'technik'],['Flur',-1,1,1,3.5,0,'flur'],['Veranda',-5.5,-7.5,11,3,0,'aussen']],
+ build(p){box(p,-5.5,-4.5,11,9,0,3.0,C.wall);box(p,-0.6,-4.62,5.7,0.1,0.3,2.3,C.glass);box(p,-4.7,-4.62,2.9,0.1,0.9,1.4,C.glass); // Ostfront: Wohnen, Schlafen 1
+  box(p,-5.62,-3.5,0.1,2,0.9,1.4,C.glass);box(p,-5.62,1,0.1,2,0.9,1.4,C.glass);box(p,5.52,-3,0.1,2.5,0.9,1.4,C.glass); // Nord: Schlafzimmer, Süd: Küche
+  box(p,-5.5,-7.5,11,3.1,2.85,0.2,C.slab);posts(p,[-5.5,-7.5,11,3.1],2.85,3.7);hip(p,[-5.5,-4.5,11,9],3.0,1.1,C.roof);}});
+building({id:'carport10',name:'Lager + Carport Nr. 10',color:C.r.park,pos:[58.9,65.9],rot:0.118,lbl:[0,4.6,0],sub:'Lager 18 m² · 2 Autos',
+ info:`<p>Das Lager (3 × 6 m) steht direkt neben der Ecke mit dem Brunnen, rechts daneben der Carport für 2 Autos (6 × 6 m, G32). Die Zufahrt kommt von der Straße im Süden.</p><p>Das Lager hat zur Pumpe hin eine geschlossene Wand und schirmt so einen Teil des Geräuschs ab.</p>`,
+ rooms:[['Lager',-4.5,-3,3,6,0,'technik'],['Carport 2 Autos',-1.5,-3,6,6,0,'park']],
+ build(p){box(p,-4.5,-3,3,6,0,2.6,C.wall2);box(p,-3.5,3.02,1,0.1,0.05,2.1,C.wood);box(p,-4.7,-3.2,9.4,6.4,2.6,0.2,C.slab);posts(p,[-1.5,-3,6,6],2.6,3);
+  [[-0.9,0],[2.1,1]].forEach(([x,k])=>{box(p,x,-2.2,1.8,4.4,0.3,0.8,C.car[k]);box(p,x+0.15,-1.5,1.5,2.6,1.1,0.6,C.car[k]);});}});
+building({id:'brunnen',name:'Brunnen + Pumpe',color:0x5f8fb0,pos:[45.5,66.7],rot:0.118,lbl:[0,4.2,0],sub:'Wasser für die Siedlung',
+ info:`<p>In der ausgesparten Ecke im Südwesten von Nr. 10 liegt der Brunnen, der die Siedlung mit Wasser versorgt. Die Fläche gehört nicht zu Nr. 10.</p><p>Die Pumpe macht etwas Geräusch. Größe und Lage des Pumpenhauses sind hier nur angenommen.</p>`,
+ rooms:[['Pumpe',-1.5,-1.5,3,3,0,'technik']],
+ build(p){box(p,-1.5,-1.5,3,3,0,2.4,C.wall2);box(p,-1.7,-1.7,3.4,3.4,2.4,0.15,C.roof2);box(p,-0.45,1.52,0.9,0.08,0.05,2,C.wood);
+  const t=add(p,new THREE.Mesh(new THREE.CylinderGeometry(0.6,0.6,0.7,20),M(0x5f8fb0)));t.position.set(0,0.35,3.4);}});
+// Nr. 6: zwei kleine Miethäuser (Grundriss "miet1", 10,5 × 7,5 m) und gemeinsamer Carport. Lokaler Nullpunkt = Hausmitte
+const klein=(id,name,pos,lage)=>building({id,name,color:C.r.schlafen,pos,rot:TH,lbl:[0,6.5,0],sub:'1 Schlafzimmer · 79 m²',
+ info:`<p>Kleiner Miettyp auf einer Etage (M4a): Wohn-Essbereich mit offener Küche, Schreibtisch am Nordfenster, Schlafzimmer, Duschbad und Hauswirtschaftsraum. 10,5 × 7,5 m, davor 31,5 m² Veranda nach Norden.</p><p>${lage}</p><p>Beide Häuser auf Nr. 6 sind baugleich (M10). Jedes hat eine eigene Veranda, einen eigenen Garten und eigene Zähler (M12, M13).</p>`,
+ rooms:[['Wohnen + Essen',-5.25,-3.75,6.2,5,0,'wohnen'],['Küche',-5.25,1.25,6.2,2.5,0,'wohnen'],['Schlafzimmer',0.95,-3.75,4.3,4.2,0,'schlafen'],['Flur',0.95,0.45,1.55,1.2,0,'flur'],['HWR',0.95,1.65,1.55,2.1,0,'technik'],['Duschbad',2.5,0.45,2.75,3.3,0,'bad'],['Veranda',-5.25,-6.75,10.5,3,0,'aussen']],
+ build(p){box(p,-5.25,-3.75,10.5,7.5,0,3.0,C.wall);
+  for(const[x,w,y,h]of[[-4.6,2.3,0.1,2.3],[-0.7,1.4,0.9,1.4],[2.15,2.1,0.9,1.4]])box(p,x,-3.87,w,0.1,y,h,C.glass); // Schiebetür, Schreibtisch, Schlafzimmer
+  box(p,-2.05,-3.87,1,0.1,0.05,2.15,C.wood);                      // Haustür
+  box(p,5.27,-2.05,0.1,1,0.9,1.4,C.glass);box(p,-5.37,0.35,0.1,1,0.9,1.4,C.glass);
+  box(p,-3.85,3.77,1.8,0.1,1.0,1.2,C.glass);box(p,2.8,3.77,0.7,0.1,1.4,0.8,C.glass);box(p,-0.45,3.77,0.9,0.1,0.05,2.1,C.wood);
+  box(p,-5.25,-6.75,10.5,3.1,2.85,0.2,C.slab);posts(p,[-5.25,-6.75,10.5,3.1],2.85,3.5);hip(p,[-5.25,-3.75,10.5,7.5],3.0,1.0,C.roof);}});
+klein('miet6a','Miethaus 6A',[-127.5,83],'Haus 6A steht im Norden. Sein Garten liegt nach Norden und Westen.');
+klein('miet6b','Miethaus 6B',[-101.5,119],'Haus 6B steht im Südosten, rund 30 m von 6A und knapp 12 m vom Carport entfernt. Sein Garten liegt vor allem im Westen.');
+building({id:'carport6',name:'Carport Nr. 6',color:C.r.park,pos:[-109.7,97],rot:TH,lbl:[0,4.5,0],sub:'3 Autos · gemeinsam',
+ info:`<p>Gemeinsamer Carport für 3 Autos (M13a), 6 × 9 m, mit hagelfestem Dach (R11). Die Zufahrt kommt direkt vom Wendehammer.</p><p>Er steht zwischen beiden Häusern und trennt zusammen mit der Hecke ihre Gärten (M14).</p>`,
+ rooms:[['Carport 3 Autos',-3,-4.5,6,9,0,'park']],
+ build(p){box(p,-3,-4.5,6,9,2.6,0.2,C.slab);posts(p,[-3,-4.5,6,9],2.6,3);
+  C.car.forEach((c,i)=>{box(p,-2.2,-3.9+i*3,4.4,1.8,0.3,0.8,c);box(p,-1.5,-3.75+i*3,2.6,1.5,1.1,0.6,c);});}});
+// Streifen von a nach b (Weg oder Hecke)
+const strip=(a,b,w,h,c)=>{const m=add(sc,new THREE.Mesh(new THREE.BoxGeometry(Math.hypot(b[0]-a[0],b[1]-a[1])+(h<0.1?w*0.6:0),h,w),M(c)));
+ m.position.set((a[0]+b[0])/2,h/2,(a[1]+b[1])/2);m.rotation.y=-Math.atan2(b[1]-a[1],b[0]-a[0]);if(h<0.1)m.castShadow=false;};
+strip([-107,96.6],[-102.3,95.8],8.6,0.05,C.pave);                                        // Vorplatz am Wendehammer
+strip([-110.4,92.6],[-119.3,88.5],1.4,0.05,C.pave);strip([-119.3,88.5],[-121.3,77.2],1.4,0.05,C.pave);strip([-121.3,77.2],[-123.2,77.5],1.4,0.05,C.pave); // zu 6A
+strip([-109,101.3],[-104.4,112.6],1.4,0.05,C.pave);                                      // zu 6B
+strip([-114.3,102.6],[-139.5,102.6],0.9,1.7,0x4f7a3a);                                    // Hecke zwischen den Gärten, unter 1,80 m
+
+strip([60.74,68.7],[61.2,72.6],5.8,0.05,C.pave);                                         // Nr. 10: Zufahrt von Süden
+strip([63.8,64],[70.5,63.2],1.4,0.05,C.pave);strip([70.5,63.2],[70.5,59.6],1.4,0.05,C.pave); // Nr. 10: Weg zur Veranda
 
 // Wege und Zufahrten (Belag)
-for(const r of[[62,20.5,12.5,6.2],[73,53,7.5,4.5]]){const m=box(sc,r[0],r[1],r[2],r[3],0,0.05,C.pave);m.castShadow=false;}
+for(const r of[[62,20.5,12.5,6.2]]){const m=box(sc,r[0],r[1],r[2],r[3],0,0.05,C.pave);m.castShadow=false;}
 
 // ---------- Bäume ----------
 const TREES=[ // x, z, Kronenradius, Höhe, Bestand?
  [68,30.6,4.5,9,1],[25.6,19.2,2.8,7,1],[21,-1.6,2.6,7,1],[51.9,17.5,3,8,1],[40,26.4,3,8,1],
  [56.1,41.6,3.6,9,1],[68.8,41.6,3.2,8,1],[65,36.5,3,8,1],[60.3,44.1,3,8,1],
- [12.5,13,3,7,0],[14.5,19,3,7,0],[30,33,3,7,0],[44,33.5,3,7,0],[64,12,3,7,0],[66,17.5,2.6,6.5,0],[38,15.5,2.6,6.5,0],[46,64,3,7,0],[77,47,2.6,6.5,0]
+ [12.5,13,3,7,0],[14.5,19,3,7,0],[30,33,3,7,0],[44,33.5,3,7,0],[64,12,3,7,0],[66,17.5,2.6,6.5,0],[38,15.5,2.6,6.5,0],[54,57,2.4,6.5,0],[73.5,43.5,2.4,6.5,0],
+ [-138.5,86,3,7,0],[-137,93,2.8,7,0],[-122,113.5,2.6,6.5,0],[-112.5,119.5,2.8,7,0]
 ].filter(t=>t[2]);
 const tg=new THREE.Group();sc.add(tg);
 for(const[x,z,r,h,old]of TREES){
@@ -281,12 +322,13 @@ function offset(P,d){ // Polygon nach innen versetzen (Gehrung)
  return L.map((l,i)=>{const k=L[(i+L.length-1)%L.length],[p,r]=k,[q,s2]=l,den=r[0]*s2[1]-r[1]*s2[0],t=((q[0]-p[0])*s2[1]-(q[1]-p[1])*s2[0])/den;return[p[0]+t*r[0],p[1]+t*r[1]]});
 }
 const abst=new THREE.Group();sc.add(abst);
-for(const P of[P21,P10]){
+for(const P of[P21,P10,P6]){
  sc.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(linePts(P)),lineMat));
  const l=new THREE.Line(new THREE.BufferGeometry().setFromPoints(linePts(offset(P,3))),dashMat);l.computeLineDistances();abst.add(l);
 }
 label(sc,'Nr. 21',20,1.5,33,0.8,'2.446 m² · Christian');
-label(sc,'Nr. 10',44,1.5,66,0.8,'1.337 m² · Christian');
+label(sc,'Nr. 10',43,1.5,50,0.8,'1.337 m² · Christian');
+label(sc,'Nr. 6',-145,1.5,84,0.8,'2.626 m² · Christian');
 label(sc,'Blick nach Norden',72,1.5,-30,0.8,'freie Fläche, Fracción B');
 // Nordpfeil
 {const g=new THREE.Group();const a=add(g,new THREE.Mesh(new THREE.ConeGeometry(1.6,4,3),M(0xc8562b)));a.rotation.x=-Math.PI/2;a.position.y=0.3;
@@ -311,9 +353,11 @@ const L3=(x,z,y)=>[HC[0]+x*Math.cos(TH)+z*Math.sin(TH),y,HC[1]-x*Math.sin(TH)+z*
 const VIEWS={uebersicht:[[10,62,-62],[47,0,28]],sued:[[105,70,105],[47,0,30]],oben:[[47,150,32.05],[47,0,32]],
  blick:[L3(-3,-6.5,4.9),L3(-3,-60,3)],
  quincho:[L3(-10,-26,7),L3(-22,-4,1.5)],
- einfahrt:[[86,6,22],[56,2,24]]};
-let anim=null;
-function go(v,now){const[p,t]=VIEWS[v];if(now){cam.position.set(...p);ctl.target.set(...t);anim=null;}else anim={p0:cam.position.clone(),t0:ctl.target.clone(),p1:new THREE.Vector3(...p),t1:new THREE.Vector3(...t),s:performance.now()};
+ einfahrt:[[86,6,22],[56,2,24]],
+ platz10:[[82,44,102],[53,0,57]],nr6:[[-78,48,46],[-108,0,103]],nr6oben:[[-134,92,99.05],[-134,0,99]]};
+let anim=null,cur='uebersicht';
+function go(v,now){cur=v;TGT.set(...(v.startsWith('nr6')?[-120,0,99]:[48,0,32]));sun.target.position.copy(TGT);updSun(); // Schattenbereich folgt der Ansicht
+ const[p,t]=VIEWS[v];if(now){cam.position.set(...p);ctl.target.set(...t);anim=null;}else anim={p0:cam.position.clone(),t0:ctl.target.clone(),p1:new THREE.Vector3(...p),t1:new THREE.Vector3(...t),s:performance.now()};
  document.querySelectorAll('#views button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));}
 $('views').onclick=e=>{const v=e.target.dataset?.v;if(v)go(v)};
 cam.position.set(...VIEWS.uebersicht[0]);ctl.target.set(...VIEWS.uebersicht[1]);
@@ -323,14 +367,14 @@ function fromHash(e){const h=location.hash.slice(1),now=!e;if(VIEWS[h])go(h,now)
 let mode='aussen';
 function apply(){
  const n10=$('nr10').checked;
- for(const b of BLD){const on=b.id!=='miet'||n10;b.g.visible=on;b.ext.visible=mode==='aussen';b.eg.visible=mode==='eg';b.og.visible=mode==='og';}
+ for(const b of BLD){const on=!['miet','carport10'].includes(b.id)||n10;b.g.visible=on;b.ext.visible=mode==='aussen';b.eg.visible=mode==='eg';b.og.visible=mode==='og';}
  tg.visible=mode==='aussen';
  for(const l of labels){const inPlan=BLD.some(b=>(l.parent===b.eg||l.parent===b.og));const isBld=BLD.some(b=>l.parent===b.g);
   l.visible=$('labels').checked&&(inPlan||mode==='aussen'||!isBld);}
  abst.visible=$('abstand').checked;
  document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));
 }
-$('modes').onclick=e=>{const m=e.target.dataset?.m;if(m){mode=m;apply();if(m!=='aussen'&&cam.position.y<40)go('oben');}};
+$('modes').onclick=e=>{const m=e.target.dataset?.m;if(m){mode=m;apply();if(m!=='aussen'&&cur==='nr6')go('nr6oben');else if(m!=='aussen'&&cam.position.y<40&&cur!=='nr6oben')go('oben');}};
 for(const id of['labels','abstand','nr10'])$(id).onchange=apply;
 apply();
 addEventListener('hashchange',fromHash);fromHash();
