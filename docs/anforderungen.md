@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 27.12.2026 · Version 0.14 (Entwurf zum Ausfüllen)
+Stand: 27.12.2026 · Version 0.15 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -23,7 +23,7 @@ Karte: [Grundstuecke.jpg](Grundstuecke.jpg) · Erster 3D-Entwurf für Nr. 21, 10
 | 21 | Christian | eigenes Haus | 2.446 m² | N 61 · W (schräg) 53 · S 40 · O ~38 · abgeschrägte Ecke 11 |
 | 4 | Christian | Vermietung | 1.385 m² | N 44 (Straße) · S 44 · W 31 · O 32 |
 | 6 | Christian | Vermietung | 2.626 m² | N 48 · SW (schräg) 72 · S 38 · O 24 · NO 30 (Zufahrt/Wendehammer) |
-| 10 | Christian | ❓ Vermietung **oder** Zusammenlegung mit 21 | 1.337 m² | N 40 · W 25 · S 28 (Straße) · O ~40 (Straße) · Aussparung im SW (laut Christian 10 × 10 m, laut Karte 10 × 14 m): Brunnen und Pumpe der Siedlung, etwas Geräusch. Daneben Lager, dann Carport; Haus um 90° nach rechts gedreht und gespiegelt, Veranda nach Osten, Hauptschlafzimmer im Nordwesten |
+| 10 | Christian | ❓ Vermietung **oder** Zusammenlegung mit 21 | 1.337 m² | N 40 · W 25 · S 28 (Straße) · O ~40 (Straße) · Aussparung im SW (laut Christian 10 × 10 m, laut Karte 10 × 14 m): Brunnen und Pumpe der Siedlung, etwas Geräusch. Daneben Lager, dann Carport; Haus in der Mitte des Grundstücks, um 90° nach rechts gedreht und gespiegelt, Veranda nach Osten, Hauptschlafzimmer im Nordwesten |
 | 5 | Andrea (Vertrag auf Christian) | eigenes Haus | 1.180 m² | W 24 · S 40 · O 31 · N ~33 (Straße/Wendehammer) |
 | 11 | Johann | eigenes Haus | 1.785 m² | W 43 · N 38 · O ~28 · S 35 (Straße) |
 
@@ -144,7 +144,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 |---|---|---|---|
 | G30 | *Quincho* (überdachter Grillplatz) | | |
 | G31 | Pool | | |
-| G32 | **Carport auf jedem Grundstück für mindestens 2 Autos** (Nr. 21: 3 Autos) | M | gilt auch für die Mietobjekte. Nr. 6: ein gemeinsamer Carport für 3 Autos (M13a) |
+| G32 | **Carport auf jedem Grundstück für mindestens 2 Autos** (Nr. 21: 3 Autos) | M | gilt auch für die Mietobjekte. Nr. 6: zwei Carports für je 2 Autos (M13a) |
 | G35 | **Lagerraum auf jedem Grundstück** | M | gilt auch für die Mietobjekte |
 | G33 | **Vorhandene Bäume nutzen**: Gebäude so stellen, dass bestehende Bäume Schatten spenden. Fällen ist erlaubt, wenn es der Planung deutlich hilft | M | Fällen ab 15 cm Stammdurchmesser braucht die Zustimmung von TEKOA. Laut Karte ist Nr. 21 überwiegend offen; Baumgruppen stehen an der Einfahrt (Südost), vereinzelt im Grundstück und an der Grenze zu Nr. 10 |
 | G36 | **Viel Schatten** auf dem ganzen Grundstück: tiefe Dachüberstände, Veranden, Pergolen, Schattenbäume neu pflanzen (schnell wachsende, heimische Arten) | M | Sonne steht in Paraguay im **Norden**. Nordseiten brauchen tiefe Überstände, Westseiten Schutz vor der Nachmittagssonne. Den Blick nach Norden dabei frei halten |
@@ -190,6 +190,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | C12 | **Zugang für Familie und Freunde** (etwa 5 Personen) über Schlüssel oder Code | M | Bei so wenigen Personen reicht ein einfaches Codeschloss mit eigenem Code pro Person, ohne Buchungs- oder Mitgliedersystem |
 | C13 | Zugang möglichst von außen, ohne dass man durch den Privatbereich muss | K | abgeleitet aus C12; wegen des kleinen, vertrauten Personenkreises nur ein Kann-Punkt |
 | C14 | Klimaanlage und gute Lüftung | S | abgeleitet |
+| C14a | **Kurzer Weg zum Fitnessraum**, vor allem vom Wohnhaus | M | Entwurf 27.12.2026: knapp 3 m, überdacht |
 | C15 | Fester Boden, der schwere Geräte trägt (z. B. Gummiboden) | S | abgeleitet |
 | C16 | WC und eventuell Dusche in der Nähe | K | ❓ abgeleitet. Mit dem Treffpunkt teilen? |
 
@@ -207,6 +208,7 @@ Ziel: ein Ort, an dem man sich mit Freunden trifft, grillt und spielt.
 | C25 | WC für Gäste | S | ❓ abgeleitet. Bei 20–30 Gästen nötig |
 | C26 | Rauchabzug für den Grill, auch bei geschlossenen Türen | S | abgeleitet |
 | C27 | Lage nicht direkt neben dem Schlafbereich (Lärm) | S | abgeleitet |
+| C28 | **Zentrale Lage** an der Ecke unten rechts von Nr. 21. Darf auch auf Nr. 10 oder auf der Grenze stehen | M | Entwurf 27.12.2026: ganz auf Nr. 21, 3 m vor der Grenze, damit Nr. 10 abtrennbar bleibt |
 
 Hinweis: Fitnessraum und Treffpunkt könnten ein gemeinsames Gebäude mit gemeinsamem WC sein.
 
@@ -263,7 +265,7 @@ Wird über den [Fragebogen](fragebogen-andrea-johann.md) erfasst.
 | M11 | Robuste, wartungsarme Ausstattung (Fliesen statt Parkett, Edelstahl, robuste Armaturen) | M | |
 | M12 | **Eigene Zähler** für Strom und Wasser pro Einheit | M | Die TEKOA-Wasseruhr und die 15.000 l pro Monat gelten **pro Grundstück**. Auf Nr. 6 teilen sich zwei Haushalte das Kontingent, deshalb Unterzähler. 15.000 l reichen grob für 2–3 Personen |
 | M13 | **Eigener Eingang und eigener Garten pro Einheit** | S | |
-| M13a | **Carport:** Nr. 4 für 2 Autos. **Nr. 6: ein gemeinsamer Carport für 3 Autos** für beide Einheiten | M | Abweichung von G32 bei Nr. 6. Hagelfest (R11). Die Zuordnung der Stellplätze im Mietvertrag regeln |
+| M13a | **Carport:** Nr. 4 für 2 Autos. **Nr. 6: zwei Carports für je 2 Autos, jeder mit eigenem Abstellraum** | M | Geändert am 27.12.2026, vorher ein gemeinsamer Carport für 3 Autos. Hagelfest (R11) |
 | M14 | Privatsphäre zwischen den beiden Einheiten auf Nr. 6 und gegenüber den Nachbarn | M | Hecke oder Zaun bis 1,80 m |
 | M15 | Verwaltung vor Ort: Hausverwalter, Reinigung, Schlüsselübergabe, Notfälle | M | ❓ Wer übernimmt das, wenn Christian nicht da ist? |
 | M16 | Gemeinsame Einrichtungen für die Mieter (Pool, *Quincho*) | – | **Kein gemeinsamer Pool.** Jede Einheit hat ihre eigene Terrasse mit Grill (M26) |
