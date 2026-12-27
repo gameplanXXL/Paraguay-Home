@@ -1,10 +1,10 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 27.12.2026 · Version 0.12 (Entwurf zum Ausfüllen)
+Stand: 27.12.2026 · Version 0.14 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
-Karte: [Grundstuecke.jpg](Grundstuecke.jpg) · Erster 3D-Entwurf für Nr. 21, 10 und 6: [entwurf/index.html](entwurf/index.html), Grundrisse: [entwurf/grundrisse.html](entwurf/grundrisse.html), Planungsregeln: [planungsregeln.md](planungsregeln.md)
+Karte: [Grundstuecke.jpg](Grundstuecke.jpg) · Erster 3D-Entwurf für Nr. 21, 10, 6 und 4: [entwurf/index.html](entwurf/index.html), Grundrisse: [entwurf/grundrisse.html](entwurf/grundrisse.html), Planungsregeln: [planungsregeln.md](planungsregeln.md)
 
 ---
 
@@ -23,7 +23,7 @@ Karte: [Grundstuecke.jpg](Grundstuecke.jpg) · Erster 3D-Entwurf für Nr. 21, 10
 | 21 | Christian | eigenes Haus | 2.446 m² | N 61 · W (schräg) 53 · S 40 · O ~38 · abgeschrägte Ecke 11 |
 | 4 | Christian | Vermietung | 1.385 m² | N 44 (Straße) · S 44 · W 31 · O 32 |
 | 6 | Christian | Vermietung | 2.626 m² | N 48 · SW (schräg) 72 · S 38 · O 24 · NO 30 (Zufahrt/Wendehammer) |
-| 10 | Christian | ❓ Vermietung **oder** Zusammenlegung mit 21 | 1.337 m² | N 40 · W 25 · S 28 (Straße) · O ~40 (Straße) · Aussparung im SW (laut Christian 10 × 10 m, laut Karte 10 × 14 m): Brunnen und Pumpe der Siedlung, etwas Geräusch. Daneben Lager, dann Carport; Haus um 90° nach rechts gedreht und gespiegelt, Veranda nach Osten, Schlafzimmer im Nordwesten |
+| 10 | Christian | ❓ Vermietung **oder** Zusammenlegung mit 21 | 1.337 m² | N 40 · W 25 · S 28 (Straße) · O ~40 (Straße) · Aussparung im SW (laut Christian 10 × 10 m, laut Karte 10 × 14 m): Brunnen und Pumpe der Siedlung, etwas Geräusch. Daneben Lager, dann Carport; Haus um 90° nach rechts gedreht und gespiegelt, Veranda nach Osten, Hauptschlafzimmer im Nordwesten |
 | 5 | Andrea (Vertrag auf Christian) | eigenes Haus | 1.180 m² | W 24 · S 40 · O 31 · N ~33 (Straße/Wendehammer) |
 | 11 | Johann | eigenes Haus | 1.785 m² | W 43 · N 38 · O ~28 · S 35 (Straße) |
 
@@ -249,8 +249,7 @@ Wird über den [Fragebogen](fragebogen-andrea-johann.md) erfasst.
 | M1 | **Zielgruppe: neue Auswanderer** (Ankommen, solange sie selbst bauen oder suchen) **und Langzeitmieter (Expats)** | M | vor allem deutschsprachig |
 | M2 | **Mietdauer flexibel: ab 1 Monat bis mehrere Jahre** | M | Unter 7 Tagen ist laut Gemeinschaftsordnung verboten. Ferienvermietung ist nicht das Ziel |
 | M3 | **Nr. 4: 1 Einheit · Nr. 6: 2 Einheiten** | M | Auf Nr. 6 als Doppelhaus oder zwei kleine Häuser. ❓ Mit TEKOA klären, ob 2 Einheiten auf einem Grundstück erlaubt sind (Verbot gewerblicher Nutzung) |
-| M4 | **Mittlere Größe: 80–110 m², 2 Schlafzimmer**, für Paare oder kleine Familien | M | Zweites Schlafzimmer auch als Arbeitszimmer oder Gästezimmer nutzbar. **Neu 27.12.2026:** Der große Typ (11 × 9 m, 99 m², [Grundriss](entwurf/grundrisse.html#miet)) hat nur noch 1 Schlafzimmer ohne Kontakt zur Veranda, dafür 55 m² Wohn-Essbereich parallel zur Veranda. ❓ Soll es weiterhin einen Typ mit 2 Schlafzimmern geben, z. B. für Nr. 4? |
-| M4a | **Kleiner Haustyp: 1 Schlafzimmer, eine Etage**, Wohn-Essbereich mit einfacher Küche, Schreibtisch mit Blick nach draußen, Duschbad ohne Wanne, Veranda | | Entwurf vom 26.12.2026: 10,5 × 7,5 m, 79 m² brutto ([Grundriss](entwurf/grundrisse.html#miet1)). Zwei davon stehen im 3D-Modell auf Nr. 6 (6A und 6B, gemeinsamer Carport). ❓ Bleibt auf Nr. 4 und Nr. 10 der Typ aus M4? |
+| M4 | **Ein Haustyp: 1 Hauptschlafzimmer und 1 Nebenschlafzimmer**, dazu ein **Gästebad ohne Badewanne** (Dusche) und ein eigenes Hauptbad. **Eine Etage, rund 110 m²** brutto (13 × 8,5 m, [Grundriss](entwurf/grundrisse.html#miet)) | M | Entschieden am 27.12.2026. Wohn-Essbereich parallel zur Veranda, Schreibtisch mit Blick nach draußen, Schlafzimmer ohne Kontakt zur Veranda, viel Stauraum. Ersetzt die früheren Entwürfe mit 99 und 79 m² |
 | M5 | **Voll möbliert**: Einzug nur mit Koffer | M | siehe M20–M27 |
 | M6 | Ziel-Miete bzw. Mindestrendite | | ❓ |
 | M7 | Ortsübliche Miete für möblierte Häuser im Raum Emboscada, San Bernardino und Altos recherchieren | | ❓ |
@@ -260,7 +259,7 @@ Wird über den [Fragebogen](fragebogen-andrea-johann.md) erfasst.
 
 | # | Anforderung | Prio | Bemerkung |
 |---|---|---|---|
-| M10 | **Ein Haustyp für alle Mieteinheiten** (Nr. 4, beide auf Nr. 6, eventuell Nr. 10) | S | günstiger in Bau, Einrichtung und Ersatzteilen |
+| M10 | **Ein Haustyp für alle Mieteinheiten** (Nr. 4, beide auf Nr. 6 und Nr. 10) | M | Entschieden am 27.12.2026. Günstiger in Bau, Einrichtung und Ersatzteilen |
 | M11 | Robuste, wartungsarme Ausstattung (Fliesen statt Parkett, Edelstahl, robuste Armaturen) | M | |
 | M12 | **Eigene Zähler** für Strom und Wasser pro Einheit | M | Die TEKOA-Wasseruhr und die 15.000 l pro Monat gelten **pro Grundstück**. Auf Nr. 6 teilen sich zwei Haushalte das Kontingent, deshalb Unterzähler. 15.000 l reichen grob für 2–3 Personen |
 | M13 | **Eigener Eingang und eigener Garten pro Einheit** | S | |

@@ -1,6 +1,6 @@
 # Planungsregeln für die Häuser
 
-Stand 22.12.2026. Diese Faustregeln aus der Recherche gelten für alle Häuser (Nr. 21, 10, 4, 6, 5, 11). Die Grundrisse in [entwurf/grundrisse.html](entwurf/grundrisse.html) werden daran geprüft. Die Nummern P1 bis P20 stehen in den Plan-Notizen.
+Stand 27.12.2026. Diese Faustregeln gelten für alle Häuser (Nr. 21, 10, 4, 6, 5, 11). Die Grundrisse in [entwurf/grundrisse.html](entwurf/grundrisse.html) werden daran geprüft. Die Nummern stehen in den Plan-Notizen. P1 bis P20 stammen aus der Recherche (siehe Quellen). P21 bis P27 hat Christian am 27.12.2026 ergänzt, sie sind eine fachliche Einschätzung ohne eigene Quelle.
 
 Das sind keine Gesetze. Es sind bewährte Regeln, die Kosten sparen und spätere Probleme vermeiden. Verbindliche Vorgaben macht später der Architekt in Paraguay: Statik, Normen der Gemeinde und die Regeln von TEKOA.
 
@@ -26,6 +26,8 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | P9 | **Wenige Fenster nach Westen und Osten.** Nebenräume (HWR, Bad, Treppe, Lager) als Puffer nach Westen. | Die tiefe Nachmittagssonne aus dem Westen heizt am stärksten auf und lässt sich kaum abschatten. |
 | P10 | **Querlüftung:** Jeder Aufenthaltsraum hat Fenster auf zwei Seiten oder eine Verbindung dazu. | Nachts kühlt das Haus ohne Klimaanlage ab. |
 | P11 | **Helles, hinterlüftetes und gedämmtes Dach** mit großem Überstand. | Das Dach bekommt die meiste Sonne ab. |
+| P21 | **Ein Klimagerät je Zimmer** (Schlafräume und Wohnraum), Platz für Innen- und Außengerät einplanen. | Jeder Raum lässt sich einzeln kühlen, leere Räume bleiben aus. Fällt ein Gerät aus, laufen die anderen weiter. |
+| P22 | **Fliegengitter an allen Fenstern** und an den Terrassentüren. | Querlüftung (P10) geht nachts nur, wenn die Mücken draußen bleiben. |
 
 ## 3. Grundriss und Maße
 
@@ -37,6 +39,11 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | P15 | **Treppe nach Schrittmaß:** 2 Steigungen + 1 Auftritt ≈ 63 cm (z. B. 17,5 + 28 cm), mindestens 0,80 m nutzbare Breite, 2,00 m Kopfhöhe (DIN 18065). | Bequem und sicher gehen. |
 | P16 | **Zonen trennen:** Tagbereich (Wohnen, Küche), Nachtbereich (Schlafen, Bad), Gäste und Technik. Kein Schlafzimmer als Durchgangsraum. | Ruhe und Privatsphäre. |
 | P17 | **Kurze Alltagswege:** Carport → Küche/Vorrat, Waschmaschine → Wäscheleine, Eingang → Gäste-WC. | Einkäufe und Wäsche ohne Umweg. |
+| P23 | **Kein Schlafzimmer direkt vom Wohnzimmer aus.** Dazwischen liegt ein Flur oder eine Diele. Wohnen in die Mitte oder auf eine Seite, Schlafen auf die andere. | Ergänzt P16: weniger Lärm und kein Einblick vom Sofa ins Schlafzimmer. |
+| P24 | **Zweites Bad für Gäste erreichbar**, ohne durch den Schlafbereich zu gehen. Ideal nahe Terrasse und, falls vorhanden, Pool. | Privatsphäre, kurze Wege bei Besuch. |
+| P25 | **Flure kurz halten:** höchstens etwa 8–10 % der Fläche. | Flure kosten Geld und lassen sich nicht bewohnen. |
+| P26 | **Möbel von Anfang an einzeichnen:** Bett 1,80 m und 2,50–3,00 m Schrank im Hauptschlafzimmer, Esstisch für 6 Personen. | Zeigt früh, ob ein Raum wirklich groß genug ist. |
+| P27 | **Stufenlos und robust:** keine Schwellen (auch nicht zu Dusche und Terrasse), Böden aus Feinsteinzeug. | Ergänzt P12 und P14: sicher im Alter (G16), pflegeleicht und unempfindlich gegen Feuchtigkeit. |
 
 ## 4. Baukosten und Statik
 
@@ -63,7 +70,7 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | P9 West als Puffer | ✅ | **Geändert:** HWR liegt jetzt im Westen. Westfenster gibt es nur noch im Wohnraum und im Hauptschlafzimmer, beide kleiner als die Nordfenster. |
 | P10 Querlüftung | ✅ | Wohnen, Küche, Schlafzimmer haben Fenster auf zwei Seiten. Galerie über Balkontür und Treppenhaus. |
 | P11 Dach | ⚠️ | Walmdach mit Überstand ist geplant. Farbe und Dämmung sind noch offen. |
-| P12 Flure 1,20 m | ✅ | **Geändert:** Flur zum Gästebad von 1,00 auf 1,20 m verbreitert. |
+| P12 Flure 1,20 m, Türen 0,90 m | ✅ | Flur zum Gästebad von 1,00 auf 1,20 m verbreitert. **Geändert am 27.12.2026:** Türen zu Gästebad, Hauptbad, Ankleide und Schlafzimmer 2 auf 0,90 m verbreitert. Für die Ankleidetür ist die Wand zwischen Hauptschlafzimmer und Galerie 15 cm nach Osten gerückt. |
 | P13 Küche 1,20 m | ✅ | **Geändert:** Kochinsel 10 cm verschoben, Gang jetzt 1,20 m. |
 | P14 Bad barrierefrei | ⚠️ | Das Gästebad (8 m²) hat eine bodengleiche Dusche. Für volle 1,50 × 1,50 m ist es knapp. Bei Bedarf später den Waschtisch unterfahrbar machen. |
 | P15 Treppe | ✅ | U-Treppe 2,2 × 3,3 m mit Podest: 2 × 9 Steigungen à ca. 17 cm, Läufe je ca. 1 m breit. |
@@ -72,14 +79,22 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | P18 Wände übereinander | ⚠️ | Die Wände zwischen Bad und Ankleide und zwischen Ankleide und Flur stehen auf EG-Wänden. Die OG-Wand Schlafzimmer–Bad liegt 0,7 m neben der EG-Wand, die Wand Schlafzimmer–Galerie steht über dem offenen Wohnraum. Beides braucht einen Unterzug. Das ist üblich, kostet aber etwas mehr. |
 | P19 Kubatur | ✅ | Zwei Rechtecke, zwei Walmdächer. |
 | P20 Standardmaße | ⚠️ | In der Ausführungsplanung auf lokale Fenstermaße abstimmen. |
+| P21 Klimageräte | ⚠️ | Vorgesehen (G11), Positionen der Geräte sind noch nicht eingezeichnet. |
+| P22 Fliegengitter | ⚠️ | Bei der Ausführungsplanung vorsehen. |
+| P23 Schlafzimmer nicht am Wohnzimmer | ✅ | Schlafzimmer 2 geht von der Diele ab, das Hauptschlafzimmer im OG vom Treppenflur. Dieser ist allerdings zur Galerie mit Sofa offen. |
+| P24 Gästebad erreichbar | ✅ | Zugang über Flur und Diele, nicht durch ein Schlafzimmer. Zur Veranda geht es durch den Wohnraum. Der Quincho hat ein eigenes WC. |
+| P25 Flure höchstens 8–10 % | ⚠️ | Rund 25 m² ohne Treppe, das sind knapp 11 %. Leicht darüber, vor allem wegen des großen Treppenflurs im OG. |
+| P26 Möbel | ✅ | Bett 1,80 m, Schränke in der Ankleide zusammen 5,90 m, Esstisch für 8. |
+| P27 Stufenlos | ⚠️ | EG ohne Stufen, Dusche bodengleich. Schwellen an den Glastüren und den Bodenbelag in der Ausführungsplanung festlegen. |
 
 ### Andere Gebäude
 
 | Gebäude | Prüfung |
 |---|---|
-| Quincho | ✅ P3: Küchenzeile und Gäste-WC teilen eine Wand. |
-| Gästehaus | ✅ Ein einziger Nassraum, eingeschossig. ✅ P9: Bad an der Ostseite, Fenster überwiegend Nord und Süd. |
-| Miethaus Nr. 10 (Vorlage für 4 und 6) | ✅ P3: Bad und HWR teilen eine Wand, die Küche liegt an derselben Außenwand. ✅ P6: eingeschossig. |
+| Quincho | ✅ P3: Küchenzeile und Gäste-WC teilen eine Wand. ✅ P12: Tür zum Gäste-WC 0,90 m. |
+| Gästehaus | ✅ Ein einziger Nassraum, eingeschossig. ✅ P9: Bad an der Ostseite, Fenster überwiegend Nord und Süd. ✅ P12: Badtür 0,90 m. |
+| Miethaus (Nr. 4, 6 und 10) | ✅ P3: HWR und beide Bäder nebeneinander, mit gemeinsamen Installationswänden. ✅ P6: eingeschossig. ✅ P12: Flur 1,20 m, Türen 0,90 m. ✅ P14: 1,50 × 1,50 m frei im Hauptbad. ✅ P23: beide Schlafzimmer am Flur. ✅ P24: Gästebad über den Flur erreichbar. ✅ P25: Flur 6 %. ✅ P26: Bett 1,80 m, Schrank 2,85 m, Esstisch für 6. ⚠️ P8: Auf Nr. 10 zeigt die Veranda nach Osten statt nach Norden, bewusst wegen der Aussicht. ⚠️ P9: Auf Nr. 4 und 6 liegt das Nebenschlafzimmer im Westen und braucht Schatten durch Bäume. |
+| Alle Gebäude | ⚠️ P21, P22, P27: Klimageräte, Fliegengitter, schwellenlose Türen und Feinsteinzeug in der Ausführungsplanung festlegen. |
 
 ## Quellen
 
