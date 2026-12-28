@@ -1,6 +1,6 @@
 # Planungsregeln für die Häuser
 
-Stand 27.12.2026. Diese Faustregeln gelten für alle Häuser (Nr. 21, 10, 4, 6, 5, 11). Die Grundrisse in [entwurf/grundrisse.html](entwurf/grundrisse.html) werden daran geprüft. Die Nummern stehen in den Plan-Notizen. P1 bis P20 stammen aus der Recherche (siehe Quellen). P21 bis P27 hat Christian am 27.12.2026 ergänzt, sie sind eine fachliche Einschätzung ohne eigene Quelle.
+Stand 28.12.2026. Diese Faustregeln gelten für alle Häuser (Nr. 21, 10, 4, 6, 5, 11). Die Grundrisse in [entwurf/grundrisse.html](entwurf/grundrisse.html) werden daran geprüft. Die Nummern stehen in den Plan-Notizen. P1 bis P20 stammen aus der Recherche (siehe Quellen). P21 bis P27 hat Christian am 27.12.2026 ergänzt, sie sind eine fachliche Einschätzung ohne eigene Quelle. P28 bis P30 stammen aus der Video-Auswertung vom 28.12.2026.
 
 Das sind keine Gesetze. Es sind bewährte Regeln, die Kosten sparen und spätere Probleme vermeiden. Verbindliche Vorgaben macht später der Architekt in Paraguay: Statik, Normen der Gemeinde und die Regeln von TEKOA.
 
@@ -53,7 +53,15 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | P19 | **Einfache Kubatur:** Rechteckiger Grundriss, wenige Vor- und Rücksprünge, einfaches Dach. | Jede Ecke und jede Kehle kostet Geld und ist eine mögliche Undichtigkeit. |
 | P20 | **Gleiche Achsmaße und Standard-Fenstergrößen.** | Weniger Sonderanfertigungen, schneller gebaut. |
 
-## 5. Prüfung des Entwurfs
+## 5. Pläne und Baustelle
+
+| Nr. | Regel | Warum |
+|---|---|---|
+| P28 | **Straße, Norden und Terrasse groß auf jeden Bauplan** schreiben. | Terrassen liegen in Paraguay meist zur Straße. Im Video hielt der Bauleiter den Plan verkehrt herum. |
+| P29 | **Türen und Sanitärobjekte vor Baubeginn mit dem Bauleiter prüfen** (G42b). | Sonst schließt eine Tür nicht, weil das WC im Weg ist. |
+| P30 | **Leitungen nur senkrecht und waagerecht**, vor dem Verputzen fotografieren (G19c). | Später ist klar, wo man bohren darf. |
+
+## 6. Prüfung des Entwurfs
 
 ### Haupthaus Nr. 21
 
@@ -95,6 +103,7 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | Gästehaus | ✅ Ein einziger Nassraum, eingeschossig. ✅ P9: Bad an der Ostseite, Fenster überwiegend Nord und Süd. ✅ P12: Badtür 0,90 m. |
 | Miethaus (Nr. 4, 6 und 10) | ✅ P3: HWR und beide Bäder nebeneinander, mit gemeinsamen Installationswänden. ✅ P6: eingeschossig. ✅ P12: Flur 1,20 m, Türen 0,90 m. ✅ P14: 1,50 × 1,50 m frei im Hauptbad. ✅ P23: beide Schlafzimmer am Flur. ✅ P24: Gästebad über den Flur erreichbar. ✅ P25: Flur 6 %. ✅ P26: Bett 1,80 m, Schrank 2,85 m, Esstisch für 6. ⚠️ P8: Auf Nr. 10 zeigt die Veranda nach Osten statt nach Norden, bewusst wegen der Aussicht. ⚠️ P9: Auf Nr. 4 und 6 liegt das Nebenschlafzimmer im Westen und braucht Schatten durch Bäume. |
 | Alle Gebäude | ⚠️ P21, P22, P27: Klimageräte, Fliegengitter, schwellenlose Türen und Feinsteinzeug in der Ausführungsplanung festlegen. |
+| Alle Gebäude | ⚠️ P28: Nordpfeil ist in den Grundrissen vorhanden, die Straße fehlt noch. ⚠️ P29, P30: vor Baubeginn und auf der Baustelle umsetzen. |
 
 ## Quellen
 
@@ -107,3 +116,4 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 - [Infonegocios Paraguay: diseño bioclimático](https://infonegocios.com.py/infomicasa/calor-y-lluvias-cambian-la-arquitectura-diseno-bioclimatico-gana-valor-en-el-mercado-inmobiliario-paraguayo): Querlüftung, Orientierung, Aleros
 - [Bayern: Faltblatt barrierefreies Wohnen (DIN 18040-2)](https://www.agsv.bayern.de/wp-content/uploads/2018/07/obb_faltblatt_barrierefr_wohnen.pdf): Flur 1,20 m, Türen 0,80/0,90 m, 1,20 m vor Küchen
 - [Baunetz Wissen: Steigungsverhältnis](https://www.baunetzwissen.de/treppen/fachwissen/planungsgrundlagen/steigungsverhaeltnis-167510) (DIN 18065)
+- [Gringo on Tour: Unsere Erfahrungen beim Hausbau in Paraguay](https://www.youtube.com/watch?v=2Uad0M8XSCY): Grundlage für P28 bis P30

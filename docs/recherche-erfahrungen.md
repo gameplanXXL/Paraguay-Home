@@ -1,6 +1,6 @@
 # Recherche: Erfahrungen beim Hausbau in Paraguay
 
-Stand: 21.12.2026 · Ziel: Ideen für Anforderungen sammeln, an die wir noch nicht gedacht haben.
+Stand: 28.12.2026 · Ziel: Ideen für Anforderungen sammeln, an die wir noch nicht gedacht haben.
 
 Die Quellen sind überwiegend Foren, Erfahrungsberichte, paraguayische Zeitungen und Herstellerseiten. Für Paraguay gibt es kaum systematische Berichte. Die Punkte sind deshalb als **Hinweise** zu verstehen und müssen später mit Architekt und Handwerkern vor Ort geprüft werden.
 
@@ -76,3 +76,26 @@ Die Ideen sind in [anforderungen.md](anforderungen.md) als **„Vorschlag Recher
 | Bäume | Abstand großer Bäume zu Haus, Carport und Stromzuleitung. Zuleitung möglichst unterirdisch |
 | Ausbau | spätere Erweiterung von Anfang an mitplanen |
 | Dokumentation | Pläne der tatsächlich verlegten Leitungen (Wasser, Abwasser, Strom) vom Bauunternehmer verlangen |
+
+---
+
+## 4. Video-Auswertung: Gringo on Tour
+
+Quelle: [Unsere Erfahrungen beim Hausbau in Paraguay](https://www.youtube.com/watch?v=2Uad0M8XSCY), ausgewertet am 28.12.2026. Ein Paar hat ein Haus mit 65 m² auf einer Etage gebaut, in fünf Monaten und ohne Architekt. Es ist die Erfahrung eines einzelnen Bauherrenpaars. Der Text stammt aus einer automatischen Spracherkennung der englischen Tonspur, Details können ungenau sein.
+
+| Stelle | Erfahrung | Übernommen als |
+|---|---|---|
+| 2:02 | Bodenplatte 10 cm, viele bauen ohne oder mit 7 cm. Zweischalige Ziegelwand mit Luftschicht | G14a |
+| 6:29 | WC und Waschbecken getauscht, weil die Tür nicht zuging | G42b, P29 |
+| 7:15 | Gefälle im hohen Gras nicht erkannt, Sockel vorn 0,60 m und hinten 1,60 m hoch | G19d |
+| 8:14 | Wasserkocher, Boiler und Föhn ziehen je rund 10 A, 20–30 A wären zu knapp | G4a |
+| 9:11 | Schutzgerät gegen Über- und Unterspannung zeigt den Verbrauch an | G4b |
+| 10:12 | Elektriker schlitzte schräg, während zwei Stunden niemand da war | G19c, G42a, P30 |
+| 13:31 | Bauleiter hielt den Plan verkehrt herum | P28 |
+| 14:50 | Waschmaschine heizt nicht selbst, Warmwasserleitung nachgerüstet | G5 |
+
+**Bestätigt:** einfache Form, einfaches Dach, kein Flachdach (P19). Bekannte des Paars hatten mit Flachdächern Lecks und Schimmel.
+
+**Nicht übernommen:** Bauen ohne Architekt (das Paar rät bei zwei Geschossen selbst zum Architekten), Ziegeldach ohne weitere Prüfung (speichert Hitze, siehe Abschnitt 1) und die Baukosten von rund 500 € pro m² als Budget für größere, hochwertige Häuser.
+
+**Umgang mit Handwerkern:** freundlich und auf Augenhöhe korrigieren, Regentage im Zeitplan einrechnen.

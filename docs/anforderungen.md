@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 28.12.2026 · Version 0.16 (Entwurf zum Ausfüllen)
+Stand: 28.12.2026 · Version 0.17 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -100,6 +100,9 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G3 | Abwasser über Klärgrube (*cámara séptica*) und Versickerung | M | Dreikammer-Klärgrube ist Pflicht (Gemeinschaftsordnung) |
 | G3a | **Toilettenpapier darf ins WC**: Abflussrohre der WCs und Hauptleitung bis zur Klärgrube mit **Durchmesser wie in Deutschland (DN 100 / 110 mm)**, ausreichend Gefälle, Klärgrube ausreichend groß | M | In vielen südlichen Ländern ist das zu knapp ausgelegt, und das Papier kommt in den Eimer. Gilt für alle Häuser, auch die Mietobjekte |
 | G4 | Stromanschluss über ANDE | | Notstrom siehe R1 |
+| G4a | **Stromanschluss je Haus berechnen lassen**, bevor er beantragt wird: Miethaus **mindestens 40 A** (einphasig 8,8 kW bei 220 V). Für Nr. 21 Drehstrom prüfen | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Auf Nr. 21 laufen vier Gebäude mit Klimageräten |
+| G4b | **Schutzgerät gegen Über- und Unterspannung** mit Anzeige des Verbrauchs in jedem Sicherungskasten | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Ergänzt den Überspannungsschutz (R1a, R6) |
+| G5 | **Warm- und Kaltwasseranschluss an der Waschmaschine** in jedem Haus | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Manche Toplader heizen das Wasser nicht selbst |
 | G6 | Internet (Glasfaser oder Mobilfunk) | | Reserve siehe R3 |
 | G7 | Regenwasser sammeln für den Garten | | |
 | G8 | Gemeinsame Infrastruktur für alle drei Parteien (Brunnen, Tor, Weg) | | ❓ Kosten aufteilen? |
@@ -112,6 +115,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G11 | Klimaanlagen in den Schlafräumen | | |
 | G12 | Mückengitter an allen Fenstern und Türen | | Dengue |
 | G14 | Bauweise: Ziegel (landesüblich) oder andere | | |
+| G14a | **Durchgehende Bodenplatte** und **zweischalige Ziegelwand mit Luftschicht** | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Dort 10 cm Bodenplatte. Die Stärke legt der Statiker nach dem Bodengutachten fest |
 | G15 | Pflegeleichte, langlebige Materialien | M | |
 | G16 | Barrierearm bzw. ebenerdig, auch für später | | |
 | G17 | **Termitenschutz**: chemische Sperre unter der Bodenplatte, kein unbehandeltes Holz im Dachstuhl, jährliche Kontrolle | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md). Termiten befallen auch Neubauten |
@@ -119,6 +123,8 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G19 | **Hitzeschutz am Dach**: hinterlüftetes Dach (~40 cm Luftspalt) oder thermoakustische Paneele | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
 | G19a | Spätere **Erweiterung** des Hauses von Anfang an mitplanen | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
 | G19b | Pläne der **tatsächlich verlegten Leitungen** (Wasser, Abwasser, Strom) vom Bauunternehmer verlangen | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
+| G19c | **Leitungen in Wänden nur senkrecht und waagerecht** verlegen und **vor dem Verputzen fotografieren** | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Ergänzt G19b |
+| G19d | **Gelände vor dem Entwurf vermessen** (Höhen und Grenzen) und die **Sockelhöhe** festlegen | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Ein hoher Sockel bringt Stufen, geplant ist aber stufenlos (G16, P27). Der Sockel schützt auch vor Starkregen (R8) |
 
 ### 2.3 Sicherheit
 
@@ -158,6 +164,8 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G40 | Budget pro Haus | | ❓ |
 | G41 | Gewünschter Fertigstellungstermin | | ❓ |
 | G42 | Bauleitung vor Ort (Architekt bzw. Bauunternehmer) | | ❓ Wer überwacht, wenn niemand vor Ort ist? |
+| G42a | **Täglich eine Vertrauensperson auf der Baustelle**, die Arbeiten sofort prüft | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). ❓ Wer übernimmt das? |
+| G42b | **Pläne vor Baubeginn Raum für Raum mit dem Bauleiter durchgehen**, auch Türen, Sanitärobjekte und Anschlüsse | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour) |
 | G43 | Gemeinsamer Bauunternehmer für alle Häuser (spart Kosten) | | |
 
 ---
