@@ -103,7 +103,7 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | Gästehaus | ✅ Ein einziger Nassraum, eingeschossig. ✅ P9: Bad an der Ostseite, Fenster überwiegend Nord und Süd. ✅ P12: Badtür 0,90 m. |
 | Miethaus (Nr. 4, 6 und 10) | ✅ P3: HWR und beide Bäder nebeneinander, mit gemeinsamen Installationswänden. ✅ P6: eingeschossig. ✅ P12: Flur 1,20 m, Türen 0,90 m. ✅ P14: 1,50 × 1,50 m frei im Hauptbad. ✅ P23: beide Schlafzimmer am Flur. ✅ P24: Gästebad über den Flur erreichbar. ✅ P25: Flur 6 %. ✅ P26: Bett 1,80 m, Schrank 2,85 m, Esstisch für 6. ⚠️ P8: Auf Nr. 10 zeigt die Veranda nach Osten statt nach Norden, bewusst wegen der Aussicht. ⚠️ P9: Auf Nr. 4 und 6 liegt das Nebenschlafzimmer im Westen und braucht Schatten durch Bäume. |
 | Alle Gebäude | ⚠️ P21, P22, P27: Klimageräte, Fliegengitter, schwellenlose Türen und Feinsteinzeug in der Ausführungsplanung festlegen. |
-| Alle Gebäude | ⚠️ P28: Nordpfeil ist in den Grundrissen vorhanden, die Straße fehlt noch. ⚠️ P29, P30: vor Baubeginn und auf der Baustelle umsetzen. |
+| Alle Gebäude | ✅ P28: Straße, Norden und Terrasse stehen in allen Grundrissen, für das Miethaus mit einer Lageskizze je Grundstück. ⚠️ P29, P30: vor Baubeginn und auf der Baustelle umsetzen. |
 
 ## Quellen
 
