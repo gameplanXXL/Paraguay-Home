@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 27.12.2026 · Version 0.15 (Entwurf zum Ausfüllen)
+Stand: 28.12.2026 · Version 0.16 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -208,7 +208,7 @@ Ziel: ein Ort, an dem man sich mit Freunden trifft, grillt und spielt.
 | C25 | WC für Gäste | S | ❓ abgeleitet. Bei 20–30 Gästen nötig |
 | C26 | Rauchabzug für den Grill, auch bei geschlossenen Türen | S | abgeleitet |
 | C27 | Lage nicht direkt neben dem Schlafbereich (Lärm) | S | abgeleitet |
-| C28 | **Zentrale Lage** an der Ecke unten rechts von Nr. 21. Darf auch auf Nr. 10 oder auf der Grenze stehen | M | Entwurf 27.12.2026: ganz auf Nr. 21, 3 m vor der Grenze, damit Nr. 10 abtrennbar bleibt |
+| C28 | **Lage neben dem Haupthaus, beide mit freier Sicht** nach Norden | M | Geändert am 28.12.2026, vorher zentral an der Ecke unten rechts. Entwurf: 8 m Abstand, gleiche Vorderkante, überdacht verbunden. Lärm für Schlafzimmer 2 beachten (C27) |
 
 Hinweis: Fitnessraum und Treffpunkt könnten ein gemeinsames Gebäude mit gemeinsamem WC sein.
 
