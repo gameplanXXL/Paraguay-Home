@@ -27,6 +27,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 label.row{display:flex;align-items:center;gap:10px;min-height:34px;cursor:pointer}
 input[type=checkbox]{width:18px;height:18px;accent-color:var(--acc)}
 input[type=range]{width:100%;accent-color:var(--acc)}
+[hidden]{display:none!important}
 select{font:15px Inter,sans-serif;min-height:38px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--ink);padding:0 8px;width:100%}
 #sunTxt{font-size:13px;color:var(--mute)}
 ul.leg{list-style:none;margin:0;padding:0}
@@ -81,7 +82,7 @@ ul.leg span{display:block;color:var(--mute);font-size:13px}
   </div>
   <label class="row"><input type="checkbox" id="labels" checked> Beschriftungen</label>
   <label class="row"><input type="checkbox" id="abstand" checked> 3 m Grenzabstand</label>
-  <label class="row"><input type="checkbox" id="nr10" checked> Miethaus auf Nr. 10 (Variante A)</label>
+  <label class="row"><span style="white-space:nowrap">Nr. 10</span><select id="nr10"><option value="1">1 Miethaus (Entwurf)</option><option value="2">2 Miethäuser (Test)</option><option value="0">ohne Miethaus</option></select></label>
   <h2>Sonne und Schatten</h2>
   <select id="season" aria-label="Jahreszeit">
    <option value="355">21. Dezember (Sommer)</option>
@@ -271,6 +272,14 @@ const carLager=(id,name,pos,rot,mir,info)=>{const X=(x,w)=>mir?-x-w:x;
  build(p){box(p,X(-4.5,3),-3,3,6,0,2.6,C.wall2);box(p,X(-3.5,1),3.02,1,0.1,0.05,2.1,C.wood);box(p,-4.7,-3.2,9.4,6.4,2.6,0.2,C.slab);posts(p,[X(-1.5,6),-3,6,6],2.6,3);
   [[-0.9,0],[2.1,1]].forEach(([x,k])=>{box(p,X(x,1.8),-2.2,1.8,4.4,0.3,0.8,C.car[k]);box(p,X(x,1.8)+0.15,-1.5,1.5,2.6,1.1,0.6,C.car[k]);});}});};
 carLager('carport10','Lager + Carport Nr. 10',[58.9,65.9],0.118,false,`<p>Das Lager (3 × 6 m) steht direkt neben der Ecke mit dem Brunnen, rechts daneben der Carport für 2 Autos (6 × 6 m, G32). Die Zufahrt kommt von der Straße im Süden.</p><p>Das Lager hat zur Pumpe hin eine geschlossene Wand und schirmt so einen Teil des Geräuschs ab.</p>`);
+// Testvariante: zwei Miethäuser auf Nr. 10 mit gemeinsamem Carport für 4 Autos
+mietTyp('miet10a','Miethaus 10A',[45.5,48.5],TH,false,'Testvariante mit zwei Häusern auf Nr. 10. Haus 10A steht im Westen, die Veranda zeigt nach Norden in den Garten Richtung Nr. 21. Das Gästehaus von Nr. 21 steht rund 14 m davor und verdeckt einen Teil der Aussicht.');
+mietTyp('miet10b','Miethaus 10B',[67.75,51.75],-Math.PI/2+0.1,true,'Testvariante mit zwei Häusern auf Nr. 10. Haus 10B steht im Osten, die Veranda zeigt nach Osten zur inneren Straße. Zwischen beiden Häusern liegen rund 11 m, die Veranden schauen in verschiedene Richtungen.');
+building({id:'carport10z',name:'Carport Nr. 10 (4 Autos)',color:C.r.park,pos:[61.5,65.75],rot:0.118,lbl:[0,4.6,0],sub:'4 Autos · Lager 18 m²',
+ info:`<p>Testvariante: gemeinsamer Carport für beide Häuser, 11 × 6 m für 4 Autos. Links daneben liegt das Lager (3 × 6 m), geteilt in ein Abteil je Haus. Die Zufahrt kommt von der Straße im Süden.</p>`,
+ rooms:[['Lager 10A',-7.25,-3,3,3,0,'technik'],['Lager 10B',-7.25,0,3,3,0,'technik'],['Carport 4 Autos',-4.25,-3,11.5,6,0,'park']],
+ build(p){box(p,-7.25,-3,3,6,0,2.6,C.wall2);box(p,-7.45,-3.2,14.9,6.4,2.6,0.2,C.slab);posts(p,[-4.25,-3,11.5,6],2.6,3);
+  for(let i=0;i<4;i++){const x=-3.8+i*2.8,c=C.car[i%C.car.length];box(p,x,-2.2,1.8,4.4,0.3,0.8,c);box(p,x+0.15,-1.5,1.5,2.6,1.1,0.6,c);}}});
 building({id:'brunnen',name:'Brunnen + Pumpe',color:0x5f8fb0,pos:[45.5,66.7],rot:0.118,lbl:[0,4.2,0],sub:'Wasser für die Siedlung',
  info:`<p>In der ausgesparten Ecke im Südwesten von Nr. 10 liegt der Brunnen, der die Siedlung mit Wasser versorgt. Die Fläche gehört nicht zu Nr. 10.</p><p>Die Pumpe macht etwas Geräusch. Größe und Lage des Pumpenhauses sind hier nur angenommen.</p>`,
  rooms:[['Pumpe',-1.5,-1.5,3,3,0,'technik']],
@@ -289,14 +298,16 @@ for(const[id,name,pos,mir,h]of[['carport6a','Carport 6A',[-111.8,92.6],true,'6A'
  carLager(id,name,pos,Math.PI/2+TH,mir,`<p>Eigener Carport für Haus ${h}: 2 Autos (6 × 6 m) und ein Abstellraum (3 × 6 m) mit eigener Tür (M13a). Das Dach ist hagelfest (R11).</p><p>Beide Carports liegen nebeneinander am Wendehammer. Die Abstellräume liegen außen.</p>`);
 // Streifen von a nach b (Weg oder Hecke)
 const strip=(a,b,w,h,c)=>{const m=add(sc,new THREE.Mesh(new THREE.BoxGeometry(Math.hypot(b[0]-a[0],b[1]-a[1])+(h<0.1?w*0.6:0),h,w),M(c)));
- m.position.set((a[0]+b[0])/2,h/2,(a[1]+b[1])/2);m.rotation.y=-Math.atan2(b[1]-a[1],b[0]-a[0]);if(h<0.1)m.castShadow=false;};
+ m.position.set((a[0]+b[0])/2,h/2,(a[1]+b[1])/2);m.rotation.y=-Math.atan2(b[1]-a[1],b[0]-a[0]);if(h<0.1)m.castShadow=false;return m;};
 strip([-107.6,96.9],[-102.6,96.1],12,0.05,C.pave);                                        // Vorplatz am Wendehammer
 strip([-115.2,94.2],[-119.3,88.5],1.4,0.05,C.pave);strip([-119.3,88.5],[-120.3,76.6],1.4,0.05,C.pave);strip([-120.3,76.6],[-122.8,76.8],1.4,0.05,C.pave); // zu 6A
 strip([-106,102.6],[-105.4,112.3],1.4,0.05,C.pave);                                      // zu 6B
 strip([-115.2,98.3],[-139.5,102.6],0.9,1.7,0x4f7a3a);                                    // Hecke zwischen den Gärten, unter 1,80 m
 
-strip([60.74,68.7],[61.2,72.6],5.8,0.05,C.pave);                                         // Nr. 10: Zufahrt von Süden
-strip([63.4,64],[67.2,60.9],1.4,0.05,C.pave); // Nr. 10: Weg zur Veranda
+const V1=[strip([60.74,68.7],[61.2,72.6],5.8,0.05,C.pave),                                         // Nr. 10, ein Haus: Zufahrt von Süden
+ strip([63.4,64],[67.2,60.9],1.4,0.05,C.pave)]; // Weg zur Veranda
+const V2=[strip([64,69.6],[64.2,71.2],11.2,0.05,C.pave),                                    // Nr. 10, zwei Häuser: Zufahrt
+ strip([57.5,62.4],[57,55.5],1.4,0.05,C.pave),strip([57,55.5],[50.9,52.9],1.4,0.05,C.pave),strip([57,58.6],[62,57.6],1.4,0.05,C.pave)]; // Wege zu 10A und 10B
 
 strip([-38.9,95.8],[-39.4,91.6],5.8,0.05,C.pave);strip([-35.3,99.5],[-26.8,106.4],1.4,0.05,C.pave); // Nr. 4: Zufahrt und Weg
 
@@ -314,6 +325,7 @@ const tg=new THREE.Group();sc.add(tg);
 for(const[x,z,r,h,old]of TREES){
  const tr=add(tg,new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.32,h*0.55,8),M(C.trunk)));tr.position.set(x,h*0.275,z);
  const cr=add(tg,new THREE.Mesh(new THREE.IcosahedronGeometry(r,1),M(old?C.old:C.neu,{flatShading:true})));
+ if(x===73.5&&z===43.5)V1.push(tr,cr); // steht nur beim Entwurf mit einem Haus
  cr.scale.y=0.62;cr.position.set(x,h*0.55+r*0.45,z);
 }
 
@@ -367,13 +379,15 @@ function go(v,now){cur=v;TGT.set(...(v.startsWith('nr6')?[-120,0,99]:v==='nr4'?[
  document.querySelectorAll('#views button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));}
 $('views').onclick=e=>{const v=e.target.dataset?.v;if(v)go(v)};
 cam.position.set(...VIEWS.uebersicht[0]);ctl.target.set(...VIEWS.uebersicht[1]);
-function fromHash(e){const h=location.hash.slice(1),now=!e;if(VIEWS[h])go(h,now);const m={'grundriss-eg':'eg','grundriss-og':'og'}[h];if(m){mode=m;apply();go('oben',now);}}
+function fromHash(e){let h=location.hash.slice(1);const now=!e;if(h==='platz10-zwei'){$('nr10').value='2';apply();h='platz10';}if(VIEWS[h])go(h,now);const m={'grundriss-eg':'eg','grundriss-og':'og'}[h];if(m){mode=m;apply();go('oben',now);}}
 
 // ---------- Darstellung ----------
 let mode='aussen';
 function apply(){
- const n10=$('nr10').checked;
- for(const b of BLD){const on=!['miet','carport10'].includes(b.id)||n10;b.g.visible=on;b.ext.visible=mode==='aussen';b.eg.visible=mode==='eg';b.og.visible=mode==='og';}
+ const n10=$('nr10').value,var10={miet:'1',carport10:'1',miet10a:'2',miet10b:'2',carport10z:'2'};
+ for(const m of V1)m.visible=n10==='1';for(const m of V2)m.visible=n10==='2';
+ document.querySelectorAll('#leg li').forEach(l=>{const v=var10[BLD[+l.dataset.i].id];l.hidden=!!v&&v!==n10;});
+ for(const b of BLD){const on=!var10[b.id]||var10[b.id]===n10;b.g.visible=on;b.ext.visible=mode==='aussen';b.eg.visible=mode==='eg';b.og.visible=mode==='og';}
  tg.visible=mode==='aussen';
  for(const l of labels){const inPlan=BLD.some(b=>(l.parent===b.eg||l.parent===b.og));const isBld=BLD.some(b=>l.parent===b.g);
   l.visible=$('labels').checked&&(inPlan||mode==='aussen'||!isBld);}
@@ -387,6 +401,7 @@ addEventListener('hashchange',fromHash);fromHash();
 
 // ---------- Legende + Info ----------
 $('leg').innerHTML=BLD.map((b,i)=>`<li data-i="${i}"><i style="background:#${b.color.toString(16).padStart(6,'0')}"></i><div><b>${b.name}</b><span>${b.sub}</span></div></li>`).join('');
+apply();
 const showInfo=b=>{$('infoH').textContent=b.name;$('infoB').innerHTML=b.info;$('info').style.display='block';};
 $('leg').onclick=e=>{const li=e.target.closest('li');if(li)showInfo(BLD[+li.dataset.i])};
 $('infoX').onclick=()=>$('info').style.display='none';

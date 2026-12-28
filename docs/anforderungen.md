@@ -54,6 +54,7 @@ Koordinaten, Google-Maps-Links, Grenzdaten und Vertragskonditionen stehen in **[
 **Grundstück 10: noch nicht entschieden, zwei Möglichkeiten**
 
 - **Variante A – eigenes Mietobjekt:** Haus auf Nr. 10, wird vermietet und gehört dann zu Teil 6.
+- **Test 28.12.2026, zwei Miethäuser auf Nr. 10:** passt mit gemeinsamem Carport für 4 Autos und Lager, ohne vorhandene Bäume zu fällen. Rund 11 m zwischen den Häusern, 29 % der Fläche überdacht statt 15 % bei einem Haus. Noch nicht entschieden, im 3D-Modell umschaltbar.
 - **Bevorzugt: Variante A**, falls alles darauf passt. Wird es zu eng, dann Variante B.
 - **Variante B – Zusammenlegung mit 21:** 21 und 10 haben eine gemeinsame Grenze von 40 m. Zusammen ergeben sie **3.783 m²** mit zwei Seiten an der Straße. Dann könnten Fitnessraum und Treffpunkt (siehe C10–C25) auf der Fläche von Nr. 10 stehen. Gäste und andere Nutzer hätten einen eigenen Zugang von der Straße und müssten nicht durch den privaten Bereich am Wohnhaus.
 - **Auch bei Variante B soll Nr. 10 später abtrennbar bleiben**, damit es bei einem Verkauf eine eigene Einheit werden kann. Dafür muss geplant werden:
