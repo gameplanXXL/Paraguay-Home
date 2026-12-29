@@ -85,7 +85,7 @@ Quelle: [Unsere Erfahrungen beim Hausbau in Paraguay](https://www.youtube.com/wa
 
 | Stelle | Erfahrung | Übernommen als |
 |---|---|---|
-| 2:02 | Bodenplatte 10 cm, viele bauen ohne oder mit 7 cm. Zweischalige Ziegelwand mit Luftschicht | G14a |
+| 2:02 | Bodenplatte 10 cm, viele bauen ohne oder mit 7 cm. Zweischalige Ziegelwand mit Luftschicht | G14a, Stärke ersetzt durch B6 |
 | 6:29 | WC und Waschbecken getauscht, weil die Tür nicht zuging | G42b, P29 |
 | 7:15 | Gefälle im hohen Gras nicht erkannt, Sockel vorn 0,60 m und hinten 1,60 m hoch | G19d |
 | 8:14 | Wasserkocher, Boiler und Föhn ziehen je rund 10 A, 20–30 A wären zu knapp | G4a |

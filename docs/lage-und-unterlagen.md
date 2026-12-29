@@ -72,6 +72,8 @@ Die Kantenlängen wurden von der Karte abgelesen und sind teils unsicher (~). Di
 
 **Lage im Barrio:** Nr. 21 liegt in der ersten Reihe und hat freien Blick nach Norden über Fracción B. Nr. 10 liegt direkt südlich von 21 (gemeinsame Grenze 40 m). Nr. 4, 5 und 6 liegen in der Südwest-Ecke am Wendehammer. Nr. 11 liegt östlich von 10, auf der anderen Seite der inneren Straße.
 
+**Gelände:** Christians Grundstücke liegen etwas höher. Am tiefsten liegt die freie Fläche ohne Nummer im Nordosten (3.412 m² laut Karte). Angabe von Christian, 29.12.2026, noch ohne Höhenmessung.
+
 ### Konditionen laut Reservierungsvertrag
 
 | Nr. | Preis pro m² | voraussichtlicher Kaufpreis | Anzahlungsbeleg im Ordner |
@@ -122,4 +124,4 @@ Was diese Regeln für unsere Anforderungen bedeuten, steht in [anforderungen.md]
 3. Liegen die Zahlungsbelege für Nr. 5 und Nr. 6 woanders, oder stehen die Zahlungen noch aus?
 4. Wie hoch ist die Gemeinschaftsgebühr?
 5. Wo genau steht der Tiefbrunnen, und hat er Notstrom?
-6. Wie ist das Gelände geneigt? Gibt es Höhenangaben?
+6. Wie stark ist das Gelände geneigt (tiefster Punkt im Nordosten)? Gibt es Höhenangaben?

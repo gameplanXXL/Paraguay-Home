@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 28.12.2026 · Version 0.17 (Entwurf zum Ausfüllen)
+Stand: 29.12.2026 · Version 0.18 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -115,7 +115,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G11 | Klimaanlagen in den Schlafräumen | | |
 | G12 | Mückengitter an allen Fenstern und Türen | | Dengue |
 | G14 | Bauweise: Ziegel (landesüblich) oder andere | | |
-| G14a | **Durchgehende Bodenplatte** und **zweischalige Ziegelwand mit Luftschicht** | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Dort 10 cm Bodenplatte. Die Stärke legt der Statiker nach dem Bodengutachten fest |
+| G14a | **Durchgehende Bodenplatte** und **zweischalige Ziegelwand mit Luftschicht** | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Bodenplatte tragend, Planungswert 15–20 cm statt der 10 cm im Video (B6). Gründungsart und Stärke legt der Bauingenieur nach dem Bodengutachten fest (B1–B5) |
 | G15 | Pflegeleichte, langlebige Materialien | M | |
 | G16 | Barrierearm bzw. ebenerdig, auch für später | | |
 | G17 | **Termitenschutz**: chemische Sperre unter der Bodenplatte, kein unbehandeltes Holz im Dachstuhl, jährliche Kontrolle | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md). Termiten befallen auch Neubauten |
@@ -124,7 +124,7 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G19a | Spätere **Erweiterung** des Hauses von Anfang an mitplanen | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
 | G19b | Pläne der **tatsächlich verlegten Leitungen** (Wasser, Abwasser, Strom) vom Bauunternehmer verlangen | | Vorschlag Recherche, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md) |
 | G19c | **Leitungen in Wänden nur senkrecht und waagerecht** verlegen und **vor dem Verputzen fotografieren** | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Ergänzt G19b |
-| G19d | **Gelände vor dem Entwurf vermessen** (Höhen und Grenzen) und die **Sockelhöhe** festlegen | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Ein hoher Sockel bringt Stufen, geplant ist aber stufenlos (G16, P27). Der Sockel schützt auch vor Starkregen (R8) |
+| G19d | **Gelände vor dem Entwurf vermessen** (Höhen und Grenzen) und die **Sockelhöhe** festlegen | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). Ein hoher Sockel bringt Stufen, geplant ist aber stufenlos (G16, P27). Der Sockel schützt auch vor Starkregen (R8). Richtwert 20–30 cm (B14) |
 
 ### 2.3 Sicherheit
 
@@ -167,6 +167,32 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 | G42a | **Täglich eine Vertrauensperson auf der Baustelle**, die Arbeiten sofort prüft | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour). ❓ Wer übernimmt das? |
 | G42b | **Pläne vor Baubeginn Raum für Raum mit dem Bauleiter durchgehen**, auch Türen, Sanitärobjekte und Anschlüsse | M | Video-Auswertung, siehe [recherche-erfahrungen.md](recherche-erfahrungen.md#4-video-auswertung-gringo-on-tour) |
 | G43 | Gemeinsamer Bauunternehmer für alle Häuser (spart Kosten) | | |
+
+### 2.6 Boden und Gründung
+
+Grundlage: [Leitfaden Bodenplatte und Gründung](leitfaden-gruendung.md), übernommen am 29.12.2026. Gilt für alle Häuser. **Erst der Boden, dann die Dicke:** Auch eine dicke Platte reißt auf schlecht verdichtetem oder quellendem Boden.
+
+**Gelände (Angabe Christian, 29.12.2026):** Christians Grundstücke liegen etwas höher. Am tiefsten liegt die freie Fläche ohne Nummer im Nordosten (3.412 m² laut Karte). Das spricht laut Leitfaden eher für sandigen Boden über Sandstein und gegen stehendes Wasser. Zu prüfen sind dann vor allem **Erosion und ungleiche Setzung** zwischen Fels und Aufschüttung. Höhenangaben fehlen noch, Vermessung (G19d) und Bohrungen (B1) bleiben nötig.
+
+| # | Anforderung | Prio | Bemerkung |
+|---|---|---|---|
+| B1 | **Bodengutachten je Grundstück**, bevor Gründung und Statik geplant werden: 2–3 Bohrungen (*sondeos SPT*) unter jedem geplanten Wohnhaus, bei Hang oben und unten. Tiefe legt der Gutachter fest, Ausgangspunkt 5–6 m oder bis auf Fels | M | So früh wie möglich, der Leitfaden rät: vor dem Kauf. Die Hausstandorte stehen im 3D-Modell. ❓ Reicht für die Nebengebäude auf Nr. 21 je eine Bohrung? |
+| B2 | **Inhalt des Gutachtens:** Bodenschichten, Grundwasserstand, zulässige Bodenpressung, erwartete Setzung, bei Ton Plastizität und Quellverhalten, konkrete Empfehlung zu Gründungsart und Tiefe, Unterschrift eines registrierten Fachmanns | M |  |
+| B3 | **Grundstücke selbst ansehen**, am besten nach Starkregen: stehendes Wasser am Folgetag, Erosionsrinnen, Aufschüttungen, Felsen, breite Trockenrisse, Risse an Nachbarhäusern, Gefälle unter dem Haus | M | Checkliste und Handtest im Leitfaden, Abschnitt 4. Ergänzt G19d |
+| B4 | **Gründungsart nach Gutachten.** Eingeschossig auf festem, gleichmäßigem Boden: tragende Platte (*platea*). Hang oder zwei Geschosse: zuerst Einzelfundamente mit Balken (*zapatas* mit *vigas de fundación*) prüfen | M | Eingeschossig sind Miethaus, Gästehaus, Fitnessraum und Quincho. **Das Haupthaus auf Nr. 21 hat zwei Geschosse**, dort also zuerst Einzelfundamente prüfen |
+| B5 | **Statik und Gründungsplan mit Unterschrift** eines Bauingenieurs. Er legt Dicke, Beton und Stahl fest, nicht der Bautrupp | M |  |
+| B6 | **Planungswert tragende Platte: 15–20 cm mit verstärkten Rändern**, bis die Statik vorliegt | M | Annahme aus dem Leitfaden für eingeschossige Massivhäuser. Ersetzt die 10 cm aus dem Video (G14a): 10 cm sind der Mindestwert für den *contrapiso*, der keine Wände trägt |
+| B7 | **Schwieriger Boden:** quellender Ton nur mit Sondergründung oder Bodenaustausch. Aufschüttung ohne Verdichtungsnachweis entfernen oder bis auf gewachsenen Boden gründen. Wo regelmäßig Wasser steht oder es überschwemmt, nicht bauen | M | Laut Leitfaden am Hang eher Sand über Sandstein, in der Senke eher Schluff und Ton |
+| B8 | **Untergrund:** Humus und Wurzeln ganz entfernen, in Schichten von etwa 20 cm maschinell verdichten, Verdichtung prüfen (*ensayo de densidad*), darauf etwa 15 cm Schotter oder Kies | M | Wurzeln der Bestandsbäume nahe am Haus vorher mit dem Ingenieur klären |
+| B9 | **Leitungen, Leerrohre und Rohrdurchführungen vor dem Betonieren** verlegen, Gefälle und Dichtheit prüfen, mit Maßband fotografieren | M | Ergänzt G19c, G3a (DN 100/110) und P31. Termitenschutz (G17) ebenfalls vor dem Betonieren |
+| B10 | **Folie unter der Platte**, mindestens 200 Mikron, Stöße überlappt und verklebt, Rohre abgedichtet | M | Ergänzt G18 |
+| B11 | **Stahl auf Abstandhaltern**, nie direkt auf Erde oder Folie. **Abnahme durch den Ingenieur vor dem Betonieren** | M |  |
+| B12 | **Beton in einem Zug** einbauen und rütteln, bei Hitze früh am Morgen. Lieferschein und Probekörper, **kein Wasser nachträglich zugeben** | M |  |
+| B13 | **Nachbehandlung:** sofort abdecken und mindestens 7 Tage feucht halten, täglich prüfen. Weiterbau erst nach schriftlicher Freigabe der Bauleitung | M | ❓ Vorher festlegen, wer dafür zuständig ist (G42a) |
+| B14 | **Oberkante der Platte etwa 20–30 cm über dem Gelände**, Gefälle vom Haus weg, Dachwasser ableiten, Test beim ersten Starkregen | M | Widerspricht zunächst „stufenlos“ (G16, P27). Lösung: Zugang und Terrasse sanft anrampen, siehe P32. Ergänzt R8 und G19d |
+| B15 | **Unabhängige Bauleitung** (*dirección técnica*), die nicht zur Baufirma gehört | M | Ergänzt G42 |
+| B16 | **Angebot der Baufirma nennt:** Gründungsart, Mengen für Aushub, Beton und Stahl, Plattendicke, Betonfestigkeit, Stahldurchmesser und -abstand, Folie, Randverstärkung, Entwässerung, Auffüllung und Verdichtung, Regelung für Mehrkosten bei unerwartetem Boden. Zahlung nach Abnahme von Untergrund, Stahl und fertigem Beton | M | Angebote erst nach Gutachten und Statik vergleichen, alle mit gleicher Gründung. Fragen auf Spanisch im Leitfaden, Abschnitt 5 |
+| B17 | **Baustopp**, wenn Stahl auf Erde oder Folie liegt, der Untergrund nass, weich oder frisch aufgefüllt ist, ohne schriftliche Freigabe vom Plan abgewichen wird, Wasser in den Beton kommt, niemand für die Nachbehandlung zuständig ist oder Leitungen nachträglich eingestemmt werden | M | Liste der Vertrauensperson auf der Baustelle geben (G42a) |
 
 ---
 
@@ -302,7 +328,7 @@ Wird über den [Fragebogen](fragebogen-andrea-johann.md) erfasst.
 
 1. Grundstück 10: als eigenes Mietobjekt nutzen oder mit 21 zusammenlegen?
 1a. Wie werden Wohnhaus, Gästehaus, Fitnessraum und Quincho auf Nr. 21 und Nr. 10 verteilt? Bevorzugt wird Nr. 10 als eigenständiges Haus. Nr. 10 soll in jedem Fall abtrennbar bleiben.
-2. Wie ist das Gelände geneigt? Welche Auflagen bringt die Reserva del Lago Ypacaraí mit sich?
+2. Wie stark ist das Gelände geneigt? Christians Grundstücke liegen etwas höher, am tiefsten liegt die freie Fläche im Nordosten. Gibt es bei TEKOA Höhenlinien, Bodengutachten oder Angaben zu Aufschüttungen und Überschwemmungen (B1–B7)? Welche Auflagen bringt die Reserva del Lago Ypacaraí mit sich?
 3. Welche Erschließung gibt es schon (Wasser, Strom, Straße)?
 4. Welche Bauvorschriften gelten in der Gemeinde?
 5. Welches Budget und welchen Zeitplan haben die einzelnen Beteiligten?

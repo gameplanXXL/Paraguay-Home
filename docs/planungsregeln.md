@@ -60,6 +60,8 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | P28 | **Straße, Norden und Terrasse groß auf jeden Bauplan** schreiben. | Terrassen liegen in Paraguay meist zur Straße. Im Video hielt der Bauleiter den Plan verkehrt herum. |
 | P29 | **Türen und Sanitärobjekte vor Baubeginn mit dem Bauleiter prüfen** (G42b). | Sonst schließt eine Tür nicht, weil das WC im Weg ist. |
 | P30 | **Leitungen nur senkrecht und waagerecht**, vor dem Verputzen fotografieren (G19c). | Später ist klar, wo man bohren darf. |
+| P31 | **Lage aller WCs, Duschen und Abflüsse vor dem Betonieren endgültig festlegen** (B9). | Die Rohre liegen unter oder in der Platte. Späteres Aufstemmen schwächt sie. |
+| P32 | **Platte 20–30 cm über dem Gelände, Zugang trotzdem stufenlos** (B14): Wege und Terrasse sanft anrampen, höchstens 6 % Steigung, mit Gefälle vom Haus weg. | Schützt vor Starkregen und bleibt barrierearm (P27). 30 cm Höhe brauchen 5 m Rampe. |
 
 ## 6. Prüfung des Entwurfs
 
@@ -103,7 +105,7 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | Gästehaus | ✅ Ein einziger Nassraum, eingeschossig. ✅ P9: Bad an der Ostseite, Fenster überwiegend Nord und Süd. ✅ P12: Badtür 0,90 m. |
 | Miethaus (Nr. 4, 6 und 10) | ✅ P3: HWR und beide Bäder nebeneinander, mit gemeinsamen Installationswänden. ✅ P6: eingeschossig. ✅ P12: Flur 1,20 m, Türen 0,90 m. ✅ P14: 1,50 × 1,50 m frei im Hauptbad. ✅ P23: beide Schlafzimmer am Flur. ✅ P24: Gästebad über den Flur erreichbar. ✅ P25: Flur 6 %. ✅ P26: Bett 1,80 m, Schrank 2,85 m, Esstisch für 6. ⚠️ P8: Auf Nr. 10 zeigt die Veranda nach Osten statt nach Norden, bewusst wegen der Aussicht. ⚠️ P9: Auf Nr. 4 und 6 liegt das Nebenschlafzimmer im Westen und braucht Schatten durch Bäume. |
 | Alle Gebäude | ⚠️ P21, P22, P27: Klimageräte, Fliegengitter, schwellenlose Türen und Feinsteinzeug in der Ausführungsplanung festlegen. |
-| Alle Gebäude | ✅ P28: Straße, Norden und Terrasse stehen in allen Grundrissen, für das Miethaus mit einer Lageskizze je Grundstück. ⚠️ P29, P30: vor Baubeginn und auf der Baustelle umsetzen. |
+| Alle Gebäude | ✅ P28: Straße, Norden und Terrasse stehen in allen Grundrissen, für das Miethaus mit einer Lageskizze je Grundstück. ⚠️ P29, P30, P31: vor Baubeginn und auf der Baustelle umsetzen. ⚠️ P32: Rampen sind im 3D-Modell noch nicht dargestellt, erst nach der Geländevermessung planen (G19d). |
 
 ## Quellen
 
@@ -117,3 +119,4 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 - [Bayern: Faltblatt barrierefreies Wohnen (DIN 18040-2)](https://www.agsv.bayern.de/wp-content/uploads/2018/07/obb_faltblatt_barrierefr_wohnen.pdf): Flur 1,20 m, Türen 0,80/0,90 m, 1,20 m vor Küchen
 - [Baunetz Wissen: Steigungsverhältnis](https://www.baunetzwissen.de/treppen/fachwissen/planungsgrundlagen/steigungsverhaeltnis-167510) (DIN 18065)
 - [Gringo on Tour: Unsere Erfahrungen beim Hausbau in Paraguay](https://www.youtube.com/watch?v=2Uad0M8XSCY): Grundlage für P28 bis P30
+- [Leitfaden Bodenplatte und Gründung](leitfaden-gruendung.md): Grundlage für P31 und P32 (die 6 % Steigung sind der übliche Wert für barrierefreie Rampen nach DIN 18040)
