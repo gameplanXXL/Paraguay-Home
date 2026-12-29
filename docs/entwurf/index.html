@@ -58,7 +58,7 @@ ul.leg span{display:block;color:var(--mute);font-size:13px}
  <header>
   <button id="tog" aria-expanded="true">Menü</button>
   <h1>Entwurf Nr. 21, 10, 6 und 4</h1>
-  <p>Erster Massenentwurf, Stand 28.12.2026. Maße aus der Grundstückskarte, also ±2–3 m genau.</p>
+  <p>Erster Massenentwurf, Stand 29.12.2026. Maße aus der Grundstückskarte, also ±2–3 m genau.</p>
  </header>
  <div class="body">
   <h2>Ansicht</h2>
@@ -186,16 +186,16 @@ function label(p,text,x,y,z,size=1,sub,att=false){
 }
 
 // ---------- Gebäudedaten ----------
-// rooms: [name, x, z, w, d, Ebene 0/1, Typ]
+// rooms: [name, x, z, w, d, Ebene 0/1, Typ, Fläche bei L-Form]
 const BLD=[];
 function building(def){
  const g=new THREE.Group();g.position.set(def.pos[0],0,def.pos[1]);g.rotation.y=def.rot||0;sc.add(g);
  const ext=new THREE.Group(),eg=new THREE.Group(),og=new THREE.Group();g.add(ext,eg,og);
  def.build(ext);
- for(const[n,x,z,w,d,lv,typ]of def.rooms||[]){
+ for(const[n,x,z,w,d,lv,typ,fl]of def.rooms||[]){
   const tg=lv?og:eg,y=lv?3.1:0;
   const m=box(tg,x+0.06,z+0.06,w-0.12,d-0.12,y,0.18,C.r[typ]);m.userData.b=def;
-  const a=w*d;label(tg,n,x+w/2,y+1.2,z+d/2,0.55,a>=6?`${Math.round(a)} m²`:'',true);
+  if(!n)continue;const a=fl||w*d;label(tg,n,x+w/2,y+1.2,z+d/2,0.55,a>=6?`${Math.round(a)} m²`:'',true);
  }
  eg.visible=og.visible=false;
  ext.traverse(o=>{if(o.isMesh)o.userData.b=def});
@@ -205,8 +205,8 @@ function building(def){
 
 // Haupthaus + Quincho + Verbindungsweg (gemeinsam parallel zur Nordgrenze gedreht)
 building({id:'haus',name:'Haupthaus',color:C.r.wohnen,pos:HC,rot:TH,sub:'2 Geschosse · ca. 200 m² Wohnfläche',lbl:[-2,10.5,0],
- info:`<p>Wohnen, Küche und Essen offen im EG, mit großen Glasfronten nach Norden zur Aussicht (C2, C4). Davor eine 3,5 m tiefe Veranda als Sonnenschutz (G10, G36). Die Nordsonne steht im Sommer hoch, der Überstand hält sie draußen.</p><p>Im OG liegen das Hauptschlafzimmer mit großem Bad und Ankleide und die Arbeitsnische mit Nordblick (C6). Davor ist ein Balkon auf dem Verandadach (C3).</p><p>Im EG liegen das zweite Schlafzimmer (ruhig im Osten), das Gästebad (C8) und im Westen der Hauswirtschafts- und Technikraum mit USV und Batterien (R1). Die Nassräume liegen an einem gemeinsamen Installationsschacht übereinander. Dazu kommen Walmdächer (R12) und Photovoltaik auf den Nordflächen.</p><p>Der Quincho steht 8 m östlich auf gleicher Höhe, ein überdachter Weg verbindet Veranda und Terrasse. Beide schauen frei nach Norden. Der Fitnessraum liegt knapp 3 m hinter dem Haus.</p><p>EG 15 × 9,5 m, OG 11 × 9,5 m. Das ergibt ca. 200 m² Wohnfläche, bewusst mehr als die ursprünglich gewünschten ca. 160 m². Die Grundrisse zeigen alle Räume mit Möbeln.</p>`,
- rooms:[['Wohnen',-7,-4.25,7.5,5,0,'wohnen'],['Küche + Essen',0.5,-4.25,7.5,5,0,'wohnen'],['HWR · Technik · USV',-7,0.75,4.6,4.5,0,'technik'],['Flur',-2.4,0.75,2.4,1.2,0,'flur'],['Gästebad',-2.4,1.95,2.4,3.3,0,'bad'],['Diele + Treppe',0,0.75,3.2,4.5,0,'flur'],['Schlafzimmer 2',3.2,0.75,4.8,4.5,0,'schlafen'],['Veranda',-7,-7.75,15,3.5,0,'aussen'],['Hauptschlafzimmer',-7,-4.25,5.65,5.7,1,'schlafen'],['Galerie + Arbeitsnische',-1.35,-4.25,5.35,4,1,'wohnen'],['Hauptbad',-7,1.45,4.6,3.8,1,'bad'],['Ankleide',-2.4,1.45,2.4,3.8,1,'flur'],['Flur + Treppe',0,-0.25,4,5.5,1,'flur'],['Balkon',-7,-7.75,11,3.5,1,'aussen']],
+ info:`<p>Wohnen, Küche und Essen offen im EG, mit großen Glasfronten nach Norden zur Aussicht (C2, C4). Davor eine 3,5 m tiefe Veranda als Sonnenschutz (G10, G36). Die Nordsonne steht im Sommer hoch, der Überstand hält sie draußen.</p><p>Im OG liegen das Hauptschlafzimmer mit Ankleide und Bad (14 m²) und eine 30 m² große Galerie mit Leseecke und Arbeitsnische mit Nordblick (C6). Davor ist ein Balkon auf dem Verandadach (C3).</p><p>Im EG liegen das zweite Schlafzimmer (ruhig im Osten), das Gästebad (C8) und im Westen der Hauswirtschafts- und Technikraum mit USV und Batterien (R1). Die Nassräume liegen an einem gemeinsamen Installationsschacht übereinander. Dazu kommen Walmdächer (R12) und Photovoltaik auf den Nordflächen.</p><p>Der Quincho steht 8 m östlich auf gleicher Höhe, ein überdachter Weg verbindet Veranda und Terrasse. Beide schauen frei nach Norden. Der Fitnessraum liegt knapp 3 m hinter dem Haus.</p><p>EG 15 × 9,5 m, OG 11 × 9,5 m. Das ergibt ca. 200 m² Wohnfläche, bewusst mehr als die ursprünglich gewünschten ca. 160 m². Die Grundrisse zeigen alle Räume mit Möbeln.</p>`,
+ rooms:[['Wohnen',-7,-4.25,7.5,5,0,'wohnen'],['Küche + Essen',0.5,-4.25,7.5,5,0,'wohnen'],['HWR · Technik · USV',-7,0.75,4.6,4.5,0,'technik'],['Flur',-2.4,0.75,2.4,1.2,0,'flur'],['Gästebad',-2.4,1.95,2.4,3.3,0,'bad'],['Diele + Treppe',0,0.75,3.2,4.5,0,'flur'],['Schlafzimmer 2',3.2,0.75,4.8,4.5,0,'schlafen'],['Veranda',-7,-7.75,15,3.5,0,'aussen'],['Hauptschlafzimmer',-7,-4.25,4.6,4.6,1,'schlafen'],['Galerie + Arbeitsnische',-2.4,-4.25,6.4,4,1,'wohnen'],['Leseecke',-2.4,-0.25,2.4,1.7,1,'wohnen'],['Ankleide',-7,0.35,4.6,1.8,1,'flur'],['Hauptbad',-7,2.15,4.6,3.1,1,'bad'],['Abstellraum',-2.4,1.45,2.4,3.8,1,'technik'],['Flur + Treppe',0,-0.25,4,5.5,1,'flur'],['Balkon',-7,-7.75,11,3.5,1,'aussen']],
  build(p){
   box(p,-7,-4.25,15,9.5,0,3.1,C.wall);
   box(p,-7,-4.25,11,9.5,3.1,2.9,C.wall);
@@ -252,19 +252,20 @@ building({id:'wege',name:'Überdachte Wege',color:C.r.flur,...N21,lbl:[17,4.2,-2
  info:`<p>Alle Gebäude auf Nr. 21 sind über überdachte Wege verbunden: Carport, Fitnessraum, Gästehaus, Haupthaus und Quincho (C10a). Man kommt bei Regen trockenen Fußes überall hin.</p><p>Die Dächer sind 2 m breit und geben tagsüber zusätzlich Schatten (G36).</p>`,
  rooms:[['Weg',2,-25.4,26.5,2,0,'flur'],['Weg',2,-23.4,2,6.4,0,'flur'],['Weg',20.2,-26.45,2,1.05,0,'flur'],['Weg',12,-37.2,8,2,0,'flur']],
  build(p){for(const q of[[2,-25.4,26.5,2],[2,-23.4,2,6.4],[20.2,-26.45,2,1.05],[12,-37.2,8,2]]){box(p,q[0],q[1],q[2],q[3],2.6,0.15,C.wood);posts(p,q,2.6,3.5);}}});
-// Ein Miethaustyp für alle Mietgrundstücke (Grundriss "miet", 13 × 8,5 m). Lokaler Nullpunkt = Hausmitte, mir = gespiegelt
+// Ein Miethaustyp für alle Mietgrundstücke (Grundriss "miet", 15 × 9,5 m). Lokaler Nullpunkt = Hausmitte, mir = gespiegelt
 const mietTyp=(id,name,pos,rot,mir,lage)=>{
- const X=(x,w)=>mir?6.5-x-w:x-6.5;
- building({id,name,color:C.r.schlafen,pos,rot,lbl:[0,6.5,0],sub:'2 Schlafzimmer · 2 Bäder · 110 m²',
- info:`<p>Der Miethaustyp für alle Mietgrundstücke (M4, M10): eine Etage, Hauptschlafzimmer mit eigenem Bad, Nebenschlafzimmer, Gästebad mit Dusche und Hauswirtschaftsraum. 13 × 8,5 m, davor 39 m² Veranda.</p><p>Wohnen, Essen und Küche liegen als 57 m² großer Raum über die ganze Länge an der Veranda.</p><p>${lage}</p><p>Eigene Zähler, eigener Garten und eigene Veranda (M12, M13).</p>`,
- rooms:[['Wohnen + Essen + Küche',0,0,13,4.4,'wohnen'],['Flur',3.4,4.4,5.6,1.2,'flur'],['Haupt-SZ',9,4.4,4,4.1,'schlafen'],['Neben-SZ',0,4.4,3.4,4.1,'schlafen'],['Hauptbad',6.9,5.6,2.1,2.9,'bad'],['Gästebad',5.1,5.6,1.8,2.9,'bad'],['HWR',3.4,5.6,1.7,2.9,'technik'],['Veranda',0,-3,13,3,'aussen']].map(([n,x,z,w,d,t])=>[n,X(x,w),z-4.25,w,d,0,t]),
- build(p){box(p,-6.5,-4.25,13,8.5,0,3.0,C.wall);
-  for(const[x,w,y,h,c]of[[3.6,3,0.05,2.3,C.glass],[0.9,1.8,0.9,1.4,C.glass],[9.4,2.8,0.9,1.4,C.glass],[7,1,0.05,2.1,C.wood]])box(p,X(x,w),-4.37,w,0.1,y,h,c); // Verandaseite
-  for(const[x,w,y,h,c]of[[2.65,0.55,1.4,0.8,C.glass],[9.2,0.6,1.4,0.8,C.glass],[5.6,0.8,1.4,0.8,C.glass],[7.4,0.8,1.4,0.8,C.glass],[3.6,0.9,0.05,2.1,C.wood]])box(p,X(x,w),4.27,w,0.1,y,h,c); // Rückseite
-  for(const[z,d]of[[1.4,1.5],[6,1.4]])box(p,mir?6.52:-6.62,z-4.25,0.1,d,0.9,1.4,C.glass);
-  box(p,mir?-6.62:6.52,1.35,0.1,1.4,0.9,1.4,C.glass);
-  box(p,-6.5,-7.25,13,3.1,2.85,0.2,C.slab);posts(p,[-6.5,-7.25,13,3.1],2.85,3.3);hip(p,[-6.5,-4.25,13,8.5],3.0,1.0,C.roof);}});};
-mietTyp('miet','Miethaus Nr. 10',[61.5,54],-Math.PI/2,true,'Auf Nr. 10 steht das Haus um 90° nach rechts gedreht und gespiegelt: Die Veranda zeigt nach Osten. Es steht in der Mitte des Grundstücks, mit rund 13 m Abstand zur Pumpe und fast 38 m zum Quincho. Der ruhige Garten liegt im Westen. Das Hauptschlafzimmer liegt im Nordwesten, abgewandt von der Pumpe, das Nebenschlafzimmer im Südwesten. Nr. 10 bleibt jederzeit abtrennbar, mit eigener Zufahrt und eigener Klärgrube.');
+ const X=(x,w)=>mir?7.5-x-w:x-7.5;
+ building({id,name,color:C.r.schlafen,pos,rot,lbl:[0,6.5,0],sub:'2 Schlafzimmer · 2 Bäder · 142 m²',
+ info:`<p>Der Miethaustyp für alle Mietgrundstücke (M4, M10): eine Etage, Eingang mit Garderobe, Hauptschlafzimmer mit eigenem Bad, Nebenschlafzimmer, Gästebad mit Dusche und Hauswirtschaftsraum. 15 × 9,5 m, davor 45 m² Veranda.</p><p>Wohnen, Essen und Küche liegen als 75 m² großer Raum über die ganze Länge an der Veranda.</p><p>${lage}</p><p>Eigene Zähler, eigener Garten und eigene Veranda (M12, M13).</p>`,
+ rooms:[['Wohnen + Essen + Küche',3.2,0,11.8,5.4,'wohnen',75.2],['',0,0,3.2,3.6,'wohnen'],['Eingang',0,3.6,3.2,1.8,'flur'],['Haupt-SZ',10,5.4,5,4.1,'schlafen'],['Neben-SZ',0,5.4,4.4,4.1,'schlafen'],['Hauptbad',7.7,5.4,2.3,4.1,'bad'],['Gästebad',6,5.4,1.7,4.1,'bad'],['HWR',4.4,5.4,1.6,4.1,'technik'],['Veranda',0,-3,15,3,'aussen']].map(([n,x,z,w,d,t,f])=>[n,X(x,w),z-4.75,w,d,0,t,f]),
+ build(p){box(p,-7.5,-4.75,15,9.5,0,3.0,C.wall);
+  for(const[x,w,y,h,c]of[[4.2,3,0.05,2.3,C.glass],[8.4,2,0.05,2.3,C.glass],[0.9,2,0.9,1.4,C.glass],[11.2,3,0.9,1.4,C.glass]])box(p,X(x,w),-4.87,w,0.1,y,h,c); // Verandaseite
+  for(const[x,w,y,h,c]of[[3.3,0.7,1.4,0.8,C.glass],[10.3,0.7,1.4,0.8,C.glass],[6.5,0.7,1.4,0.8,C.glass],[8.4,0.9,1.4,0.8,C.glass],[4.55,0.9,0.05,2.1,C.wood]])box(p,X(x,w),4.77,w,0.1,y,h,c); // Rückseite
+  for(const[z,d,y,h,c]of[[1,1.6,0.9,1.4,C.glass],[6.7,1.5,0.9,1.4,C.glass],[4.35,1,0.05,2.1,C.wood]])box(p,mir?7.52:-7.62,z-4.75,0.1,d,y,h,c); // Eingangsseite mit Haustür
+  box(p,mir?-7.62:7.52,2.05,0.1,1.5,0.9,1.4,C.glass);
+  box(p,X(-1.6,1.6),-1.15,1.6,1.8,2.45,0.15,C.wood);for(const z of[-1.1,0.45])box(p,X(-1.55,0.15),z,0.15,0.15,0,2.45,C.wood); // Vordach
+  box(p,-7.5,-7.75,15,3.1,2.85,0.2,C.slab);posts(p,[-7.5,-7.75,15,3.1],2.85,3.3);hip(p,[-7.5,-4.75,15,9.5],3.0,1.0,C.roof);}});};
+mietTyp('miet','Miethaus Nr. 10',[67.75,53.25],-Math.PI/2+0.2,true,'Auf Nr. 10 steht das Haus gespiegelt und nach rechts gedreht, parallel zur inneren Straße: Die Veranda zeigt nach Osten. Bis zur Grenze bleiben dort rund 3,5 m, eine Hecke schützt vor Einblick. Die Haustür liegt im Süden beim Carport. Der große, ruhige Garten liegt im Westen. Zur Pumpe sind es rund 20 m, zum Quincho rund 38 m. Nr. 10 bleibt jederzeit abtrennbar, mit eigener Zufahrt und eigener Klärgrube.');
 // Carport für 2 Autos mit Lagerraum, 9 × 6 m, Einfahrt auf der lokalen Südseite, mir = Lager auf der anderen Seite
 const carLager=(id,name,pos,rot,mir,info)=>{const X=(x,w)=>mir?-x-w:x;
  building({id,name,color:C.r.park,pos,rot,lbl:[0,4.6,0],sub:'2 Autos · Lager 18 m²',info,
@@ -273,8 +274,8 @@ const carLager=(id,name,pos,rot,mir,info)=>{const X=(x,w)=>mir?-x-w:x;
   [[-0.9,0],[2.1,1]].forEach(([x,k])=>{box(p,X(x,1.8),-2.2,1.8,4.4,0.3,0.8,C.car[k]);box(p,X(x,1.8)+0.15,-1.5,1.5,2.6,1.1,0.6,C.car[k]);});}});};
 carLager('carport10','Lager + Carport Nr. 10',[58.9,65.9],0.118,false,`<p>Das Lager (3 × 6 m) steht direkt neben der Ecke mit dem Brunnen, rechts daneben der Carport für 2 Autos (6 × 6 m, G32). Die Zufahrt kommt von der Straße im Süden.</p><p>Das Lager hat zur Pumpe hin eine geschlossene Wand und schirmt so einen Teil des Geräuschs ab.</p>`);
 // Testvariante: zwei Miethäuser auf Nr. 10 mit gemeinsamem Carport für 4 Autos
-mietTyp('miet10a','Miethaus 10A',[45.5,48.5],TH,false,'Testvariante mit zwei Häusern auf Nr. 10. Haus 10A steht im Westen, die Veranda zeigt nach Norden in den Garten Richtung Nr. 21. Das Gästehaus von Nr. 21 steht rund 14 m davor und verdeckt einen Teil der Aussicht.');
-mietTyp('miet10b','Miethaus 10B',[67.75,51.75],-Math.PI/2+0.1,true,'Testvariante mit zwei Häusern auf Nr. 10. Haus 10B steht im Osten, die Veranda zeigt nach Osten zur inneren Straße. Zwischen beiden Häusern liegen rund 11 m, die Veranden schauen in verschiedene Richtungen.');
+mietTyp('miet10a','Miethaus 10A',[46.5,50.25],0.3,true,'Testvariante mit zwei Häusern auf Nr. 10. Haus 10A steht im Westen, die Veranda zeigt nach Norden in den Garten Richtung Nr. 21. Das Gästehaus von Nr. 21 steht davor und verdeckt einen Teil der Aussicht.');
+mietTyp('miet10b','Miethaus 10B',[68,52.5],-Math.PI/2+0.2,true,'Testvariante mit zwei Häusern auf Nr. 10. Haus 10B steht im Osten, die Veranda zeigt nach Osten zur inneren Straße. Zwischen beiden Häusern liegen nur noch knapp 7 m, zum Carport gut 1 m. Mit dem größeren Haustyp wird es hier eng.');
 building({id:'carport10z',name:'Carport Nr. 10 (4 Autos)',color:C.r.park,pos:[61.5,65.75],rot:0.118,lbl:[0,4.6,0],sub:'4 Autos · Lager 18 m²',
  info:`<p>Testvariante: gemeinsamer Carport für beide Häuser, 11 × 6 m für 4 Autos. Links daneben liegt das Lager (3 × 6 m), geteilt in ein Abteil je Haus. Die Zufahrt kommt von der Straße im Süden.</p>`,
  rooms:[['Lager 10A',-7.25,-3,3,3,0,'technik'],['Lager 10B',-7.25,0,3,3,0,'technik'],['Carport 4 Autos',-4.25,-3,11.5,6,0,'park']],
@@ -286,11 +287,11 @@ building({id:'brunnen',name:'Brunnen + Pumpe',color:0x5f8fb0,pos:[45.5,66.7],rot
  build(p){box(p,-1.5,-1.5,3,3,0,2.4,C.wall2);box(p,-1.7,-1.7,3.4,3.4,2.4,0.15,C.roof2);box(p,-0.45,1.52,0.9,0.08,0.05,2,C.wood);
   const t=add(p,new THREE.Mesh(new THREE.CylinderGeometry(0.6,0.6,0.7,20),M(0x5f8fb0)));t.position.set(0,0.35,3.4);}});
 // Nr. 6: zwei Miethäuser, jedes mit eigenem Carport und Abstellraum, Nr. 4: ein Miethaus mit Carport
-mietTyp('miet6a','Miethaus 6A',[-128.5,83.5],TH,false,'Haus 6A steht im Norden von Nr. 6. Sein Garten liegt nach Norden und Westen.');
-mietTyp('miet6b','Miethaus 6B',[-102,119],TH,false,'Haus 6B steht im Südosten von Nr. 6, rund 6 m von seinem Carport entfernt. Sein Garten liegt vor allem im Westen.');
-mietTyp('miet4','Miethaus Nr. 4',[-19.5,111.5],0.113,false,'Auf Nr. 4 steht das Haus hinten im Süden. Vor der Veranda liegen rund 14 m Garten bis zur Straße im Norden.');
+mietTyp('miet6a','Miethaus 6A',[-128.5,83.5],TH,true,'Haus 6A steht im Norden von Nr. 6, gespiegelt: Die Haustür liegt im Osten zum Wendehammer. Sein Garten liegt nach Norden und Westen.');
+mietTyp('miet6b','Miethaus 6B',[-103.5,119],TH,true,'Haus 6B steht im Südosten von Nr. 6, rund 5 m von seinem Carport entfernt, gespiegelt mit der Haustür im Osten. Sein Garten liegt vor allem im Westen.');
+mietTyp('miet4','Miethaus Nr. 4',[-19.5,111.5],0.113,false,'Auf Nr. 4 steht das Haus hinten im Süden, mit der Haustür im Westen zum Carport. Vor der Veranda liegen rund 13 m Garten bis zur Straße im Norden.');
 building({id:'carport4',name:'Carport Nr. 4',color:C.r.park,pos:[-38.5,99],rot:0.113,lbl:[0,4.5,0],sub:'2 Autos',
- info:`<p>Carport für 2 Autos (M13a), 6 × 6 m, mit hagelfestem Dach (R11). Die Zufahrt kommt von der Straße im Norden, der Weg führt zur Küchenseite des Hauses.</p>`,
+ info:`<p>Carport für 2 Autos (M13a), 6 × 6 m, mit hagelfestem Dach (R11). Die Zufahrt kommt von der Straße im Norden, der Weg führt zur Haustür.</p>`,
  rooms:[['Carport 2 Autos',-3,-3,6,6,0,'park']],
  build(p){box(p,-3,-3,6,6,2.6,0.2,C.slab);posts(p,[-3,-3,6,6],2.6,3);
   [[-2.4,2],[0.6,0]].forEach(([x,k])=>{box(p,x,-2.2,1.8,4.4,0.3,0.8,C.car[k]);box(p,x+0.15,-1.5,1.5,2.6,1.1,0.6,C.car[k]);});}});
@@ -300,16 +301,16 @@ for(const[id,name,pos,mir,h]of[['carport6a','Carport 6A',[-111.8,92.6],true,'6A'
 const strip=(a,b,w,h,c)=>{const m=add(sc,new THREE.Mesh(new THREE.BoxGeometry(Math.hypot(b[0]-a[0],b[1]-a[1])+(h<0.1?w*0.6:0),h,w),M(c)));
  m.position.set((a[0]+b[0])/2,h/2,(a[1]+b[1])/2);m.rotation.y=-Math.atan2(b[1]-a[1],b[0]-a[0]);if(h<0.1)m.castShadow=false;return m;};
 strip([-107.6,96.9],[-102.6,96.1],12,0.05,C.pave);                                        // Vorplatz am Wendehammer
-strip([-115.2,94.2],[-119.3,88.5],1.4,0.05,C.pave);strip([-119.3,88.5],[-120.3,76.6],1.4,0.05,C.pave);strip([-120.3,76.6],[-122.8,76.8],1.4,0.05,C.pave); // zu 6A
-strip([-106,102.6],[-105.4,112.3],1.4,0.05,C.pave);                                      // zu 6B
+strip([-115.2,94.2],[-119.3,88.5],1.4,0.05,C.pave);strip([-119.3,88.5],[-118.9,81.6],1.4,0.05,C.pave); // zu 6A
+strip([-103.6,101.6],[-101.6,106],1.4,0.05,C.pave);strip([-101.6,106],[-95,109],1.4,0.05,C.pave);strip([-95,109],[-93.7,117],1.4,0.05,C.pave);                                      // zu 6B
 strip([-115.2,98.3],[-139.5,102.6],0.9,1.7,0x4f7a3a);                                    // Hecke zwischen den Gärten, unter 1,80 m
 
 const V1=[strip([60.74,68.7],[61.2,72.6],5.8,0.05,C.pave),                                         // Nr. 10, ein Haus: Zufahrt von Süden
- strip([63.4,64],[67.2,60.9],1.4,0.05,C.pave)]; // Weg zur Veranda
+ strip([64.2,65.6],[70.1,63.2],1.4,0.05,C.pave),strip([75.3,47.5],[78.3,62],0.9,1.5,0x4f7a3a)]; // Weg zur Haustür, Hecke zur Straße
 const V2=[strip([64,69.6],[64.2,71.2],11.2,0.05,C.pave),                                    // Nr. 10, zwei Häuser: Zufahrt
- strip([57.5,62.4],[57,55.5],1.4,0.05,C.pave),strip([57,55.5],[50.9,52.9],1.4,0.05,C.pave),strip([57,58.6],[62,57.6],1.4,0.05,C.pave)]; // Wege zu 10A und 10B
+ strip([57.5,62.4],[57,55.5],1.4,0.05,C.pave),strip([57,55.5],[55.6,47.4],1.4,0.05,C.pave),strip([69.2,64],[70.2,62.8],1.4,0.05,C.pave)]; // Wege zu 10A und 10B
 
-strip([-38.9,95.8],[-39.4,91.6],5.8,0.05,C.pave);strip([-35.3,99.5],[-26.8,106.4],1.4,0.05,C.pave); // Nr. 4: Zufahrt und Weg
+strip([-38.9,95.8],[-39.4,91.6],5.8,0.05,C.pave);strip([-35.3,99.5],[-30.4,104.5],1.4,0.05,C.pave);strip([-30.4,104.5],[-29.6,112.4],1.4,0.05,C.pave); // Nr. 4: Zufahrt und Weg
 
 // Wege und Zufahrten (Belag)
 strip(UV(35.9,9),UV(35.9,23.5),6.6,0.05,C.pave);strip(UV(38,7.9),UV(43.6,7.9),4,0.05,C.pave); // Nr. 21: Zufahrt über die Ecke
@@ -318,14 +319,14 @@ strip(UV(35.9,9),UV(35.9,23.5),6.6,0.05,C.pave);strip(UV(38,7.9),UV(43.6,7.9),4,
 const TREES=[ // x, z, Kronenradius, Höhe, Bestand?
  [68,30.6,4.5,9,1],[25.6,19.2,2.8,7,1],[21,-1.6,2.6,7,1],[51.9,17.5,3,8,1],[40,26.4,3,8,1],
  [56.1,41.6,3.6,9,1],[68.8,41.6,3.2,8,1],[65,36.5,3,8,1],[60.3,44.1,3,8,1],
- [14,10.5,3,7,0],[20.5,15,2.4,6.5,0],[30,33,3,7,0],[44,33.5,3,7,0],[...UV(37,28),3,7,0],[...UV(20,7),2.6,6.5,0],[...UV(28,5),2.6,6.5,0],[41.8,58.3,1.7,5,0],[-36,113,2.8,7,0],[-6,111,2.6,6.5,0],[73.5,43.5,2.4,6.5,0],
- [-138.5,86,3,7,0],[-137,93,2.8,7,0],[-122,113.5,2.6,6.5,0],[-112.5,119.5,2.8,7,0]
+ [14,10.5,3,7,0],[20.5,15,2.4,6.5,0],[30,33,3,7,0],[44,33.5,3,7,0],[...UV(37,28),3,7,0],[...UV(20,7),2.6,6.5,0],[...UV(28,5),2.6,6.5,0],[41.8,58.3,1.7,5,0],[-36,113,2.8,7,0],[-6,111,2.6,6.5,0],[54.5,52,2.4,6.5,0],
+ [-141,87,3,7,0],[-138,94.5,2.8,7,0],[-122,113.5,2.6,6.5,0],[-116.5,118.5,2.8,7,0]
 ].filter(t=>t[2]);
 const tg=new THREE.Group();sc.add(tg);
 for(const[x,z,r,h,old]of TREES){
  const tr=add(tg,new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.32,h*0.55,8),M(C.trunk)));tr.position.set(x,h*0.275,z);
  const cr=add(tg,new THREE.Mesh(new THREE.IcosahedronGeometry(r,1),M(old?C.old:C.neu,{flatShading:true})));
- if(x===73.5&&z===43.5)V1.push(tr,cr); // steht nur beim Entwurf mit einem Haus
+ if(x===54.5&&z===52)V1.push(tr,cr); // steht nur beim Entwurf mit einem Haus
  cr.scale.y=0.62;cr.position.set(x,h*0.55+r*0.45,z);
 }
 

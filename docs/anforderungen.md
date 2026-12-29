@@ -1,6 +1,6 @@
 # Anforderungsliste – Häuser in Paraguay
 
-Stand: 29.12.2026 · Version 0.18 (Entwurf zum Ausfüllen)
+Stand: 29.12.2026 · Version 0.19 (Entwurf zum Ausfüllen)
 
 Beteiligte: **Christian (C)**, **Andrea (A)**, **Johann (J)**
 
@@ -23,7 +23,7 @@ Karte: [Grundstuecke.jpg](Grundstuecke.jpg) · Erster 3D-Entwurf für Nr. 21, 10
 | 21 | Christian | eigenes Haus | 2.446 m² | N 61 · W (schräg) 53 · S 40 · O ~38 · abgeschrägte Ecke 11 |
 | 4 | Christian | Vermietung | 1.385 m² | N 44 (Straße) · S 44 · W 31 · O 32 |
 | 6 | Christian | Vermietung | 2.626 m² | N 48 · SW (schräg) 72 · S 38 · O 24 · NO 30 (Zufahrt/Wendehammer) |
-| 10 | Christian | ❓ Vermietung **oder** Zusammenlegung mit 21 | 1.337 m² | N 40 · W 25 · S 28 (Straße) · O ~40 (Straße) · Aussparung im SW (laut Christian 10 × 10 m, laut Karte 10 × 14 m): Brunnen und Pumpe der Siedlung, etwas Geräusch. Daneben Lager, dann Carport; Haus in der Mitte des Grundstücks, um 90° nach rechts gedreht und gespiegelt, Veranda nach Osten, Hauptschlafzimmer im Nordwesten |
+| 10 | Christian | ❓ Vermietung **oder** Zusammenlegung mit 21 | 1.337 m² | N 40 · W 25 · S 28 (Straße) · O ~40 (Straße) · Aussparung im SW (laut Christian 10 × 10 m, laut Karte 10 × 14 m): Brunnen und Pumpe der Siedlung, etwas Geräusch. Daneben Lager, dann Carport; Haus im Osten, gespiegelt und parallel zur inneren Straße gedreht, Veranda nach Osten (rund 3,5 m zur Grenze, mit Hecke), Haustür im Süden beim Carport, Hauptschlafzimmer im Nordwesten |
 | 5 | Andrea (Vertrag auf Christian) | eigenes Haus | 1.180 m² | W 24 · S 40 · O 31 · N ~33 (Straße/Wendehammer) |
 | 11 | Johann | eigenes Haus | 1.785 m² | W 43 · N 38 · O ~61 (35 + 26) · S 35 (Straße) |
 
@@ -54,7 +54,7 @@ Koordinaten, Google-Maps-Links, Grenzdaten und Vertragskonditionen stehen in **[
 **Grundstück 10: noch nicht entschieden, zwei Möglichkeiten**
 
 - **Variante A – eigenes Mietobjekt:** Haus auf Nr. 10, wird vermietet und gehört dann zu Teil 6.
-- **Test 28.12.2026, zwei Miethäuser auf Nr. 10:** passt mit gemeinsamem Carport für 4 Autos und Lager, ohne vorhandene Bäume zu fällen. Rund 11 m zwischen den Häusern, 29 % der Fläche überdacht statt 15 % bei einem Haus. Noch nicht entschieden, im 3D-Modell umschaltbar.
+- **Test 28.12.2026, zwei Miethäuser auf Nr. 10:** passt mit gemeinsamem Carport für 4 Autos und Lager, ohne vorhandene Bäume zu fällen. **Mit dem größeren Haustyp vom 29.12.2026 wird es eng:** nur noch knapp 7 m zwischen den Häusern und gut 1 m zum Carport, 35 % der Fläche überdacht statt 18 % bei einem Haus. Empfehlung: ein Haus. Noch nicht entschieden, im 3D-Modell umschaltbar.
 - **Bevorzugt: Variante A**, falls alles darauf passt. Wird es zu eng, dann Variante B.
 - **Variante B – Zusammenlegung mit 21:** 21 und 10 haben eine gemeinsame Grenze von 40 m. Zusammen ergeben sie **3.783 m²** mit zwei Seiten an der Straße. Dann könnten Fitnessraum und Treffpunkt (siehe C10–C25) auf der Fläche von Nr. 10 stehen. Gäste und andere Nutzer hätten einen eigenen Zugang von der Straße und müssten nicht durch den privaten Bereich am Wohnhaus.
 - **Auch bei Variante B soll Nr. 10 später abtrennbar bleiben**, damit es bei einem Verkauf eine eigene Einheit werden kann. Dafür muss geplant werden:
@@ -216,9 +216,9 @@ Grundlage: [Leitfaden Bodenplatte und Gründung](leitfaden-gruendung.md), übern
 | C5 | **Küche hochwertig**, schlicht gestaltet (wenige, sehr gute Geräte, robuste Arbeitsplatte) | M | |
 | C5a | **Wandhängende WCs** (Vorwandinstallation), damit man darunter gut wischen kann | M | |
 | C5b | **Dusch-WC** (z. B. Geberit AquaClean) | S | ❓ nur wenn es in Paraguay erhältlich und wartbar ist, sonst entfällt der Punkt. Steckdose am WC vorsehen |
-| C6 | **Arbeitsnische im Wohnbereich** mit Blick nach draußen | M | Eine Nische reicht, kein eigener Raum |
+| C6 | **Arbeitsnische im Wohnbereich** mit Blick nach draußen | M | Eine Nische reicht, kein eigener Raum. Entwurf 29.12.2026: Galerie mit Arbeitsnische und Leseecke auf 29,7 m² vergrößert |
 | C7 | **Wohnfläche ca. 160 m²** | M | ohne Gästehaus, Fitnessraum, Quincho, Carport und Lagerraum. Stand Entwurf 21.12.2026: auf Wunsch vergrößert auf ca. 200 m² (EG 15 × 9,5 m, OG 11 × 9,5 m) |
-| C8 | **2 Schlafzimmer, 2 Bäder**: ein großes Hauptbad und ein Gästebad | M | Bei 160 m² bleibt viel Platz für Wohnen, Küche und großzügige Räume |
+| C8 | **2 Schlafzimmer, 2 Bäder**: ein großes Hauptbad (**mindestens 14 m²**) und ein Gästebad | M | Entwurf 29.12.2026: Hauptbad 14,3 m², Hauptschlafzimmer 21,2 m² plus Ankleide 8,3 m² |
 | C9 | **Separates Gästehaus für ein Paar** mit eigenem Bad, **ohne Kochnische** | M | ❓ Lage auf Nr. 21 oder Nr. 10 ist noch offen (siehe Abschnitt 1, Grundstück 10) |
 | C10 | **Carport für 3 Autos** und **Lagerraum** | M | siehe G32/G35. ❓ Zusätzlich eine Werkstatt? |
 | C10a | **Überdachte Wege** zwischen allen Gebäuden auf Nr. 21 (Carport, Haupthaus, Gästehaus, Fitnessraum, Quincho): bei Regen trockenen Fußes von einem Gebäude zum anderen | M | Starkregen ist häufig. Überdachung kann zugleich Schatten geben (G36) |
@@ -292,7 +292,7 @@ Wird über den [Fragebogen](fragebogen-andrea-johann.md) erfasst.
 | M1 | **Zielgruppe: neue Auswanderer** (Ankommen, solange sie selbst bauen oder suchen) **und Langzeitmieter (Expats)** | M | vor allem deutschsprachig |
 | M2 | **Mietdauer flexibel: ab 1 Monat bis mehrere Jahre** | M | Unter 7 Tagen ist laut Gemeinschaftsordnung verboten. Ferienvermietung ist nicht das Ziel |
 | M3 | **Nr. 4: 1 Einheit · Nr. 6: 2 Einheiten** | M | Auf Nr. 6 als Doppelhaus oder zwei kleine Häuser. ❓ Mit TEKOA klären, ob 2 Einheiten auf einem Grundstück erlaubt sind (Verbot gewerblicher Nutzung) |
-| M4 | **Ein Haustyp: 1 Hauptschlafzimmer und 1 Nebenschlafzimmer**, dazu ein **Gästebad ohne Badewanne** (Dusche) und ein eigenes Hauptbad. **Eine Etage, rund 110 m²** brutto (13 × 8,5 m, [Grundriss](entwurf/grundrisse.html#miet)) | M | Entschieden am 27.12.2026. Wohn-Essbereich parallel zur Veranda, Schreibtisch mit Blick nach draußen, Schlafzimmer ohne Kontakt zur Veranda, viel Stauraum. Ersetzt die früheren Entwürfe mit 99 und 79 m² |
+| M4 | **Ein Haustyp: 1 Hauptschlafzimmer und 1 Nebenschlafzimmer**, dazu ein **Gästebad ohne Badewanne** (Dusche) und ein eigenes Hauptbad. **Eine Etage, rund 142 m²** brutto (15 × 9,5 m, [Grundriss](entwurf/grundrisse.html#miet)) | M | Haustyp entschieden am 27.12.2026, vergrößert am 29.12.2026 (vorher 13 × 8,5 m, 110 m²). Wohnen, Essen und Küche 75 m² parallel zur Veranda, **eigener Eingang mit Garderobe, kein Flur**. Hauptschlafzimmer 20,5 m² mit Tür zum Wohnraum, Hauptbad 9,4 m² nur von dort. Gästebad 7,0 m² vom Wohn-Essbereich, Nebenschlafzimmer 18,0 m² vom Eingang. Schreibtisch mit Blick nach draußen, Schlafzimmer ohne Kontakt zur Veranda |
 | M5 | **Voll möbliert**: Einzug nur mit Koffer | M | siehe M20–M27 |
 | M6 | Ziel-Miete bzw. Mindestrendite | | ❓ |
 | M7 | Ortsübliche Miete für möblierte Häuser im Raum Emboscada, San Bernardino und Altos recherchieren | | ❓ |

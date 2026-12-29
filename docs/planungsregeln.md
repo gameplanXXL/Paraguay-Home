@@ -69,7 +69,7 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 
 | Regel | Status | Stand nach Überarbeitung am 22.12.2026 |
 |---|---|---|
-| P1 Nassräume übereinander | ✅ | **Geändert:** Hauswirtschaftsraum und Schlafzimmer 2 im EG getauscht. Unter dem Hauptbad liegt jetzt der Hauswirtschaftsraum, unter der Ankleide das Gästebad. Vorher lag das Hauptbad genau über Schlafzimmer 2. |
+| P1 Nassräume übereinander | ✅ | **Geändert:** Hauswirtschaftsraum und Schlafzimmer 2 im EG getauscht. Unter dem Hauptbad liegt jetzt der Hauswirtschaftsraum. Über dem Gästebad liegt seit dem 29.12.2026 ein Abstellraum. Vorher lag das Hauptbad genau über Schlafzimmer 2. |
 | P2 Installationsschacht | ✅ | **Neu:** Schacht 0,5 × 0,6 m an der Wand zwischen HWR und Gästebad, im OG an derselben Stelle im Hauptbad. |
 | P3 Rücken an Rücken | ✅ | Gästebad-WC, Waschmaschine und Ausguss liegen an derselben Wand wie der Schacht. |
 | P4 WC am Schacht | ✅ | **Geändert:** Beide WCs sitzen direkt neben dem Schacht. Im OG ist das WC dafür von der Westwand an die Ostwand gewandert. |
@@ -80,13 +80,13 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | P9 West als Puffer | ✅ | **Geändert:** HWR liegt jetzt im Westen. Westfenster gibt es nur noch im Wohnraum und im Hauptschlafzimmer, beide kleiner als die Nordfenster. |
 | P10 Querlüftung | ✅ | Wohnen, Küche, Schlafzimmer haben Fenster auf zwei Seiten. Galerie über Balkontür und Treppenhaus. |
 | P11 Dach | ⚠️ | Walmdach mit Überstand ist geplant. Farbe und Dämmung sind noch offen. |
-| P12 Flure 1,20 m, Türen 0,90 m | ✅ | Flur zum Gästebad von 1,00 auf 1,20 m verbreitert. **Geändert am 27.12.2026:** Türen zu Gästebad, Hauptbad, Ankleide und Schlafzimmer 2 auf 0,90 m verbreitert. Für die Ankleidetür ist die Wand zwischen Hauptschlafzimmer und Galerie 15 cm nach Osten gerückt. |
+| P12 Flure 1,20 m, Türen 0,90 m | ✅ | Flur zum Gästebad von 1,00 auf 1,20 m verbreitert. **Geändert am 27.12.2026:** Türen zu Gästebad, Hauptbad, Ankleide und Schlafzimmer 2 auf 0,90 m verbreitert. Im neuen OG (29.12.2026) haben alle Türen weiter 0,90 m. |
 | P13 Küche 1,20 m | ✅ | **Geändert:** Kochinsel 10 cm verschoben, Gang jetzt 1,20 m. |
 | P14 Bad barrierefrei | ⚠️ | Das Gästebad (8 m²) hat eine bodengleiche Dusche. Für volle 1,50 × 1,50 m ist es knapp. Bei Bedarf später den Waschtisch unterfahrbar machen. |
 | P15 Treppe | ✅ | U-Treppe 2,2 × 3,3 m mit Podest: 2 × 9 Steigungen à ca. 17 cm, Läufe je ca. 1 m breit. |
 | P16 Zonen | ✅ | Tag im Norden, Nacht im OG, Gäste und Technik im Süden des EG. |
 | P17 Wege | ⚠️ | Der Carport liegt im Osten, Vorräte jetzt in Küchenzeile und HWR. Der Weg vom Carport führt über die Diele zur Küche: kurz, aber nicht direkt. |
-| P18 Wände übereinander | ⚠️ | Die Wände zwischen Bad und Ankleide und zwischen Ankleide und Flur stehen auf EG-Wänden. Die OG-Wand Schlafzimmer–Bad liegt 0,7 m neben der EG-Wand, die Wand Schlafzimmer–Galerie steht über dem offenen Wohnraum. Beides braucht einen Unterzug. Das ist üblich, kostet aber etwas mehr. |
+| P18 Wände übereinander | ⚠️ | **Geändert am 29.12.2026:** Die Wände zwischen Bad und Abstellraum und zwischen Abstellraum und Flur stehen auf EG-Wänden. Die Wand Schlafzimmer–Galerie steht über dem offenen Wohnraum und braucht einen Unterzug. Die Querwände an Ankleide und Abstellraum stehen nicht auf EG-Wänden und sollten leicht gebaut werden. Das ist üblich, kostet aber etwas mehr. |
 | P19 Kubatur | ✅ | Zwei Rechtecke, zwei Walmdächer. |
 | P20 Standardmaße | ⚠️ | In der Ausführungsplanung auf lokale Fenstermaße abstimmen. |
 | P21 Klimageräte | ⚠️ | Vorgesehen (G11), Positionen der Geräte sind noch nicht eingezeichnet. |
@@ -94,7 +94,7 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 | P23 Schlafzimmer nicht am Wohnzimmer | ✅ | Schlafzimmer 2 geht von der Diele ab, das Hauptschlafzimmer im OG vom Treppenflur. Dieser ist allerdings zur Galerie mit Sofa offen. |
 | P24 Gästebad erreichbar | ✅ | Zugang über Flur und Diele, nicht durch ein Schlafzimmer. Zur Veranda geht es durch den Wohnraum. Der Quincho hat ein eigenes WC. |
 | P25 Flure höchstens 8–10 % | ⚠️ | Rund 25 m² ohne Treppe, das sind knapp 11 %. Leicht darüber, vor allem wegen des großen Treppenflurs im OG. |
-| P26 Möbel | ✅ | Bett 1,80 m, Schränke in der Ankleide zusammen 5,90 m, Esstisch für 8. |
+| P26 Möbel | ✅ | Bett 1,80 m, Schrank in der Ankleide 2,70 m, weitere 1,30 m im Abstellraum (bis 29.12.2026: 5,90 m), Esstisch für 8. |
 | P27 Stufenlos | ⚠️ | EG ohne Stufen, Dusche bodengleich. Schwellen an den Glastüren und den Bodenbelag in der Ausführungsplanung festlegen. |
 
 ### Andere Gebäude
@@ -103,7 +103,7 @@ Legende Prüfung: ✅ erfüllt · ⚠️ offen oder Kompromiss · ➖ nicht rele
 |---|---|
 | Quincho | ✅ P3: Küchenzeile und Gäste-WC teilen eine Wand. ✅ P12: Tür zum Gäste-WC 0,90 m. |
 | Gästehaus | ✅ Ein einziger Nassraum, eingeschossig. ✅ P9: Bad an der Ostseite, Fenster überwiegend Nord und Süd. ✅ P12: Badtür 0,90 m. |
-| Miethaus (Nr. 4, 6 und 10) | ✅ P3: HWR und beide Bäder nebeneinander, mit gemeinsamen Installationswänden. ✅ P6: eingeschossig. ✅ P12: Flur 1,20 m, Türen 0,90 m. ✅ P14: 1,50 × 1,50 m frei im Hauptbad. ✅ P23: beide Schlafzimmer am Flur. ✅ P24: Gästebad über den Flur erreichbar. ✅ P25: Flur 6 %. ✅ P26: Bett 1,80 m, Schrank 2,85 m, Esstisch für 6. ⚠️ P8: Auf Nr. 10 zeigt die Veranda nach Osten statt nach Norden, bewusst wegen der Aussicht. ⚠️ P9: Auf Nr. 4 und 6 liegt das Nebenschlafzimmer im Westen und braucht Schatten durch Bäume. |
+| Miethaus (Nr. 4, 6 und 10) | ✅ P3: HWR und beide Bäder nebeneinander, mit gemeinsamen Installationswänden. ✅ P6: eingeschossig. Stand 29.12.2026, 15 × 9,5 m: ✅ P12: Türen 0,90 m. ✅ P14: 1,50 × 1,50 m frei im Hauptbad. ⚠️ P23: **bewusste Ausnahme**, das Hauptschlafzimmer hat eine Tür direkt zum Wohnraum, damit der Flur entfällt. Schalldichte Tür einbauen. Das Nebenschlafzimmer geht vom Eingang ab. ✅ P24: Gästebad vom Wohn-Essbereich erreichbar, nicht durch ein Schlafzimmer. ✅ P25: kein Flur, Eingang 4 %. ✅ P26: Bett 1,80 m, Schrank 3,45 m, Esstisch für 8. ⚠️ P8: Auf Nr. 10 zeigt die Veranda nach Osten statt nach Norden, bewusst wegen der Aussicht. ⚠️ P9: Im Westen liegt auf Nr. 4 das Nebenschlafzimmer, auf Nr. 6 das Hauptschlafzimmer (Häuser gespiegelt). Beide brauchen Schatten durch Bäume. |
 | Alle Gebäude | ⚠️ P21, P22, P27: Klimageräte, Fliegengitter, schwellenlose Türen und Feinsteinzeug in der Ausführungsplanung festlegen. |
 | Alle Gebäude | ✅ P28: Straße, Norden und Terrasse stehen in allen Grundrissen, für das Miethaus mit einer Lageskizze je Grundstück. ⚠️ P29, P30, P31: vor Baubeginn und auf der Baustelle umsetzen. ⚠️ P32: Rampen sind im 3D-Modell noch nicht dargestellt, erst nach der Geländevermessung planen (G19d). |
 
