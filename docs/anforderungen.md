@@ -25,7 +25,7 @@ Karte: [Grundstuecke.jpg](Grundstuecke.jpg) · Erster 3D-Entwurf für Nr. 21, 10
 | 6 | Christian | Vermietung | 2.626 m² | N 48 · SW (schräg) 72 · S 38 · O 24 · NO 30 (Zufahrt/Wendehammer) |
 | 10 | Christian | ❓ Vermietung **oder** Zusammenlegung mit 21 | 1.337 m² | N 40 · W 25 · S 28 (Straße) · O ~40 (Straße) · Aussparung im SW (laut Christian 10 × 10 m, laut Karte 10 × 14 m): Brunnen und Pumpe der Siedlung, etwas Geräusch. Daneben Lager, dann Carport; Haus in der Mitte des Grundstücks, um 90° nach rechts gedreht und gespiegelt, Veranda nach Osten, Hauptschlafzimmer im Nordwesten |
 | 5 | Andrea (Vertrag auf Christian) | eigenes Haus | 1.180 m² | W 24 · S 40 · O 31 · N ~33 (Straße/Wendehammer) |
-| 11 | Johann | eigenes Haus | 1.785 m² | W 43 · N 38 · O ~28 · S 35 (Straße) |
+| 11 | Johann | eigenes Haus | 1.785 m² | W 43 · N 38 · O ~61 (35 + 26) · S 35 (Straße) |
 
 Nr. 5 läuft vertraglich auf Christian. Christian verkauft es später an Andrea.
 
@@ -172,7 +172,13 @@ Anlass: Bei den Unwettern der letzten Zeit gab es starken Wind, Hagel und Starkr
 
 Grundlage: [Leitfaden Bodenplatte und Gründung](leitfaden-gruendung.md), übernommen am 29.12.2026. Gilt für alle Häuser. **Erst der Boden, dann die Dicke:** Auch eine dicke Platte reißt auf schlecht verdichtetem oder quellendem Boden.
 
-**Gelände (Angabe Christian, 29.12.2026):** Christians Grundstücke liegen etwas höher. Am tiefsten liegt die freie Fläche ohne Nummer im Nordosten (3.412 m² laut Karte). Das spricht laut Leitfaden eher für sandigen Boden über Sandstein und gegen stehendes Wasser. Zu prüfen sind dann vor allem **Erosion und ungleiche Setzung** zwischen Fels und Aufschüttung. Höhenangaben fehlen noch, Vermessung (G19d) und Bohrungen (B1) bleiben nötig.
+**Gelände (Satellitendaten, 29.12.2026, ohne Bäume, Genauigkeit etwa ±2,4 m):** Einzelheiten in [lage-und-unterlagen.md](lage-und-unterlagen.md#höhenlage-satellitendaten-29122026).
+
+- **Nr. 4, 5 und 6** liegen am höchsten. Dort ist laut Leitfaden eher Sand über Sandstein zu erwarten. Zu prüfen sind vor allem Erosion und ungleiche Setzung.
+- **Nr. 21 und 10** liegen am unteren Teil des Hangs. Nr. 21 fällt nach Osten und Nordosten um etwa 2–3 m ab, Nr. 10 nach Norden ebenfalls um 2–3 m. Dort bei den Bohrungen **auch auf Ton, Grundwasser und Hangwasser** achten (B1, B2, B7) und Regenwasser auf der Hangseite im Süden und Westen der Gebäude abfangen (R8).
+- **Nr. 11** fällt nach Norden um etwa 2–3 m ab.
+- Am tiefsten liegen Nr. 24, 26 und die freie Fläche ohne Nummer im Nordosten (3.412 m² laut Karte).
+- Vermessung (G19d) und Bohrungen (B1) bleiben nötig.
 
 | # | Anforderung | Prio | Bemerkung |
 |---|---|---|---|
@@ -328,7 +334,7 @@ Wird über den [Fragebogen](fragebogen-andrea-johann.md) erfasst.
 
 1. Grundstück 10: als eigenes Mietobjekt nutzen oder mit 21 zusammenlegen?
 1a. Wie werden Wohnhaus, Gästehaus, Fitnessraum und Quincho auf Nr. 21 und Nr. 10 verteilt? Bevorzugt wird Nr. 10 als eigenständiges Haus. Nr. 10 soll in jedem Fall abtrennbar bleiben.
-2. Wie stark ist das Gelände geneigt? Christians Grundstücke liegen etwas höher, am tiefsten liegt die freie Fläche im Nordosten. Gibt es bei TEKOA Höhenlinien, Bodengutachten oder Angaben zu Aufschüttungen und Überschwemmungen (B1–B7)? Welche Auflagen bringt die Reserva del Lago Ypacaraí mit sich?
+2. Wie stark ist das Gelände geneigt? Grobe Satellitendaten liegen vor (Abschnitt 2.6). Gibt es bei TEKOA Höhenlinien, Bodengutachten oder Angaben zu Aufschüttungen und Überschwemmungen (B1–B7)? Welche Auflagen bringt die Reserva del Lago Ypacaraí mit sich?
 3. Welche Erschließung gibt es schon (Wasser, Strom, Straße)?
 4. Welche Bauvorschriften gelten in der Gemeinde?
 5. Welches Budget und welchen Zeitplan haben die einzelnen Beteiligten?
